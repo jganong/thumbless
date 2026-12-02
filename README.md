@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs and elbow hurt when I type on a standard US keyboard. Holding Shift or Ctrl, stretching a pinky to Enter or Backspace, and pounding the space bar with a thumb all aggravate it. Thumbless keeps your hands on the home row and takes most of the holding and reaching out of typing. It runs on any laptop or desktop keyboard (with [kanata](https://github.com/jtroo/kanata)) and on the ZSA Moonlander (in its firmware).
 
-<!-- TODO: picture of the cheat sheet here -->
+[![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers](cheatsheet.png)](cheatsheet.html)
 
 ## The ideas, in one minute
 

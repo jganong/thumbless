@@ -12,12 +12,12 @@ Where we left off on 2026-12-02. CHECKLIST.md has more detail on each publishing
 - [ ] Check the personal paragraph at the top of README.md.
 
 ## Where the laptop and the Moonlander disagree
-Pick one behavior for each and make both keyboards match.
-- [ ] **Numbers layer, `c` and `v`:** laptop (kanata) types `(` and `)`. On the Moonlander (Oryx), they're transparent, so plain `c` and `v`.
-- [ ] **Symbols layer, `n`:** Moonlander (Oryx) types `)`. On the laptop (kanata), it's transparent, so plain `n`.
+Decided: the laptop is right. Change the Moonlander in Oryx to match, then download the source again.
+- [ ] **Numbers layer, `c` and `v`:** in Oryx, set them to `(` and `)` (they're transparent now).
+- [ ] **Symbols layer, `n`:** in Oryx, set it to transparent (it's `)` now).
 
 ## Moonlander (in Oryx)
-- [ ] Extras `;` is the bootloader key: move it somewhere harder to hit, or document it.
+- [ ] Remove the bootloader (reset/flash) key: set Extras `;` to transparent, so it can't be hit by accident. To flash new firmware, press the reset button in the pinhole on the back of the Moonlander (Keymapp prompts for it). Then take the bootloader key out of DESIGN.md ("Known differences").
 - [ ] After any Oryx change: download the source again and replace `moonlander/`.
 
 ## Docs
