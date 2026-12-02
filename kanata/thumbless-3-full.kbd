@@ -1,0 +1,168 @@
+;; ============================================================
+;; Thumbless, level 3: the full layout
+;;
+;; Level 2 (Numbers and Symbols chords, thumb relief) plus:
+;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
+;;       s+d / k+l      Ctrl      s+f / j+l      Shift
+;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
+;;   - Extras layer (c+v, x+c or m+,): arrows on h j k l, Home/End,
+;;     PgUp/PgDn, Del/Ins, mouse movement and clicks, media keys.
+;; All chords make sticky keys: chord, let go, press the next key.
+;; Hold the chord to keep it on. The key above Tab (` ~) is Clear.
+;;
+;; The same layout for the ZSA Moonlander (built into its firmware):
+;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
+;; ============================================================
+
+(defcfg
+  process-unmapped-keys yes
+  concurrent-tap-hold yes
+
+  ;; ZSA Moonlander users: this same layout is built into the Moonlander's
+  ;; own firmware, configured in ZSA Oryx:
+  ;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
+  ;; The Moonlander is excluded here so kanata doesn't remap its keys a
+  ;; second time.
+  linux-dev-names-exclude (
+     "ZSA Technology Labs Moonlander Mark I"
+  )
+  macos-dev-names-exclude (
+     "ZSA Technology Labs Moonlander Mark I"
+  )
+)
+
+;; ------------------------------------------------------------
+;; Timing (milliseconds) -- the values you are most likely to tune
+;; ------------------------------------------------------------
+(defvar
+  sticky-mod-ms    1000  ;; sticky Shift/Ctrl/Alt/Meta expire after this
+  sticky-layer-ms  1500  ;; sticky Numbers/Symbols/Extras expire after this
+  chord-ms         50    ;; keys of a chord must be pressed within this
+)
+
+
+;; this is meant to deal with the fact that prtsc is not defined on macos
+;; browser-back (KEY_BACK) is likewise undefined on macos, so it gets the
+;; same treatment
+(platform (win winiov2 wintercept linux)
+  (defalias
+    ;; Safe to define here; macOS won't parse it
+    my-sreq prtsc
+    www-bck  bck
+  )
+)
+
+(defalias
+  ;; Safe to use macos shortcuts here
+  osx-crosshair (macro lmet lshift 4)
+)
+
+(platform (macos)
+  (defalias
+    ;; Safe to use macos shortcuts here
+    my-sreq @osx-crosshair
+    www-bck  M-[
+  )
+)
+
+;; ADAPT TO YOUR KEYBOARD: the last line below lists `rctl` (right Ctrl)
+;; so the right hand also gets a sticky Ctrl. On a laptop whose key
+;; directly under right Shift is something else (often `up` or `rght`),
+;; you can name that key instead, so the side of the right pinky can press
+;; Shift+Ctrl together, mirroring the left hand. Doing so takes that key's
+;; normal job away (arrows are also on the Extras layer).
+(defsrc
+grv      1        2         3         4         5         6     7         8         9         0         -         =         bspc
+tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
+caps      a        s         d         f         g         h     j         k         l         ;         '         ret
+lsft      z        x         c         v         b         n     m         ,         .         /         rsft
+lctl      rctl
+)
+
+(defalias
+
+  ;; One-shot mods
+  osft (one-shot $sticky-mod-ms lsft)
+  octl (one-shot $sticky-mod-ms lctl)
+  oalt (one-shot $sticky-mod-ms lalt)
+  omet (one-shot $sticky-mod-ms lmet)
+
+  ;; One-shot layers
+  osl1 (one-shot $sticky-layer-ms (layer-toggle numbers))
+  osl2 (one-shot $sticky-layer-ms (layer-toggle extras))
+  osl3 (one-shot $sticky-layer-ms (layer-toggle symbols))
+
+  base (layer-switch base)
+
+  ;; Mouse cursor (KC_MS_UP / DOWN / LEFT / RIGHT).
+  ;; QMK's mouse keys ramp while held, so accel is the closer match.
+  ;; Params: <interval ms> <accel time ms> <min distance> <max distance>
+  mmup (movemouse-accel-up    1 1000 1 12)
+  mmdn (movemouse-accel-down  1 1000 1 12)
+  mmlt (movemouse-accel-left  1 1000 1 12)
+  mmrt (movemouse-accel-right 1 1000 1 12)
+)
+
+;; The top-left key (` ~, above Tab) is XX (does nothing) on every layer.
+;; Pressing it uses up any active sticky key without typing anything, so
+;; it is the "never mind" key for a sticky modifier or layer hit by mistake.
+;; (` and ~ are still available on the Numbers and Symbols layers.)
+(deflayer base
+XX        1        2         3        4        5        6        7        8        9        0         -         =        _
+tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
+bspc       a        s         d        f        g        h        j        k        l        spc       ret       _
+@osft     z        x         c        v        b        n        m        ,        .        /         @osft
+@octl  @octl
+)
+
+(deflayer numbers
+XX       f1        f2       f3       f4       f5        f6       f7       f8       f9       f10       f11      _        _
+_        _        _         _        _        _         _        7        8        9        0         f12      _        _
+_        grv       \        [        ]         -        =        4        5        6        scln      '        _
+_        _        _         S-9      S-0       _        _        1        2        3        _         _
+_     _
+)
+
+(deflayer symbols
+XX       S-f1      S-f2     S-f3     S-f4     S-f5     S-f6     S-f7     S-f8     S-f9     S-f10     S-f11     _        _
+_        _         _        _        _        _        _        S-7      S-8      S-9      S-0       S-f12     _        _
+_        S-grv     S-\      S-[      S-]      S--      S-=      S-4      S-5      S-6      S-scln    S-'       _
+_        _         _        _        _        _        _        S-1      S-2      S-3      _        _
+_     _
+)
+
+(deflayer extras
+XX       _         _        _        _        _        _         _        _        _        _        _         _        _
+_        prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
+_        pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
+_        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
+_     _
+)
+
+(defchordsv2
+  ;; one-shot mods
+  (s f)     @osft $chord-ms all-released ()
+  (j l)     @osft $chord-ms all-released ()
+
+  (s d)     @octl $chord-ms all-released ()
+  (k l)     @octl $chord-ms all-released ()
+
+  (a s d)     @oalt   $chord-ms all-released ()
+  (k l ;)     @oalt   $chord-ms all-released ()
+
+  (s d f)     @omet   $chord-ms all-released ()
+  (j k l)     @omet   $chord-ms all-released ()
+
+  ;; one-shot layers
+  (j k)     @osl1 $chord-ms all-released ()
+  (d f)     @osl1 $chord-ms all-released ()
+
+  (e r)     @osl3 $chord-ms all-released ()
+  (u i)     @osl3 $chord-ms all-released ()
+
+  (m ,)     @osl2 $chord-ms all-released ()
+  (c v)     @osl2 $chord-ms all-released ()
+  (x c)     @osl2 $chord-ms all-released ()
+
+)
+
