@@ -12,9 +12,9 @@ Where we left off on 2026-12-02. CHECKLIST.md has more detail on each publishing
 - [ ] Check the personal paragraph at the top of README.md.
 
 ## Where the laptop and the Moonlander disagree
-Decided: the laptop is right. Change the Moonlander in Oryx to match, then download the source again.
-- [ ] **Numbers layer, `c` and `v`:** in Oryx, set them to `(` and `)` (they're transparent now).
-- [ ] **Symbols layer, `n`:** in Oryx, set it to transparent (it's `)` now).
+Decided: parens only on Symbols `o` `p`.
+- [x] **Numbers layer, `c` and `v`:** plain `c` `v` on both (kanata changed to match the Moonlander).
+- [ ] **Symbols layer, `n`:** in Oryx, set it to transparent. The downloaded source (`bvolNp`) still has `)` there (`KC_RPRN`); if it's already gone, download the source again.
 
 ## Moonlander (in Oryx)
 - [ ] Remove the bootloader (reset/flash) key: set Extras `;` to transparent, so it can't be hit by accident. To flash new firmware, press the reset button in the pinhole on the back of the Moonlander (Keymapp prompts for it). Then take the bootloader key out of DESIGN.md ("Known differences").

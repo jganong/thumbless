@@ -107,7 +107,7 @@ const CAP={grv:'`',tab:'Tab',caps:'Caps',lsft:'Shift',rsft:'Shift'};
 const fk=(p,n)=>Object.fromEntries(['1','2','3','4','5','6','7','8','9','0','-'].map((k,i)=>[k,p+'F'+(i+1)]).concat([['[',p+'F12']]));
 const LAYERS={
   base:{c:'var(--base)',keys:{caps:'Bksp','[':'Esc',';':'Space',"'":'Enter',lsft:'Shift',rsft:'Shift'}},
-  num:{c:'var(--num)',keys:Object.assign(fk('',1),{u:'7',i:'8',o:'9',p:'0',j:'4',k:'5',l:'6',m:'1',',':'2','.':'3',a:'`',s:'\\',d:'[',f:']',g:'-',h:'=',';':';',"'":"'",c:'(',v:')'})},
+  num:{c:'var(--num)',keys:Object.assign(fk('',1),{u:'7',i:'8',o:'9',p:'0',j:'4',k:'5',l:'6',m:'1',',':'2','.':'3',a:'`',s:'\\',d:'[',f:']',g:'-',h:'=',';':';',"'":"'"})},
   sym:{c:'var(--sym)',keys:Object.assign(fk('⇧',1),{u:'&',i:'*',o:'(',p:')',j:'$',k:'%',l:'^',m:'!',',':'@','.':'#',a:'~',s:'|',d:'{',f:'}',g:'_',h:'+',';':':',"'":'"'})},
   ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'Mouse ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',p:'PrtSc',a:'Play',s:'Mouse ←',d:'Mouse ↓',f:'Mouse →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
 };

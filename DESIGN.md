@@ -45,7 +45,7 @@ Every chord produces a sticky key: it lasts for one key press, or for as long as
 
 ## Layers
 
-- **Numbers:** a numpad under the right hand (`7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`). Under the left hand: `` ` `` `\` `[` `]` `-` on `a s d f g` and `=` on `h`, plus `(` `)` on `c v`. `;` and `'` stay at their usual positions. F1–F11 are on the number row and F12 is right of `p`.
+- **Numbers:** a numpad under the right hand (`7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`). Under the left hand: `` ` `` `\` `[` `]` `-` on `a s d f g` and `=` on `h`. `;` and `'` stay at their usual positions. F1–F11 are on the number row and F12 is right of `p`.
 - **Symbols:** exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember: `!@#` on `m , .`, `$%^` on `j k l`, `&*()` on `u i o p`, `~ | { } _ +` on the left, Shift+F-keys on top.
 - **Extras:** arrows on `h j k l`; Home/End, PgUp/PgDn and Ins/Del next to them; mouse movement on `e s d f` with clicks on `x c v`; media keys (play, previous, next, volume, mute) and browser back on the left; Print Screen on `p`.
 
@@ -72,5 +72,4 @@ If you build Thumbless on another QMK keyboard, use the Num Lock macro. In the M
 
 <!-- Reconcile these, or document them, before publishing. -->
 - The Moonlander has extra keys of its own: thumb keys that also type Space, RGB controls on the Extras layer, and a bootloader (firmware-flashing) key on Extras `;`.
-- Moonlander Numbers layer: `c` and `v` are not `(` `)` there (kanata has them).
 - Moonlander Symbols layer: `n` types `)` (kanata leaves `n` alone).
