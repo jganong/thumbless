@@ -7,7 +7,8 @@ Where we left off on 2026-12-02. CHECKLIST.md has more detail on each publishing
 - [ ] Fix the typo in the Oryx layout title ("meged" → "merged").
 - [x] License: MIT (LICENSE is in place).
 - [x] Host: GitHub.
-- [ ] Create the GitHub repo and push `thumbless/` to it (waiting for the go-ahead).
+- [x] Create the GitHub repo: https://github.com/jganong/thumbless (private for now).
+- [ ] Make it public when ready. Until then, lanternfish needs a GitHub token to fetch it (see nixos flake.nix).
 - [ ] Check the personal paragraph at the top of README.md.
 
 ## Where the laptop and the Moonlander disagree
@@ -28,6 +29,5 @@ Pick one behavior for each and make both keyboards match.
 ## Housekeeping
 - [x] Delete `../zsa_moonlander_reva_3OGAB_bvolNp_..._source.zip` (its contents are in `moonlander/`).
 - [ ] Decide what to do with the old layout files in the nixos repo (`keys.md`, `layer-*.svg`, `chords.svg`, `combos.*`, `claude_describes_keyboard.txt`, `keyboard2_english.txt`, `layout.notes`). They describe earlier designs.
-- [ ] Keep `kanata/thumbless-3-full.kbd` in step with `../kanata.kbd`. They differ only in comments and `rctl` vs `rght`.
-- [ ] Optional: header comment of `../kanata.kbd` still reads "number & symbol layer, shifted layer and Extras layer".
-- [ ] Optional: delete the unused `base` alias in kanata.kbd and thumbless-3-full.kbd.
+- [x] Keep `kanata/thumbless-3-full.kbd` in step with the laptop: the nixos flake now reads it directly (input `thumbless`), swapping `rctl` for `rght`. `~/nixos/kanata.kbd` is gone.
+- [ ] Optional: delete the unused `base` alias in thumbless-3-full.kbd.
