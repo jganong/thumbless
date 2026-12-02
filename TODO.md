@@ -24,7 +24,7 @@ Pick one behavior for each and make both keyboards match.
 - [ ] Have someone try INSTALL.md on macOS and Windows.
 
 ## Housekeeping
-- [ ] Delete `../zsa_moonlander_reva_3OGAB_bvolNp_..._source.zip` (its contents are in `moonlander/`).
+- [x] Delete `../zsa_moonlander_reva_3OGAB_bvolNp_..._source.zip` (its contents are in `moonlander/`).
 - [ ] Decide what to do with the old layout files in the nixos repo (`keys.md`, `layer-*.svg`, `chords.svg`, `combos.*`, `claude_describes_keyboard.txt`, `keyboard2_english.txt`, `layout.notes`). They describe earlier designs.
 - [ ] Keep `kanata/thumbless-3-full.kbd` in step with `../kanata.kbd`. They differ only in comments and `rctl` vs `rght`.
 - [ ] Optional: header comment of `../kanata.kbd` still reads "number & symbol layer, shifted layer and Extras layer".
