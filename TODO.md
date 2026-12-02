@@ -3,9 +3,11 @@
 Where we left off on 2026-12-02. CHECKLIST.md has more detail on each publishing item.
 
 ## Decide
-- [ ] Name: keep "Thumbless"? (The Oryx layout title also has a typo: "meged".)
-- [ ] License: MIT (drafted) or CC0.
-- [ ] Host: GitHub, or another public place (code.stanford.edu probably isn't public).
+- [x] Name: keep "Thumbless".
+- [ ] Fix the typo in the Oryx layout title ("meged" → "merged").
+- [x] License: MIT (LICENSE is in place).
+- [x] Host: GitHub.
+- [ ] Create the GitHub repo and push `thumbless/` to it (waiting for the go-ahead).
 - [ ] Check the personal paragraph at the top of README.md.
 
 ## Where the laptop and the Moonlander disagree

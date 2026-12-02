@@ -4,9 +4,10 @@ Open decisions and loose ends for the Thumbless draft. Delete this file before p
 
 ## Decisions for you
 
-- [ ] **Name.** "Thumbless" comes from your Oryx layout title ("Thumbless meged with ZSA Moonlander Default"). Keep it? The Oryx title also has a typo, "meged".
-- [ ] **License.** I drafted MIT, the usual choice for configs. CC0 (public domain) is the alternative if you don't want any conditions at all.
-- [ ] **Where it lives.** code.stanford.edu is probably not visible to the public. GitHub is where kanata and QMK users look.
+- [x] **Name.** Keep "Thumbless".
+- [ ] **Oryx title typo.** The layout title reads "Thumbless meged with ZSA Moonlander Default"; fix "meged" in Oryx.
+- [x] **License.** MIT.
+- [x] **Where it lives.** GitHub.
 - [ ] **The personal paragraph** at the top of README.md ("I'm a senior...") is in your voice. Check that you're comfortable with it.
 
 ## Moonlander
