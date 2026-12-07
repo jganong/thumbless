@@ -70,7 +70,7 @@ footer{color:var(--mute);font-size:14px}
     <section>
       <h2>Base layer <small>only the keys in black change</small></h2>
       <div class="scroll"><div class="kb" id="kb-base"></div></div>
-      <p class="note">Ctrl is sticky too: bottom-left, and on the key under right Shift where your keyboard has one.</p>
+      <p class="note">Ctrl is sticky too: bottom-left, and on the key under right Shift, whatever it's labelled on your keyboard.</p>
     </section>
     <section class="chords">
       <h2>Chords</h2>
@@ -114,20 +114,22 @@ const LAYERS={
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key=(id,w,L)=>{
   if(!id)return `<div class="gap" style="--w:${w}"></div>`;
-  const cap=CAP[id]||id;
+  const cap=id in CAP?CAP[id]:id;
   if(id==='grv')return `<div class="k clear" style="--w:${w}"><i>${esc(cap)}</i>Clear</div>`;
   const out=L.keys[id];
   if(out===undefined)return `<div class="k off" style="--w:${w}">${esc(cap)}</div>`;
-  return `<div class="k on" style="--w:${w};--c:${L.c}"><i>${esc(cap)}</i>${esc(out)}</div>`;
+  const lab=cap?`<i>${esc(cap)}</i>`:'';
+  return `<div class="k on" style="--w:${w};--c:${L.c}">${lab}${esc(out)}</div>`;
 };
 const draw=(el,name)=>{
   const L=LAYERS[name];
   let rows=ROWS;
   if(name!=='base')rows=ROWS.map(r=>r.map(([id,w])=>[id,w]));
   el.innerHTML=rows.map(r=>`<div class="row">${r.map(([id,w])=>key(id,w,L)).join('')}</div>`).join('')+
-    (name==='base'?`<div class="row">${key('lctl',1.25,{c:L.c,keys:{lctl:'Ctrl'}})}<div class="gap" style="--w:12.25"></div></div>`:'');
+    (name==='base'?`<div class="row">${key('lctl',1.25,{c:L.c,keys:{lctl:'Ctrl'}})}<div class="gap" style="--w:11"></div>${key('rctl',1.25,{c:L.c,keys:{rctl:'Ctrl'}})}</div>`:'');
 };
 CAP.lctl='Ctrl';
+CAP.rctl='';  // the key under right Shift: its printed label varies by keyboard
 draw(document.getElementById('kb-base'),'base');
 draw(document.getElementById('kb-num'),'num');
 draw(document.getElementById('kb-sym'),'sym');
