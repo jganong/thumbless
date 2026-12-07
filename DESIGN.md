@@ -41,6 +41,8 @@ All chords use neighbouring fingers of one hand, and every chord exists for both
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
+Extras is the two keys under the index and middle fingers. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so the kanata version accepts both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
+
 Every chord produces a sticky key: it lasts for one key press, or for as long as the chord is held.
 
 ## Layers
