@@ -45,6 +45,12 @@ Extras is the two keys under the index and middle fingers. On columnar keyboards
 
 Every chord produces a sticky key: it lasts for one key press, or for as long as the chord is held.
 
+## Sticky keys, not toggles
+
+Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key. The cost is that the stack lasts for one key, so repeating Shift+Alt+key means chording the whole sequence again.
+
+Toggles (press once to turn a modifier or layer on, press again to turn it off) would avoid that, but they were left out on purpose: with toggles you have to keep track of which modifiers and layers are on, and that mental load is exactly what this layout tries to remove. With a sticky key there is nothing to remember, because everything turns itself off after one key.
+
 ## Layers
 
 - **Numbers:** a numpad under the right hand (`7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`). Under the left hand: `` ` `` `\` `[` `]` `-` on `a s d f g` and `=` on `h`. `;` and `'` stay at their usual positions. F1–F11 are on the number row and F12 is right of `p`.

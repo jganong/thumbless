@@ -8,7 +8,7 @@ It helps in two smaller ways as well. My elbow gets a break, because the Extras 
 
 The same Thumbless layout is implemented twice: for any laptop or desktop keyboard (with [kanata](https://github.com/jtroo/kanata)), and for the ZSA Moonlander (in its own firmware).
 
-[![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers](cheatsheet.png)](cheatsheet.html)
+[![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](cheatsheet.html)
 
 ## The ideas, in one minute
 
@@ -24,38 +24,12 @@ For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](
 
 ## The whole layout
 
-See the [printable cheat sheet](cheatsheet.html) for a picture of every layer.
-
-### Chords
-
-Press the keys at the same moment. Each chord can be made with either hand.
-
-| Gives | Left hand | Right hand |
-|---|---|---|
-| Ctrl | `s` `d` | `k` `l` |
-| Shift | `s` `f` | `j` `l` |
-| Alt | `a` `s` `d` | `k` `l` `;` |
-| Meta (Super / Windows / Cmd) | `s` `d` `f` | `j` `k` `l` |
-| Numbers layer | `d` `f` | `j` `k` |
-| Symbols layer | `e` `r` | `u` `i` |
-| Extras layer | `c` `v` or `x` `c` | `m` `,` |
-
-### Keys that change on the base layer
-
-| Key | Types |
-|---|---|
-| `` ` `` (above Tab) | Clear (cancels sticky keys) |
-| Caps Lock | Backspace |
-| `[` | Esc |
-| `;` | Space |
-| `'` | Enter |
-| Shift, Ctrl | sticky Shift, sticky Ctrl |
-
-Everything that moved is still available: `` ` `` `[` `;` `'` are on the Numbers layer, and `~` `{` `:` `"` are on Symbols.
+See the picture above, the [printable cheat sheet](cheatsheet.html), or [DESIGN.md](DESIGN.md) for a text version of every key that works with screen readers.
 
 ## Tips
 
 - **Made a mistake with a sticky key?** Tap Clear (the top-left key). It cancels any sticky modifier or layer and types nothing.
+- **Sticky keys add up.** Chord one sticky key after another and they combine: `s`+`f` (Shift), then `a`+`s`+`d` (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** A sticky key normally lasts for one key press. If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
 - **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Press both at once with the side of your pinky for Ctrl+Shift, which is what terminals use for copy and paste (Ctrl+Shift+C / V).
 - **If `s`+`f` is hard for stiff fingers**, the real Shift keys are sticky too, and so is Ctrl.
