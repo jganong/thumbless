@@ -38,6 +38,7 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .chords td{padding:5px 0;border-top:1px solid var(--edge);vertical-align:middle}
 .chords td:first-child{font-weight:700;white-space:nowrap;padding-right:10px}
 .mini{display:inline-flex;gap:3px;margin-right:6px}
+.or{font-size:14px;color:var(--mute);margin-right:6px}
 .mini span{display:inline-block;min-width:1.7em;padding:1px 5px;border:1px solid var(--edge);border-bottom-width:2px;border-radius:5px;background:var(--cap);text-align:center;font-size:14px}
 .sw{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:1px}
 .note{color:var(--mute);font-size:14px;margin:8px 0 0}
@@ -143,7 +144,7 @@ const CH=[
   ['Symbols','var(--sym)',['e','r'],['u','i']],
   ['Extras','var(--ext)',['c','v','|','x','c'],['m',',']]
 ];
-const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('');
+const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('<span class="or">or</span>');
 document.getElementById('chords').innerHTML=CH.map(([n,c,l,r])=>{
   const sw=c&&!c.startsWith('(')?`<span class="sw" style="--c:${c}"></span>`:'';
   const sub=c.startsWith('(')?`<br><small style="font-weight:400;color:var(--mute)">${esc(c)}</small>`:'';
