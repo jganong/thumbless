@@ -30,4 +30,4 @@ Decided: parens only on Symbols `o` `p`.
 - [x] Delete `../zsa_moonlander_reva_3OGAB_bvolNp_..._source.zip` (its contents are in `moonlander/`).
 - [ ] Decide what to do with the old layout files in the nixos repo (`keys.md`, `layer-*.svg`, `chords.svg`, `combos.*`, `claude_describes_keyboard.txt`, `keyboard2_english.txt`, `layout.notes`). They describe earlier designs.
 - [x] Keep `kanata/thumbless-3-full.kbd` in step with the laptop: the nixos flake now reads it directly (input `thumbless`), swapping `rctl` for `rght`. `~/nixos/kanata.kbd` is gone.
-- [ ] Optional: delete the unused `base` alias in thumbless-3-full.kbd.
+- [x] Optional: delete the unused `base` alias in thumbless-3-full.kbd.

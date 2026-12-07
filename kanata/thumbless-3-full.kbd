@@ -92,8 +92,6 @@ lctl      rctl
   osl2 (one-shot $sticky-layer-ms (layer-toggle extras))
   osl3 (one-shot $sticky-layer-ms (layer-toggle symbols))
 
-  base (layer-switch base)
-
   ;; Mouse cursor (KC_MS_UP / DOWN / LEFT / RIGHT).
   ;; QMK's mouse keys ramp while held, so accel is the closer match.
   ;; Params: <interval ms> <accel time ms> <min distance> <max distance>
