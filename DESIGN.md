@@ -75,9 +75,3 @@ If you build Thumbless on another QMK keyboard, use the Num Lock macro. In the M
 | Sticky modifier timeout | 1000 ms | a forgotten Ctrl can fire a shortcut, so keep it short |
 | Sticky layer timeout | 1500 ms | a forgotten layer only types a wrong character |
 | Chord window | 50 ms | longer catches more accidental chords in fast typing (`er` in "there") |
-
-## Known differences between the two implementations
-
-<!-- Reconcile these, or document them, before publishing. -->
-- The Moonlander has extra keys of its own: thumb keys that also type Space, RGB controls on the Extras layer, and a bootloader (firmware-flashing) key on Extras `;`.
-- Moonlander Symbols layer: `n` types `)` (kanata leaves `n` alone).
