@@ -1,6 +1,6 @@
 # Thumbless: the design
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless-3-full.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here.
 
 ## Goals
 

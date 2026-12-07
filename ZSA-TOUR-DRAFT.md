@@ -27,7 +27,7 @@ Recovering from mistakes. If you hit a chord by accident, the next key comes out
 One rule: the layout only uses keys both keyboards have. The laptop's extra keys keep their normal jobs. That's why Enter is on `'`: the Moonlander has no key past `'` on the home row.
 
 **Tips for someone starting out?**
-Start small. The kanata version comes in three levels, and the first (sticky Shift and Ctrl, Caps Lock as Backspace, the Clear key) helps a lot on its own. Hold a chord down if you want a sticky key to stay on. And if your thumbs are having a good day, use them some of the time, so no single finger does all the work.
+Start with the sticky Shift and Ctrl, Backspace on Caps Lock, and the Clear key; the chords and layers come with practice. Hold a chord down if you want a sticky key to stay on. And if your thumbs are having a good day, use them some of the time, so no single finger does all the work.
 
 **Where can people get it?**
 [Repository URL.] The Oryx layout is at https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0.

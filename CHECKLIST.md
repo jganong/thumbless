@@ -21,11 +21,11 @@ Open decisions and loose ends for the Thumbless draft. Delete this file before p
 ## Files
 
 - [ ] Add a picture of the cheat sheet to the top of README.md, a screenshot or a PNG export of `cheatsheet.html`.
-- [x] Keep `kanata/thumbless-3-full.kbd` in sync with your laptop: the nixos flake uses it directly.
+- [x] Keep `kanata/thumbless.kbd` in sync with your laptop: the nixos flake uses it directly.
 - [ ] Old files in the nixos repo describe earlier versions of the layout: `keys.md`, `layer-*.svg`, `chords.svg`, `combos.*`, `claude_describes_keyboard.txt`, `keyboard2_english.txt`, `layout.notes`. Don't publish them as they are.
 - [ ] Have someone test INSTALL.md on a fresh Mac and on Windows. Only Linux (NixOS) has been used day to day.
 
 ## Small things
 
-- [ ] Caps Lock itself is gone in every level (it becomes Backspace). Fine for most people, but some will ask.
-- [ ] The unused `base` alias in `thumbless-3-full.kbd` can be deleted.
+- [ ] Caps Lock itself is gone (it becomes Backspace). Fine for most people, but some will ask.
+- [x] The unused `base` alias is deleted.

@@ -6,7 +6,7 @@ Thumbless runs on [kanata](https://github.com/jtroo/kanata), a free keyboard rem
 
 ## Before you start
 
-1. Pick a level: [`thumbless-1-sticky.kbd`](kanata/thumbless-1-sticky.kbd) is a gentle start, and [`thumbless-3-full.kbd`](kanata/thumbless-3-full.kbd) is everything.
+1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/kanata.kbd`, or anywhere you like.
 3. Check that kanata accepts it: `kanata --check --cfg ~/.config/kanata/kanata.kbd`
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
@@ -62,7 +62,7 @@ services.kanata = {
   enable = true;
   keyboards.thumbless = {
     # devices = [ "/dev/input/by-path/..." ];  # optional: leave out to use all keyboards
-    configFile = ./thumbless-3-full.kbd;
+    configFile = ./thumbless.kbd;
   };
 };
 ```
@@ -122,7 +122,7 @@ On a Mac, Meta is Cmd and Alt is Option.
 1. Download `kanata.exe` from [kanata's releases](https://github.com/jtroo/kanata/releases).
 2. Put it in a folder together with your `.kbd` file, then run it from a terminal:
    ```
-   kanata.exe --cfg thumbless-3-full.kbd
+   kanata.exe --cfg thumbless.kbd
    ```
 3. To start it automatically, press Win+R, type `shell:startup`, and put a shortcut to that command in the folder that opens.
 

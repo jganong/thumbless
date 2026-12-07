@@ -1,7 +1,10 @@
 ;; ============================================================
-;; Thumbless, level 3: the full layout
+;; Thumbless keyboard layout
+;;   https://github.com/jganong/thumbless
 ;;
-;; Level 2 (Numbers and Symbols chords, thumb relief) plus:
+;;   - Sticky Shift and Ctrl; Caps Lock is Backspace; ` is Clear.
+;;   - Space on ;  Enter on '  Esc on [  (no thumbs needed)
+;;   - Numbers layer (d+f or j+k) and Symbols layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)

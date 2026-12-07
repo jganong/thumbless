@@ -18,19 +18,9 @@ The same Thumbless layout is implemented twice: for any laptop or desktop keyboa
 - **No thumbs required.** `;` types Space and `'` types Enter, so neither thumb is needed. The space bar still works whenever your thumbs are up to it.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the top-left key (`` ` ``, above Tab). It cancels any sticky key and types nothing.
 
-## Try it in three steps
+## Installation
 
-You don't have to learn it all at once. Each level is a complete kanata config that adds to the one before.
-
-| Level | File | What you get | What changes |
-|---|---|---|---|
-| 1 | [`thumbless-1-sticky.kbd`](kanata/thumbless-1-sticky.kbd) | Sticky Shift and Ctrl, Caps Lock → Backspace, Clear key | Only Caps Lock and `` ` `` change |
-| 2 | [`thumbless-2-layers.kbd`](kanata/thumbless-2-layers.kbd) | + Numbers and Symbols chords, Space on `;`, Enter on `'`, Esc on `[` | `;` `'` `[` move to the Numbers layer |
-| 3 | [`thumbless-3-full.kbd`](kanata/thumbless-3-full.kbd) | + modifier chords, Extras layer (arrows, mouse, media) | Everything |
-
-Spend a few days on each level before moving to the next one. Level 1 alone helps a lot.
-
-Installation is in [INSTALL.md](INSTALL.md). If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/) if you'd rather build it yourself or port it to another QMK keyboard.
+For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/) if you'd rather build it yourself or port it to another QMK keyboard.
 
 ## The whole layout
 
