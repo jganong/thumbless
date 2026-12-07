@@ -1,6 +1,6 @@
 # Thumbless
 
-**A keyboard layout for people whose thumbs, pinkies or elbows hurt on a standard keyboard.**
+**A keyboard layout for people whose thumbs or elbows hurt on a standard keyboard.**
 
 I'm a senior, and my thumbs and elbow hurt when I type on a standard US keyboard. Holding Shift or Ctrl, stretching a pinky to Enter or Backspace, and pounding the space bar with a thumb all aggravate it. Thumbless keeps your hands on the home row and takes most of the holding and reaching out of typing. It runs on any laptop or desktop keyboard (with [kanata](https://github.com/jtroo/kanata)) and on the ZSA Moonlander (in its firmware).
 
