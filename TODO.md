@@ -7,8 +7,8 @@ Where we left off on 2026-12-02. CHECKLIST.md has more detail on each publishing
 - [ ] Fix the typo in the Oryx layout title ("meged" → "merged").
 - [x] License: MIT (LICENSE is in place).
 - [x] Host: GitHub.
-- [x] Create the GitHub repo: https://github.com/jganong/thumbless (private for now).
-- [ ] Make it public when ready. Until then, lanternfish needs a GitHub token to fetch it (see nixos flake.nix).
+- [x] Create the GitHub repo: https://github.com/jganong/thumbless
+- [x] Make it public.
 - [ ] Check the personal paragraph at the top of README.md.
 
 ## Where the laptop and the Moonlander disagree
@@ -23,7 +23,7 @@ Decided: parens only on Symbols `o` `p`.
 ## Docs
 - [ ] Fill in the `[brackets]` in ZSA-TOUR-DRAFT.md.
 - [ ] Look over the cheat sheet (https://claude.ai/artifact/1hgFUGtWPgpVd9MSxJU57p) on screen and printed.
-- [ ] Add a picture of the cheat sheet to the top of README.md.
+- [x] Add a picture of the cheat sheet to the top of README.md.
 - [ ] Have someone try INSTALL.md on macOS and Windows.
 
 ## Housekeeping
