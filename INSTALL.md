@@ -127,6 +127,8 @@ On a Mac, Meta is Cmd and Alt is Option. The Extras brightness keys (Tab and Cap
 
 ## Windows
 
+Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there yet. The steps below should work. If something doesn't, please [open an issue](https://github.com/jganong/thumbless/issues).
+
 1. Download `kanata.exe` from [kanata's releases](https://github.com/jtroo/kanata/releases).
 2. Put it in a folder together with your `.kbd` file. In a terminal in that folder, check that kanata accepts the file:
    ```

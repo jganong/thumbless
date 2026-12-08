@@ -29,6 +29,7 @@
   ;; The Moonlander is excluded here so kanata doesn't remap its keys a
   ;; second time. This works on Linux and macOS only: the standard Windows
   ;; kanata remaps every keyboard, so stop it while using the Moonlander.
+  ;; (Kanata works on Windows, but this file hasn't been tested there.)
   linux-dev-names-exclude (
      "ZSA Technology Labs Moonlander Mark I"
   )
