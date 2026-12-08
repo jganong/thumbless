@@ -8,8 +8,7 @@ Thumbless runs on [kanata](https://github.com/jtroo/kanata), a free keyboard rem
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/kanata.kbd`, or anywhere you like.
-3. Check that kanata accepts it: `kanata --check --cfg ~/.config/kanata/kanata.kbd`
-4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
+3. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
 
@@ -20,7 +19,10 @@ Kanata needs permission to read the keyboard and to create a virtual one.
 #    Arch:   sudo pacman -S kanata      (or yay -S kanata)
 #    Other:  cargo install kanata
 
-# 2. Permissions
+# 2. Check that kanata accepts the layout file
+kanata --check --cfg ~/.config/kanata/kanata.kbd
+
+# 3. Permissions
 sudo groupadd -f uinput
 sudo usermod -aG input,uinput "$USER"
 echo 'KERNEL=="uinput", MODE="0660", GROUP="uinput", OPTIONS+="static_node=uinput"' \
@@ -28,7 +30,7 @@ echo 'KERNEL=="uinput", MODE="0660", GROUP="uinput", OPTIONS+="static_node=uinpu
 sudo modprobe uinput
 # Log out and back in, then check with: groups
 
-# 3. Try it (Left Ctrl + Space + Esc stops it)
+# 4. Try it (Left Ctrl + Space + Esc stops it)
 kanata --cfg ~/.config/kanata/kanata.kbd
 ```
 
@@ -79,13 +81,17 @@ On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the 
    brew install kanata
    ```
    Kanata's [release notes](https://github.com/jtroo/kanata/releases) say which driver version each release needs. If they don't match, install that driver version directly.
-2. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
+2. Check that kanata accepts the layout file:
+   ```bash
+   kanata --check --cfg ~/.config/kanata/kanata.kbd
+   ```
+3. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
    ```bash
    /Applications/.Karabiner-VirtualHIDDevice-Manager.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Manager activate
    systemextensionsctl list | grep -i karabiner     # should say [activated enabled]
    ```
-3. **Important:** open Karabiner-Elements → **Devices** and *uncheck* your physical keyboards, so that kanata can use them instead.
-4. Give your terminal **Input Monitoring** permission (System Settings → Privacy & Security), then run:
+4. **Important:** open Karabiner-Elements → **Devices** and *uncheck* your physical keyboards, so that kanata can use them instead.
+5. Give your terminal **Input Monitoring** permission (System Settings → Privacy & Security), then run:
    ```bash
    sudo kanata --cfg ~/.config/kanata/kanata.kbd
    ```
@@ -120,11 +126,15 @@ On a Mac, Meta is Cmd and Alt is Option.
 ## Windows
 
 1. Download `kanata.exe` from [kanata's releases](https://github.com/jtroo/kanata/releases).
-2. Put it in a folder together with your `.kbd` file, then run it from a terminal:
+2. Put it in a folder together with your `.kbd` file. In a terminal in that folder, check that kanata accepts the file:
+   ```
+   kanata.exe --check --cfg thumbless.kbd
+   ```
+3. Then run it:
    ```
    kanata.exe --cfg thumbless.kbd
    ```
-3. To start it automatically, press Win+R, type `shell:startup`, and put a shortcut to that command in the folder that opens.
+4. To start it automatically, press Win+R, type `shell:startup`, and put a shortcut to that command in the folder that opens.
 
 On Windows, Meta is the Windows key.
 
