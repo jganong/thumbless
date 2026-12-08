@@ -11,7 +11,7 @@
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
 ;;   - Extras layer (c+v, x+c or m+,): arrows on h j k l, Home/End,
 ;;     PgUp/PgDn, Del/Ins, mouse movement and clicks, media keys,
-;;     screen brightness, and screenshots.
+;;     screen brightness, and Print Screen.
 ;; All chords make sticky keys: chord, let go, press the next key.
 ;; Hold the chord to keep it on. The key above Tab (` ~) is Clear.
 ;;
@@ -33,7 +33,7 @@
      "ZSA Technology Labs Moonlander Mark I"
   )
   macos-dev-names-exclude (
-     "ZSA Technology Labs Moonlander Mark I"
+     "Moonlander Mark I"
   )
 )
 
@@ -41,6 +41,9 @@
 ;; Timing (milliseconds) -- the values you are most likely to tune
 ;; ------------------------------------------------------------
 (defvar
+  ;; In a stack like Meta, Shift, 4 (Cmd+Shift+4), press each part within
+  ;; this time of the one before: each new sticky key restarts the timer
+  ;; for the whole stack. If you're often too slow, raise it.
   sticky-mod-ms    1000  ;; sticky Shift/Ctrl/Alt/Meta expire after this
   sticky-layer-ms  1500  ;; sticky Numbers/Symbols/Extras expire after this
   chord-ms         50    ;; keys of a chord must be pressed within this
@@ -60,12 +63,12 @@
   )
 )
 
-;; macOS has no Print Screen key, so there Extras-p does nothing; Mac users
-;; take screenshots with Extras-o (Cmd+Shift+4).
+;; macOS has no Print Screen key, so there Extras-p does nothing. For a
+;; screenshot of part of the screen, Mac users chord Cmd+Shift+4 (s+d+f, s+f, 4).
 (platform (macos)
   (defalias
     my-sreq XX
-    scr-up  XX       ;; Macs have screen brightness on their own keys
+    scr-up  XX       ;; screen brightness is Linux only (see DESIGN.md)
     scr-dn  XX
     www-bck  M-[
   )
@@ -140,7 +143,7 @@ _     _     _     _     _     _
 ;; Extras Tab and Caps Lock are screen brightness up and down.
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
-@scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       M-S-4    @my-sreq         _         _        _
+@scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
 @scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
 _        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
 _     _     _     _     _     _

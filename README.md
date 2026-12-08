@@ -8,6 +8,8 @@ It helps in two smaller ways as well. My elbow gets a break, because the Extras 
 
 The same Thumbless layout is implemented twice: for any laptop or desktop keyboard (with [kanata](https://github.com/jtroo/kanata)), and for the ZSA Moonlander (in its own firmware).
 
+Thumbless is made for Linux, and both versions are tested there. It mostly works on macOS too; the one thing that doesn't is the screen brightness keys, which I leave as an exercise for an ambitious Mac user. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
+
 [![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](cheatsheet.html)
 
 ## The ideas, in one minute

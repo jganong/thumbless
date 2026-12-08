@@ -1,6 +1,6 @@
 # Thumbless: the design
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Linux is the reference system: everything here works there with either version. On macOS everything works except screen brightness. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
 ## Goals
 
@@ -79,8 +79,10 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
-- Screen brightness: up on Tab, down on Caps Lock. (On macOS the kanata version leaves these alone, since Macs have their own brightness keys.)
-- Screenshots: Print Screen on `p`. Meta+Shift+4 on `o`, which is Cmd+Shift+4, the macOS screenshot shortcut; Macs have no Print Screen key, so on macOS `p` does nothing.
+- Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version. (A starting point for an ambitious Mac user: macOS changes the brightness with F14 and F15, which PC keyboards call Scroll Lock and Pause, but on Linux those don't change the brightness.)
+- Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
+  - macOS, Cmd+Shift+4: Meta (`s d f`), then Shift (`s f`), then `4`.
+  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ## The Clear key
 

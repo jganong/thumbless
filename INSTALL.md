@@ -2,6 +2,8 @@
 
 Thumbless runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper for Linux, macOS and Windows. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
 
+Thumbless is made for and tested on Linux. On macOS everything works except the screen brightness keys. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
+
 **ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0), add it to your account, and flash it as usual.
 
 ## Before you start
@@ -121,7 +123,7 @@ To start it at boot, create `/Library/LaunchDaemons/com.kanata.plist`, replacing
 sudo launchctl load /Library/LaunchDaemons/com.kanata.plist
 ```
 
-On a Mac, Meta is Cmd and Alt is Option.
+On a Mac, Meta is Cmd and Alt is Option. The Extras brightness keys (Tab and Caps Lock) do nothing on a Mac.
 
 ## Windows
 
