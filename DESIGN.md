@@ -12,7 +12,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row. Three more keys get special jobs: the key above Tab is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row, for easier-to-reach function keys (F1, F2 and so on). Three more keys get special jobs: the key above Tab is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
