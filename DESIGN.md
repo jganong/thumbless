@@ -27,7 +27,7 @@ Everything not listed types what is printed on it.
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl | sticky Shift, sticky Ctrl | no holding |
 | Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left; which key this is varies by keyboard |
-| Alt, Meta (laptop only) | sticky Alt, sticky Meta | every modifier is sticky, chord or key |
+| Alt, Meta | sticky Alt, sticky Meta | every modifier is sticky, chord or key |
 
 ## Chords
 
