@@ -17,8 +17,7 @@ Kanata needs permission to read the keyboard and to create a virtual one.
 
 ```bash
 # 1. Install kanata (or download it from https://github.com/jtroo/kanata/releases)
-#    Arch:   sudo pacman -S kanata      (or yay -S kanata)
-#    Other:  cargo install kanata
+#    or build it: cargo install kanata
 
 # 2. Check that kanata accepts the layout file
 kanata --check --cfg ~/.config/kanata/thumbless.kbd
@@ -138,6 +137,8 @@ On a Mac, Meta is Cmd and Alt is Option.
 4. To start it automatically, press Win+R, type `shell:startup`, and put a shortcut to that command in the folder that opens.
 
 On Windows, Meta is the Windows key.
+
+**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, and it can't be told to leave one alone. The Moonlander already runs Thumbless in its own firmware, so kanata would remap its keys a second time (for example, Numbers `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
 
 ## If something goes wrong
 

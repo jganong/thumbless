@@ -12,7 +12,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives on the keys that every keyboard has: the letter block, plus one column to each side of it (Tab, Caps Lock and Shift on the left; `[`, `'` and `/` on the right), plus the number row. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives on the keys that every keyboard has: the letter block, plus one column to each side of it (Tab, Caps Lock and Shift on the left; `[`, `'` and Shift on the right), plus the number row. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -31,19 +31,19 @@ Everything not listed types what is printed on it.
 
 ## Chords
 
-Each chord uses two or three fingers of one hand (Shift skips the middle finger), and every chord exists for both hands, mirrored. Chords are order-independent: the keys just have to go down within about 50 ms of each other.
+Each chord uses two or three keys of one hand (Shift skips the key in between), and every chord exists for both hands, mirrored. Chords are order-independent: the keys just have to go down within about 50 ms of each other.
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
-| Numbers layer | `d` `f` | `j` `k` | home row, index + middle |
+| Numbers layer | `d` `f` | `j` `k` | home row |
 | Symbols layer | `e` `r` | `u` `i` | the row above |
 | Extras layer | `c` `v`, `x` `c` | `m` `,` | the row below |
 | Ctrl | `s` `d` | `k` `l` | |
-| Shift | `s` `f` | `j` `l` | skips the middle finger |
+| Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-Extras is the two keys under the index and middle fingers. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so the kanata version accepts both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
+Extras is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
 
 Every chord produces a sticky key: it lasts for one key press, or for as long as the chord is held.
 
@@ -78,7 +78,8 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Arrows on `h j k l`, as in the vim editor: `h` left, `j` down, `k` up, `l` right.
 - Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
-- Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
+- Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`. Stop on `z` (Moonlander only: kanata has no Stop key, so there `z` does nothing).
+- Screen brightness: up on Tab, down on Caps Lock. (On macOS the kanata version leaves these alone, since Macs have their own brightness keys.)
 - Screenshots: Print Screen on `p`. Meta+Shift+4 on `o`, which is Cmd+Shift+4, the macOS screenshot shortcut; Macs have no Print Screen key, so on macOS `p` does nothing.
 
 ## The Clear key
@@ -93,6 +94,8 @@ The two engines need different implementations of this spec:
 If you build Thumbless on another QMK keyboard, use the Num Lock macro. In the Moonlander source it is `ST_MACRO_0` in [`moonlander/keymap.c`](moonlander/keymap.c): `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
 
 ## Timing
+
+These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear.
 
 | Setting | Value | Notes |
 |---|---|---|

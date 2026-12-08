@@ -2,7 +2,7 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard keyboard.**
 
-I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without them: Space, Enter, Backspace and the modifiers are all on keys within one row of the home row. Each layer is a chord of my two strongest fingers, index and middle, pressed together on the home row or one row up or down.
+I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without them: Space, Enter, Backspace and the modifiers are all on keys within one row of the home row. Each layer is a chord of two neighbouring keys: `d`+`f` on the home row, `e`+`r` on the row above, or the keys under `d` and `f` on the row below (and the same on the right hand).
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
@@ -49,7 +49,7 @@ See the picture above, the [printable cheat sheet](cheatsheet.html), or [DESIGN.
 - **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Press both at once with the side of your pinky for Ctrl+Shift, which is what terminals use for copy and paste (Ctrl+Shift+C / V).
 - **If `s`+`f` is hard for stiff fingers**, the real Shift keys are sticky too, and so is Ctrl.
 - **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work. `;` is on the home row, so the pinky presses it without stretching.
-- **Sticky keys lapse after a moment** (1 s for modifiers, 1.5 s for layers). If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of the file.
+- **With kanata, sticky keys lapse after a moment** (1 s for modifiers, 1.5 s for layers). If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of the file. On the Moonlander they don't lapse: they stay on until the next key, or until you tap Clear.
 
 ## One layout, two keyboards
 

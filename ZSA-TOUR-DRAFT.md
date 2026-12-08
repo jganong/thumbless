@@ -4,7 +4,7 @@ Draft material for the ZSA keyboard tour. Everything in [brackets] is for you to
 
 ## Short version (about 100 words)
 
-> Thumbless is a Moonlander layout for typing without thumbs. I'm a senior, and both my thumbs and my elbow hurt on a standard keyboard, so I built a layout where nothing needs a thumb, nothing needs holding, and everything is within one row of the home row. Every modifier and layer is a sticky key made by a chord of two or three keys under one hand: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer, `a`+`s`+`d` is Alt. Space is on `;` and Enter on `'`. A Clear key in the top-left corner cancels any sticky key I hit by mistake. The same layout runs on my laptop through kanata, so I can switch keyboards several times a day without thinking.
+> Thumbless is a Moonlander layout for typing without thumbs. I'm a senior, and both my thumbs hurt on a standard keyboard, so I built a layout where nothing needs a thumb, nothing needs holding, and everything is within one row of the home row. Every modifier and layer is a sticky key made by a chord of two or three keys under one hand: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer, `a`+`s`+`d` is Alt. Space is on `;` and Enter on `'`. A Clear key in the top-left corner cancels any sticky key I hit by mistake. The same layout runs on my laptop through kanata, so I can switch keyboards several times a day without thinking.
 
 ## Longer answers
 
@@ -12,7 +12,7 @@ Draft material for the ZSA keyboard tour. Everything in [brackets] is for you to
 [A sentence or two about yourself and your work.] I spend a lot of my day in a terminal, [and ...].
 
 **Why this layout?**
-Both my thumbs hurt, and so does my elbow. On a standard keyboard the thumbs hit the space bar thousands of times a day, and Shift, Ctrl and Enter mean pinky stretches and holding keys down. I wanted a layout where none of that is required.
+Both my thumbs hurt. On a standard keyboard the thumbs hit the space bar thousands of times a day, and Shift, Ctrl and Enter mean pinky stretches and holding keys down. I wanted a layout where none of that is required.
 
 **What's the core idea?**
 Three things:
@@ -30,4 +30,4 @@ One rule: the layout only uses keys both keyboards have. The laptop's extra keys
 Start with the sticky Shift and Ctrl, Backspace on Caps Lock, and the Clear key; the chords and layers come with practice. Hold a chord down if you want a sticky key to stay on. And if your thumbs are having a good day, use them some of the time, so no single finger does all the work.
 
 **Where can people get it?**
-[Repository URL.] The Oryx layout is at https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0.
+The layout and its documentation are at https://github.com/jganong/thumbless. The Oryx layout is at https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0.

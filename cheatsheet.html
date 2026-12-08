@@ -98,9 +98,10 @@ footer{color:var(--mute);font-size:14px}
       <h2>Good to know</h2>
       <p style="margin:0 0 8px">Everything that moved is still there: <b>` [ ; '</b> are on Numbers, <b>~ { : "</b> on Symbols. The space bar and Enter key still work.</p>
       <p style="margin:0 0 8px">Uncoloured keys on a layer do what they do on the base layer: on Extras, <b>;</b> is still Space and <b>'</b> still Enter.</p>
-      <p style="margin:0 0 8px">Sticky modifiers lapse after 1 second and layers after 1.5 seconds.</p>
+      <p style="margin:0 0 8px">With kanata, sticky modifiers lapse after 1 second and layers after 1.5 seconds. On the Moonlander they stay on until the next key.</p>
       <p style="margin:0 0 8px">Ctrl + Shift: press both corner keys at once with the side of your pinky.</p>
       <p style="margin:0">Screenshots: Extras <b>p</b> is Print Screen. On a Mac, use Extras <b>o</b> (⌘⇧4) instead.</p>
+      <p style="margin:8px 0 0">Extras <b>Tab</b> and <b>Caps</b> are screen brightness up and down. Extras <b>z</b> (media Stop) works only on the Moonlander.</p>
     </section>
   </div>
 </div>
@@ -120,7 +121,7 @@ const LAYERS={
   base:{c:'var(--base)',keys:{caps:'Bksp','[':'Esc',';':'Space',"'":'Enter',lsft:'Shift',rsft:'Shift'}},
   num:{c:'var(--num)',keys:Object.assign(fk('',1),{u:'7',i:'8',o:'9',p:'0',j:'4',k:'5',l:'6',m:'1',',':'2','.':'3',a:'`',s:'\\',d:'[',f:']',g:'-',h:'=',';':';',"'":"'"})},
   sym:{c:'var(--sym)',keys:Object.assign(fk('⇧',1),{u:'&',i:'*',o:'(',p:')',j:'$',k:'%',l:'^',m:'!',',':'@','.':'#',a:'~',s:'|',d:'{',f:'}',g:'_',h:'+',';':':',"'":'"'})},
-  ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'🖱️ ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'🖱️ ←',d:'🖱️ ↓',f:'🖱️ →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
+  ext:{c:'var(--ext)',keys:{tab:'Bright +',caps:'Bright −',z:'Stop',q:'Prev',w:'Next',e:'🖱️ ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'🖱️ ←',d:'🖱️ ↓',f:'🖱️ →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrows=h=>{const m=h.match(/^(.+) ([←↑→↓])$/);return m?`<span class="two"><small>${m[1]}</small><span class="ar">${m[2]}</span></span>`:h.replace(/[←↑→↓]/g,'<span class="ar">$&</span>')};

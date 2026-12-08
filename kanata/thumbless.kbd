@@ -26,7 +26,8 @@
   ;; own firmware, configured in ZSA Oryx:
   ;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
   ;; The Moonlander is excluded here so kanata doesn't remap its keys a
-  ;; second time.
+  ;; second time. This works on Linux and macOS only: the standard Windows
+  ;; kanata remaps every keyboard, so stop it while using the Moonlander.
   linux-dev-names-exclude (
      "ZSA Technology Labs Moonlander Mark I"
   )
@@ -52,6 +53,8 @@
   (defalias
     ;; Safe to define here; macOS won't parse it
     my-sreq prtsc
+    scr-up  brup     ;; screen brightness
+    scr-dn  brdown
     www-bck  bck
   )
 )
@@ -61,6 +64,8 @@
 (platform (macos)
   (defalias
     my-sreq XX
+    scr-up  XX       ;; Macs have screen brightness on their own keys
+    scr-dn  XX
     www-bck  M-[
   )
 )
@@ -86,6 +91,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
   osft (one-shot $sticky-mod-ms lsft)
   octl (one-shot $sticky-mod-ms lctl)
   oalt (one-shot $sticky-mod-ms lalt)
+  oalr (one-shot $sticky-mod-ms ralt)  ;; right hand: Right Alt, as on the Moonlander
   omet (one-shot $sticky-mod-ms lmet)
 
   ;; One-shot layers
@@ -111,7 +117,7 @@ XX        1        2         3        4        5        6        7        8     
 tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
 bspc       a        s         d        f        g        h        j        k        l        spc       ret       _
 @osft     z        x         c        v        b        n        m        ,        .        /         @osft
-@octl  @octl  @oalt  @omet  @oalt  @omet
+@octl  @octl  @oalt  @omet  @oalr  @omet
 )
 
 (deflayer numbers
@@ -130,11 +136,14 @@ _        _         _        _        _        _        _        S-1      S-2    
 _     _     _     _     _     _
 )
 
+;; Extras Tab and Caps Lock are screen brightness up and down.
+;; Extras z is Media Stop on the Moonlander; kanata has no Stop key, so
+;; here it does nothing (XX).
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
-_        prev      next     @mmup    @www-bck volu    pgup      home     ins       M-S-4    @my-sreq         _         _        _
-_        pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
-_        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
+@scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       M-S-4    @my-sreq         _         _        _
+@scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
+_        XX        mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
 _     _     _     _     _     _
 )
 
@@ -147,7 +156,7 @@ _     _     _     _     _     _
   (k l)     @octl $chord-ms all-released ()
 
   (a s d)     @oalt   $chord-ms all-released ()
-  (k l ;)     @oalt   $chord-ms all-released ()
+  (k l ;)     @oalr   $chord-ms all-released ()
 
   (s d f)     @omet   $chord-ms all-released ()
   (j k l)     @omet   $chord-ms all-released ()
