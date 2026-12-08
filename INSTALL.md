@@ -10,10 +10,12 @@ Thumbless is made for and tested on Linux. On macOS the typing, chords, layers a
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
-3. **Choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. That key differs between keyboards. The file assumes it is Right Ctrl (`rctl`). On many laptops it is the Up arrow (`up`) or the Right arrow (`rght`) instead. Look at your keyboard, then open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Extras layer as well.
+3. **Choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. That key differs between keyboards. The file assumes it is Right Ctrl (`rctl`). On some laptops it is the Up arrow (`up`) or the Right arrow (`rght`) instead. Look at your keyboard, then open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Extras layer as well.
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
+
+These steps follow kanata's Linux guide but haven't been tested; NixOS (below) is what Thumbless is used on.
 
 Kanata needs permission to read the keyboard and to create a virtual one.
 
@@ -65,13 +67,12 @@ NixOS has a kanata module. In `configuration.nix`:
 services.kanata = {
   enable = true;
   keyboards.thumbless = {
-    # devices = [ "/dev/input/by-path/..." ];  # optional: leave out to use all keyboards
     configFile = ./thumbless.kbd;
   };
 };
 ```
 
-Then run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`.
+Then run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`. With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
 ## macOS
 
