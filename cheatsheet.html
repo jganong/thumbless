@@ -31,7 +31,7 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .k.inh{background:var(--blank);color:var(--ink);font-weight:400}
 .ar{font-size:1.7em;line-height:.7;font-weight:700;vertical-align:-.08em}
 .k .two{display:flex;flex-direction:column;align-items:center;gap:2px}
-.k .two small{font-size:11px;font-weight:700;line-height:1}
+.k .two small{font-size:16px;font-weight:400;line-height:1}
 .k .two .ar{font-size:22px;line-height:.8}
 .k.on{background:color-mix(in srgb,var(--c) 14%,var(--cap));border-color:color-mix(in srgb,var(--c) 55%,var(--edge));color:var(--c)}
 .k.clear{background:var(--ink);border-color:var(--ink);color:var(--bg)}
@@ -120,7 +120,7 @@ const LAYERS={
   base:{c:'var(--base)',keys:{caps:'Bksp','[':'Esc',';':'Space',"'":'Enter',lsft:'Shift',rsft:'Shift'}},
   num:{c:'var(--num)',keys:Object.assign(fk('',1),{u:'7',i:'8',o:'9',p:'0',j:'4',k:'5',l:'6',m:'1',',':'2','.':'3',a:'`',s:'\\',d:'[',f:']',g:'-',h:'=',';':';',"'":"'"})},
   sym:{c:'var(--sym)',keys:Object.assign(fk('⇧',1),{u:'&',i:'*',o:'(',p:')',j:'$',k:'%',l:'^',m:'!',',':'@','.':'#',a:'~',s:'|',d:'{',f:'}',g:'_',h:'+',';':':',"'":'"'})},
-  ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'Mouse ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'Mouse ←',d:'Mouse ↓',f:'Mouse →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
+  ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'🖱️ ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'🖱️ ←',d:'🖱️ ↓',f:'🖱️ →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrows=h=>{const m=h.match(/^(.+) ([←↑→↓])$/);return m?`<span class="two"><small>${m[1]}</small><span class="ar">${m[2]}</span></span>`:h.replace(/[←↑→↓]/g,'<span class="ar">$&</span>')};
