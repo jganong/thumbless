@@ -1,6 +1,6 @@
 # Thumbless: the design
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Linux is the reference system: everything here works there with either version. On macOS everything works except screen brightness. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media, browser Back and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
 ## Goals
 
@@ -93,7 +93,7 @@ The two engines need different implementations of this spec:
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
 - **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock is F14 on a Mac, which dims the screen; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
-If you build Thumbless on another QMK keyboard, use the Num Lock macro. In the Moonlander source it is `ST_MACRO_0` in [`moonlander/keymap.c`](moonlander/keymap.c): `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
+If you build Thumbless on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander source it is `ST_MACRO_0` in [`moonlander/keymap.c`](moonlander/keymap.c): `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
 
 ## Timing
 
