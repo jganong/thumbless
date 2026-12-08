@@ -6,10 +6,10 @@
 /* VOICE everyday reference card, calm and legible for older eyes
    IDEA the printed legend card that comes in a keyboard's box: real keycaps, one colour per layer
    PICTURE the keyboards themselves, drawn as keycaps, one per layer, with what each key types
-   COLOUR white ground, near-black ink, warm grey caps; blue Numbers, vermilion Symbols, green Extras
+   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers, red Symbols, magenta Extras
    TYPE Atkinson Hyperlegible (designed for low vision) for everything
    LAYOUT title and rules across the top, chords beside the base keyboard; three layer keyboards below; one landscape page in print */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#1f5ad1,#86a8ff);--sym:light-dark(#d2401a,#ff8f6b);--ext:light-dark(#17824f,#5fd39a);--base:light-dark(#16181b,#eceae5)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#17824f,#5fd39a);--sym:light-dark(#c62828,#ff7b6e);--ext:light-dark(#a3238f,#f08ad9);--base:light-dark(#16181b,#eceae5)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -28,6 +28,8 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .k{flex:var(--w) var(--w) 0;height:54px;border-radius:8px;background:var(--cap);border:1px solid var(--edge);border-bottom-width:3px;position:relative;display:flex;align-items:center;justify-content:center;padding:14px 3px 2px;text-align:center;font-weight:700;font-size:15px;line-height:1.05}
 .k i{position:absolute;top:3px;left:6px;font-style:normal;font-weight:400;font-size:12px;color:var(--mute)}
 .k.off{background:var(--blank);color:var(--mute);font-weight:400}
+.k.inh{background:var(--blank);color:var(--ink);font-weight:400}
+.ar{font-size:1.7em;line-height:.7;font-weight:700;vertical-align:-.08em}
 .k.on{background:color-mix(in srgb,var(--c) 14%,var(--cap));border-color:color-mix(in srgb,var(--c) 55%,var(--edge));color:var(--c)}
 .k.clear{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .k.clear i{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
@@ -74,7 +76,7 @@ footer{color:var(--mute);font-size:14px}
     <section>
       <h2>Base layer <small>only the keys in black change</small></h2>
       <div class="scroll"><div class="kb" id="kb-base"></div></div>
-      <p class="note">Ctrl is sticky too: bottom-left, and on the key under right Shift, whatever it's labelled on your keyboard.</p>
+      <p class="note">Ctrl is sticky too: bottom-left, and on the key under right Shift, whatever it's labelled on your keyboard. On a laptop, the Alt and Meta keys are sticky as well.</p>
     </section>
     <section class="chords">
       <h2>Chords</h2>
@@ -92,6 +94,7 @@ footer{color:var(--mute);font-size:14px}
     <section>
       <h2>Good to know</h2>
       <p style="margin:0 0 8px">Everything that moved is still there: <b>` [ ; '</b> are on Numbers, <b>~ { : "</b> on Symbols. The space bar and Enter key still work.</p>
+      <p style="margin:0 0 8px">Uncoloured keys on a layer do what they do on the base layer: on Extras, <b>;</b> is still Space and <b>'</b> still Enter.</p>
       <p style="margin:0 0 8px">Sticky modifiers lapse after 1 second and layers after 1.5 seconds.</p>
       <p style="margin:0 0 8px">Ctrl + Shift: press both corner keys at once with the side of your pinky.</p>
       <p style="margin:0">Screenshots: Extras <b>p</b> is Print Screen. On a Mac, use Extras <b>o</b> (⌘⇧4) instead.</p>
@@ -117,14 +120,21 @@ const LAYERS={
   ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'Mouse ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'Mouse ←',d:'Mouse ↓',f:'Mouse →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arrows=h=>h.replace(/[←↑→↓]/g,'<span class="ar">$&</span>');
 const key=(id,w,L)=>{
   if(!id)return `<div class="gap" style="--w:${w}"></div>`;
   const cap=id in CAP?CAP[id]:id;
   if(id==='grv')return `<div class="k clear" style="--w:${w}"><i>${esc(cap)}</i>Clear</div>`;
   const out=L.keys[id];
-  if(out===undefined)return `<div class="k off" style="--w:${w}">${esc(cap)}</div>`;
+  if(out===undefined){
+    if(L===LAYERS.base||!L.keys)return `<div class="k off" style="--w:${w}">${esc(cap)}</div>`;
+    // not on this layer: falls through to what the base layer types
+    const b=LAYERS.base.keys[id];
+    return b===undefined||b===cap?`<div class="k inh" style="--w:${w}">${esc(cap)}</div>`
+      :`<div class="k inh" style="--w:${w}"><i>${esc(cap)}</i>${esc(b)}</div>`;
+  }
   const lab=cap?`<i>${esc(cap)}</i>`:'';
-  return `<div class="k on" style="--w:${w};--c:${L.c}">${lab}${esc(out)}</div>`;
+  return `<div class="k on" style="--w:${w};--c:${L.c}">${lab}${arrows(esc(out))}</div>`;
 };
 const draw=(el,name)=>{
   const L=LAYERS[name];

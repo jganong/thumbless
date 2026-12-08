@@ -2,7 +2,7 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard keyboard.**
 
-I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without them: Space, Enter, Backspace and the modifiers are all on keys my fingers reach from the home row. Each layer is a chord of my two strongest fingers, index and middle, pressed together on the home row or one row up or down.
+I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without them: Space, Enter, Backspace and the modifiers are all on keys within one row of the home row. Each layer is a chord of my two strongest fingers, index and middle, pressed together on the home row or one row up or down.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
@@ -12,8 +12,8 @@ The same Thumbless layout is implemented twice: for any laptop or desktop keyboa
 
 ## The ideas, in one minute
 
-- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. The same goes for Ctrl, Alt and Meta. Nothing is ever held down unless you want it to be.
-- **Chords instead of stretches.** Press two neighbouring keys at the same moment to get a modifier or a layer: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer. Fingers stay on the home row.
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. Nothing is ever held down unless you want it to be.
+- **Chords instead of stretches.** Press two or three keys of one hand at the same moment to get a modifier or a layer: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer, `a`+`s`+`d` is Alt. Every chord is on the home row or the row just above or below it.
 - **One pattern for the layers.** Home row = Numbers, one row up = Symbols, one row down = Extras (arrows, mouse, media). Symbols are just Numbers with Shift held.
 - **No thumbs required.** `;` types Space and `'` types Enter, so neither thumb is needed. The space bar still works whenever your thumbs are up to it.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the top-left key (`` ` ``, above Tab). It cancels any sticky key and types nothing.
@@ -21,6 +21,21 @@ The same Thumbless layout is implemented twice: for any laptop or desktop keyboa
 ## Installation
 
 For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/) if you'd rather build it yourself or port it to another QMK keyboard.
+
+On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
+
+## Try it in one minute
+
+Open a blank document in any editor. In the table, `+` means press the keys together, and → means let go, then press the next key.
+
+| Try | What to expect |
+|---|---|
+| Tap Shift, let go, then tap `a` | `A` appears. |
+| Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
+| `d`+`f` → `j`, then `e`+`r` → `j` | `4$` appears: the same key gives `4` on the Numbers layer and `$` on Symbols. |
+| `s`+`d` → Clear (the top-left key) → `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+
+Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
 
 ## The whole layout
 

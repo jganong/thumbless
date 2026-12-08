@@ -4,7 +4,7 @@ Draft material for the ZSA keyboard tour. Everything in [brackets] is for you to
 
 ## Short version (about 100 words)
 
-> Thumbless is a Moonlander layout for typing without thumbs. I'm a senior, and both my thumbs and my elbow hurt on a standard keyboard, so I built a layout where nothing needs a thumb, nothing needs holding, and fingers stay on the home row. Every modifier and layer is a sticky key made by a chord of two neighbouring keys: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer. Space is on `;` and Enter on `'`. A Clear key in the top-left corner cancels any sticky key I hit by mistake. The same layout runs on my laptop through kanata, so I can switch keyboards several times a day without thinking.
+> Thumbless is a Moonlander layout for typing without thumbs. I'm a senior, and both my thumbs and my elbow hurt on a standard keyboard, so I built a layout where nothing needs a thumb, nothing needs holding, and everything is within one row of the home row. Every modifier and layer is a sticky key made by a chord of two or three keys under one hand: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer, `a`+`s`+`d` is Alt. Space is on `;` and Enter on `'`. A Clear key in the top-left corner cancels any sticky key I hit by mistake. The same layout runs on my laptop through kanata, so I can switch keyboards several times a day without thinking.
 
 ## Longer answers
 
@@ -17,7 +17,7 @@ Both my thumbs hurt, and so does my elbow. On a standard keyboard the thumbs hit
 **What's the core idea?**
 Three things:
 1. *Sticky keys everywhere.* I never hold a modifier. I tap it, let go, and press the next key.
-2. *Chords on the home row.* Two neighbouring keys pressed together give a modifier or a layer, and every chord exists for both hands. The layers follow a pattern: home row for Numbers, the row above for Symbols, the row below for Extras. Symbols are simply the Numbers layer with Shift held.
+2. *Chords near the home row.* Two or three keys of one hand pressed together give a modifier or a layer, and every chord exists for both hands. The layers follow a pattern: home row for Numbers, the row above for Symbols, the row below for Extras. Symbols are simply the Numbers layer with Shift held.
 3. *No thumbs.* Space is on `;` and Enter on `'`. The Moonlander's thumb keys also type Space, for the days my thumbs feel better.
 
 **What was the hardest problem?**

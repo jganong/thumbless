@@ -2,7 +2,8 @@
 ;; Thumbless keyboard layout
 ;;   https://github.com/jganong/thumbless
 ;;
-;;   - Sticky Shift and Ctrl; Caps Lock is Backspace; ` is Clear.
+;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
+;;   - Caps Lock is Backspace; ` is Clear.
 ;;   - Space on ;  Enter on '  Esc on [  (no thumbs needed)
 ;;   - Numbers layer (d+f or j+k) and Symbols layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
@@ -65,7 +66,8 @@
 )
 
 ;; ADAPT TO YOUR KEYBOARD: the last line below lists `rctl` (right Ctrl)
-;; so the right hand also gets a sticky Ctrl. On a laptop whose key
+;; so the right hand also gets a sticky Ctrl. Every user has to choose
+;; this key, because keyboards differ. On a laptop whose key
 ;; directly under right Shift is something else (often `up` or `rght`),
 ;; you can name that key instead, so the side of the right pinky can press
 ;; Shift+Ctrl together, mirroring the left hand. Doing so takes that key's
@@ -75,7 +77,7 @@ grv      1        2         3         4         5         6     7         8     
 tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
 caps      a        s         d         f         g         h     j         k         l         ;         '         ret
 lsft      z        x         c         v         b         n     m         ,         .         /         rsft
-lctl      rctl
+lctl      rctl      lalt      lmet      ralt      rmet
 )
 
 (defalias
@@ -109,7 +111,7 @@ XX        1        2         3        4        5        6        7        8     
 tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
 bspc       a        s         d        f        g        h        j        k        l        spc       ret       _
 @osft     z        x         c        v        b        n        m        ,        .        /         @osft
-@octl  @octl
+@octl  @octl  @oalt  @omet  @oalt  @omet
 )
 
 (deflayer numbers
@@ -117,7 +119,7 @@ XX       f1        f2       f3       f4       f5        f6       f7       f8    
 _        _        _         _        _        _         _        7        8        9        0         f12      _        _
 _        grv       \        [        ]         -        =        4        5        6        scln      '        _
 _        _        _         _        _         _        _        1        2        3        _         _
-_     _
+_     _     _     _     _     _
 )
 
 (deflayer symbols
@@ -125,7 +127,7 @@ XX       S-f1      S-f2     S-f3     S-f4     S-f5     S-f6     S-f7     S-f8   
 _        _         _        _        _        _        _        S-7      S-8      S-9      S-0       S-f12     _        _
 _        S-grv     S-\      S-[      S-]      S--      S-=      S-4      S-5      S-6      S-scln    S-'       _
 _        _         _        _        _        _        _        S-1      S-2      S-3      _        _
-_     _
+_     _     _     _     _     _
 )
 
 (deflayer extras
@@ -133,7 +135,7 @@ XX       _         _        _        _        _        _         _        _     
 _        prev      next     @mmup    @www-bck volu    pgup      home     ins       M-S-4    @my-sreq         _         _        _
 _        pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
 _        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
-_     _
+_     _     _     _     _     _
 )
 
 (defchordsv2

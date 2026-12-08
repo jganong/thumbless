@@ -7,7 +7,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
 2. **No holding.** Every modifier and layer is sticky (a "one-shot"): tap it, release, press the next key.
 3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
-4. **Fingers stay on the home row.** Modifiers and layers come from chords of neighbouring keys.
+4. **Everything within one row of the home row.** Modifiers and layers come from chords of two or three keys under one hand, on the home row or the row just above or below it.
 5. **Same habits on every keyboard.** See the shared-keys rule below.
 
 ## The shared-keys rule
@@ -26,10 +26,12 @@ Everything not listed types what is printed on it.
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl | sticky Shift, sticky Ctrl | no holding |
+| Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left; which key this is varies by keyboard |
+| Alt, Meta (laptop only) | sticky Alt, sticky Meta | every modifier is sticky, chord or key |
 
 ## Chords
 
-All chords use neighbouring fingers of one hand, and every chord exists for both hands, mirrored. Chords are order-independent: the keys just have to go down within about 50 ms of each other.
+Each chord uses two or three fingers of one hand (Shift skips the middle finger), and every chord exists for both hands, mirrored. Chords are order-independent: the keys just have to go down within about 50 ms of each other.
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
@@ -53,9 +55,31 @@ Toggles (press once to turn a modifier or layer on, press again to turn it off) 
 
 ## Layers
 
-- **Numbers:** a numpad under the right hand (`7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`). Under the left hand: `` ` `` `\` `[` `]` `-` on `a s d f g` and `=` on `h`. `;` and `'` stay at their usual positions. F1–F11 are on the number row and F12 is right of `p`.
-- **Symbols:** exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember: `!@#` on `m , .`, `$%^` on `j k l`, `&*()` on `u i o p`, `~ | { } _ +` on the left, Shift+F-keys on top.
-- **Extras:** arrows on `h j k l`; Home/End, PgUp/PgDn and Ins/Del next to them; mouse movement on `e s d f` with clicks on `x c v`; media keys (play, previous, next, volume, mute) and browser back on the left; Print Screen on `p`, and Meta+Shift+4 on `o` (Cmd+Shift+4, the macOS screenshot shortcut, since Macs have no Print Screen key; on macOS, `p` does nothing).
+A key that a layer doesn't list types what it types on the base layer. For example, on Extras, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+
+### Numbers (`d`+`f` or `j`+`k`)
+
+- Number row: F1 to F11 on `1` to `-`. F12 is on `[` (right of `p`).
+- Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
+- Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
+- `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
+
+### Symbols (`e`+`r` or `u`+`i`)
+
+Exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
+
+- Number row: Shift+F1 to Shift+F11 on `1` to `-`. Shift+F12 is on `[`.
+- Right hand: `& * ( )` on `u i o p`, `$ % ^` on `j k l`, `! @ #` on `m , .`.
+- Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
+- `:` on `;` and `"` on `'`.
+
+### Extras (`c`+`v`, `x`+`c` or `m`+`,`)
+
+- Arrows on `h j k l`, as in the vim editor: `h` left, `j` down, `k` up, `l` right.
+- Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
+- Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
+- Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
+- Screenshots: Print Screen on `p`. Meta+Shift+4 on `o`, which is Cmd+Shift+4, the macOS screenshot shortcut; Macs have no Print Screen key, so on macOS `p` does nothing.
 
 ## The Clear key
 

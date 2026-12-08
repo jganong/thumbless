@@ -7,8 +7,9 @@ Thumbless runs on [kanata](https://github.com/jtroo/kanata), a free keyboard rem
 ## Before you start
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
-2. Save it as `~/.config/kanata/kanata.kbd`, or anywhere you like.
-3. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
+2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
+3. **Choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. That key differs between keyboards. The file assumes it is Right Ctrl (`rctl`). On many laptops it is the Up arrow (`up`) or the Right arrow (`rght`) instead. Look at your keyboard, then open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Extras layer as well.
+4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
 
@@ -20,7 +21,7 @@ Kanata needs permission to read the keyboard and to create a virtual one.
 #    Other:  cargo install kanata
 
 # 2. Check that kanata accepts the layout file
-kanata --check --cfg ~/.config/kanata/kanata.kbd
+kanata --check --cfg ~/.config/kanata/thumbless.kbd
 
 # 3. Permissions
 sudo groupadd -f uinput
@@ -31,7 +32,7 @@ sudo modprobe uinput
 # Log out and back in, then check with: groups
 
 # 4. Try it (Left Ctrl + Space + Esc stops it)
-kanata --cfg ~/.config/kanata/kanata.kbd
+kanata --cfg ~/.config/kanata/thumbless.kbd
 ```
 
 To start it automatically, create `~/.config/systemd/user/kanata.service`:
@@ -41,7 +42,7 @@ To start it automatically, create `~/.config/systemd/user/kanata.service`:
 Description=Kanata keyboard remapper (Thumbless)
 
 [Service]
-ExecStart=/usr/bin/kanata --cfg %h/.config/kanata/kanata.kbd
+ExecStart=/usr/bin/kanata --cfg %h/.config/kanata/thumbless.kbd
 Restart=on-failure
 
 [Install]
@@ -83,7 +84,7 @@ On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the 
    Kanata's [release notes](https://github.com/jtroo/kanata/releases) say which driver version each release needs. If they don't match, install that driver version directly.
 2. Check that kanata accepts the layout file:
    ```bash
-   kanata --check --cfg ~/.config/kanata/kanata.kbd
+   kanata --check --cfg ~/.config/kanata/thumbless.kbd
    ```
 3. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
    ```bash
@@ -93,7 +94,7 @@ On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the 
 4. **Important:** open Karabiner-Elements → **Devices** and *uncheck* your physical keyboards, so that kanata can use them instead.
 5. Give your terminal **Input Monitoring** permission (System Settings → Privacy & Security), then run:
    ```bash
-   sudo kanata --cfg ~/.config/kanata/kanata.kbd
+   sudo kanata --cfg ~/.config/kanata/thumbless.kbd
    ```
 
 To start it at boot, create `/Library/LaunchDaemons/com.kanata.plist`, replacing `YOURNAME`:
@@ -108,7 +109,7 @@ To start it at boot, create `/Library/LaunchDaemons/com.kanata.plist`, replacing
   <array>
     <string>/opt/homebrew/bin/kanata</string>
     <string>--cfg</string>
-    <string>/Users/YOURNAME/.config/kanata/kanata.kbd</string>
+    <string>/Users/YOURNAME/.config/kanata/thumbless.kbd</string>
   </array>
   <key>RunAtLoad</key><true/>
   <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
@@ -143,4 +144,4 @@ On Windows, Meta is the Windows key.
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
 - **"Permission denied" on Linux:** you're not in the `input` and `uinput` groups yet. Log out and back in.
 - **Nothing changes:** check that kanata is running and that `kanata --check` reports the config as valid.
-- **One key on your laptop isn't where the file expects:** the files have a comment marked `ADAPT TO YOUR KEYBOARD` for the one key that varies between laptops.
+- **The key under right Shift isn't Ctrl:** see step 3 of [Before you start](#before-you-start).
