@@ -30,6 +30,9 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .k.off{background:var(--blank);color:var(--mute);font-weight:400}
 .k.inh{background:var(--blank);color:var(--ink);font-weight:400}
 .ar{font-size:1.7em;line-height:.7;font-weight:700;vertical-align:-.08em}
+.k .two{display:flex;flex-direction:column;align-items:center;gap:2px}
+.k .two small{font-size:11px;font-weight:700;line-height:1}
+.k .two .ar{font-size:22px;line-height:.8}
 .k.on{background:color-mix(in srgb,var(--c) 14%,var(--cap));border-color:color-mix(in srgb,var(--c) 55%,var(--edge));color:var(--c)}
 .k.clear{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .k.clear i{color:color-mix(in srgb,var(--bg) 65%,var(--ink))}
@@ -58,7 +61,7 @@ footer{color:var(--mute);font-size:14px}
   .rules{font-size:11px;margin-bottom:8px;gap:2px 16px}
   .top,.layers{gap:10px 16px}.layers{margin-top:10px}
   .kb{min-width:0;gap:3px}.row{gap:3px}
-  .k{height:34px;font-size:10px;border-radius:5px;padding-top:10px}.k i{font-size:8px;top:1px;left:3px}
+  .k{height:34px;font-size:10px;border-radius:5px;padding-top:10px}.k i{font-size:8px;top:1px;left:3px}.k .two small{font-size:8px}.k .two .ar{font-size:14px}
   .chords{padding:8px 10px}.chords table{font-size:11px}.chords th{font-size:10px}.chords td{padding:2px 0}
   .mini span{font-size:10px}.note,footer{font-size:9px}
 }
@@ -120,7 +123,7 @@ const LAYERS={
   ext:{c:'var(--ext)',keys:{q:'Prev',w:'Next',e:'Mouse ↑',r:'Back',t:'Vol +',y:'PgUp',u:'Home',i:'Ins',o:'⌘⇧4',p:'PrtSc',a:'Play',s:'Mouse ←',d:'Mouse ↓',f:'Mouse →',g:'Mute',h:'←',j:'↓',k:'↑',l:'→',x:'Click L',c:'Click M',v:'Click R',b:'Vol −',n:'PgDn',m:'End',',':'Del'}}
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const arrows=h=>h.replace(/[←↑→↓]/g,'<span class="ar">$&</span>');
+const arrows=h=>{const m=h.match(/^(.+) ([←↑→↓])$/);return m?`<span class="two"><small>${m[1]}</small><span class="ar">${m[2]}</span></span>`:h.replace(/[←↑→↓]/g,'<span class="ar">$&</span>')};
 const key=(id,w,L)=>{
   if(!id)return `<div class="gap" style="--w:${w}"></div>`;
   const cap=id in CAP?CAP[id]:id;
