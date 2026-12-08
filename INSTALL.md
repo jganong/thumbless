@@ -75,6 +75,8 @@ Then run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`.
 
 ## macOS
 
+These notes worked at one time, but they haven't been retested recently. If something has changed, kanata's own [macOS setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-macos.md) is the reference.
+
 On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the rest of Karabiner.
 
 1. Install the driver and kanata:
@@ -127,22 +129,9 @@ On a Mac, Meta is Cmd and Alt is Option. The Extras brightness keys (Tab and Cap
 
 ## Windows
 
-Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there yet. The steps below should work. If something doesn't, please [open an issue](https://github.com/jganong/thumbless/issues).
+Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Follow kanata's own [usage instructions](https://github.com/jtroo/kanata#usage) and its [tips for running it in the background](https://github.com/jtroo/kanata/discussions/193), using `thumbless.kbd` as the config file. If something doesn't work, please [open an issue](https://github.com/jganong/thumbless/issues). On Windows, Meta is the Windows key.
 
-1. Download `kanata.exe` from [kanata's releases](https://github.com/jtroo/kanata/releases).
-2. Put it in a folder together with your `.kbd` file. In a terminal in that folder, check that kanata accepts the file:
-   ```
-   kanata.exe --check --cfg thumbless.kbd
-   ```
-3. Then run it:
-   ```
-   kanata.exe --cfg thumbless.kbd
-   ```
-4. To start it automatically, press Win+R, type `shell:startup`, and put a shortcut to that command in the folder that opens.
-
-On Windows, Meta is the Windows key.
-
-**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, and it can't be told to leave one alone. The Moonlander already runs Thumbless in its own firmware, so kanata would remap its keys a second time (for example, Numbers `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
+**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, so it would remap the Moonlander's keys a second time (for example, Numbers `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
 
 ## If something goes wrong
 
