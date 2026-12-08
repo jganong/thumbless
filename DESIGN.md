@@ -78,7 +78,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Arrows on `h j k l`, as in the vim editor: `h` left, `j` down, `k` up, `l` right.
 - Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
-- Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`. Stop on `z` (Moonlander only: kanata has no Stop key, so there `z` does nothing).
+- Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
 - Screen brightness: up on Tab, down on Caps Lock. (On macOS the kanata version leaves these alone, since Macs have their own brightness keys.)
 - Screenshots: Print Screen on `p`. Meta+Shift+4 on `o`, which is Cmd+Shift+4, the macOS screenshot shortcut; Macs have no Print Screen key, so on macOS `p` does nothing.
 
