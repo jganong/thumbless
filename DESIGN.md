@@ -55,7 +55,7 @@ Toggles (press once to turn a modifier or layer on, press again to turn it off) 
 
 - **Numbers:** a numpad under the right hand (`7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`). Under the left hand: `` ` `` `\` `[` `]` `-` on `a s d f g` and `=` on `h`. `;` and `'` stay at their usual positions. F1–F11 are on the number row and F12 is right of `p`.
 - **Symbols:** exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember: `!@#` on `m , .`, `$%^` on `j k l`, `&*()` on `u i o p`, `~ | { } _ +` on the left, Shift+F-keys on top.
-- **Extras:** arrows on `h j k l`; Home/End, PgUp/PgDn and Ins/Del next to them; mouse movement on `e s d f` with clicks on `x c v`; media keys (play, previous, next, volume, mute) and browser back on the left; Print Screen on `p`.
+- **Extras:** arrows on `h j k l`; Home/End, PgUp/PgDn and Ins/Del next to them; mouse movement on `e s d f` with clicks on `x c v`; media keys (play, previous, next, volume, mute) and browser back on the left; Print Screen on `p`, and Meta+Shift+4 on `o` (Cmd+Shift+4, the macOS screenshot shortcut, since Macs have no Print Screen key; on macOS, `p` does nothing).
 
 ## The Clear key
 

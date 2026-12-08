@@ -55,15 +55,11 @@
   )
 )
 
-(defalias
-  ;; Safe to use macos shortcuts here
-  osx-crosshair (macro lmet lshift 4)
-)
-
+;; macOS has no Print Screen key, so there Extras-p does nothing; Mac users
+;; take screenshots with Extras-o (Cmd+Shift+4).
 (platform (macos)
   (defalias
-    ;; Safe to use macos shortcuts here
-    my-sreq @osx-crosshair
+    my-sreq XX
     www-bck  M-[
   )
 )
@@ -134,7 +130,7 @@ _     _
 
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
-_        prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
+_        prev      next     @mmup    @www-bck volu    pgup      home     ins       M-S-4    @my-sreq         _         _        _
 _        pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
 _        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
 _     _
