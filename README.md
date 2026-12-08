@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbles
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
-The same Thumbless layout is implemented twice: for any laptop or desktop keyboard (with [kanata](https://github.com/jtroo/kanata)), and for the ZSA Moonlander (in its own firmware).
+The same Thumbless layout is implemented twice: for ordinary laptop and desktop keyboards (with [kanata](https://github.com/jtroo/kanata); tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard), and for the ZSA Moonlander (in its own firmware).
 
 Thumbless is made for Linux, and both versions are tested there. It mostly works on macOS too; the one thing that doesn't is the screen brightness keys, which I leave as an exercise for an ambitious Mac user. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
@@ -22,7 +22,7 @@ Thumbless is made for Linux, and both versions are tested there. It mostly works
 
 ## Installation
 
-For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/) if you'd rather build it yourself or port it to another QMK keyboard.
+For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/), for anyone who wants to build it themselves or port it to another QMK keyboard (neither has been tried).
 
 On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
 
@@ -41,7 +41,7 @@ Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps 
 
 ## The whole layout
 
-See the picture above, the [printable cheat sheet](cheatsheet.html), or [DESIGN.md](DESIGN.md) for a text version of every key that works with screen readers.
+See the picture above, the [printable cheat sheet](cheatsheet.html), or [DESIGN.md](DESIGN.md) for a plain-text version of every key, which also suits screen readers.
 
 ## Tips
 
@@ -59,7 +59,7 @@ I switch between a laptop and a ZSA Moonlander several times a day, so the layou
 
 > **The layout uses only the keys both keyboards share.** Keys that exist only on the laptop (the big Enter key, `]`, `\`, the space bar) keep their normal jobs. They never get new ones.
 
-That rule is why Enter is on `'`: on the Moonlander there is no key past `'` on the home row. It also means the layout fits almost any keyboard with the standard letter block. [DESIGN.md](DESIGN.md) describes it in words, so you can build it on another keyboard too.
+That rule is why Enter is on `'`: on the Moonlander there is no key past `'` on the home row. [DESIGN.md](DESIGN.md) describes it in words, so you can build it on another keyboard too.
 
 ## Credits and license
 

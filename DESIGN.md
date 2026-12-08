@@ -12,7 +12,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives on the keys that every keyboard has: the letter block, plus one column to each side of it (Tab, Caps Lock and Shift on the left; `[`, `'` and Shift on the right), plus the number row. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row. Three more keys get special jobs: the key above Tab is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -22,7 +22,7 @@ Everything not listed types what is printed on it.
 |---|---|---|
 | Top-left (`` ` `` on a laptop) | **Clear** (see below) | a "never mind" key for sticky keys |
 | Caps Lock | Backspace | Backspace without a pinky stretch |
-| Right of `p` (`[`) | Esc | Esc without leaving the letter block |
+| Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl | sticky Shift, sticky Ctrl | no holding |
