@@ -13,7 +13,7 @@
 ;;     PgUp/PgDn, Del/Ins, mouse movement and clicks, media keys,
 ;;     screen brightness, and Print Screen.
 ;; All chords make sticky keys: chord, let go, press the next key.
-;; Hold the chord to keep it on. The key above Tab (` ~) is Clear.
+;; Hold the chord to keep it on. The ` key (above Tab) is Clear.
 ;;
 ;; The same layout for the ZSA Moonlander (built into its firmware):
 ;;   https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0
@@ -113,7 +113,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
   mmrt (movemouse-accel-right 1 1000 1 12)
 )
 
-;; The key above Tab (` ~) is XX (does nothing) on every layer.
+;; The ` key (above Tab) is XX (does nothing) on every layer.
 ;; Pressing it uses up any active sticky key without typing anything, so
 ;; it is the "never mind" key for a sticky modifier or layer hit by mistake.
 ;; (` and ~ are still available on the Numbers and Symbols layers.)

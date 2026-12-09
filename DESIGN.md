@@ -5,14 +5,14 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 ## Goals
 
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
-2. **No holding.** Every modifier and layer is sticky (a "one-shot"): tap it, release, press the next key.
+2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next key. It lasts for one key press, or for as long as you hold it.
 3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
 4. **Everything within one row of the home row.** Modifiers and layers come from chords of two or three keys under one hand, on the home row or the row just above or below it.
 5. **Same habits on every keyboard.** See the shared-keys rule below.
 
 ## The shared-keys rule
 
-The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row, for easier-to-reach function keys (F1, F2 and so on). Three more keys get special jobs: the key above Tab is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row, for easier-to-reach function keys (F1, F2 and so on). Three more keys get special jobs: the `` ` `` key (above Tab) is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -20,13 +20,13 @@ Everything not listed types what is printed on it.
 
 | Position | Types | Why |
 |---|---|---|
-| Above Tab (`` ` ``) | **Clear** (see below) | a "never mind" key for sticky keys |
+| `` ` `` (above Tab) | **Clear** (see below) | a "never mind" key for sticky keys |
 | Caps Lock | Backspace | Backspace without a pinky stretch |
 | Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl | sticky Shift, sticky Ctrl | no holding |
-| Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left; which key this is varies by keyboard |
+| Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left |
 | Alt, Meta | sticky Alt, sticky Meta | every modifier is sticky, chord or key |
 
 ## Chords
@@ -44,8 +44,6 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
 Extras is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
-
-Every chord produces a sticky key: it lasts for one key press, or for as long as the chord is held.
 
 ## Sticky keys, not toggles
 
@@ -86,7 +84,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 
 ## The Clear key
 
-**Spec:** the key above Tab cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
+**Spec:** the `` ` `` key (above Tab) cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
 
 The two engines need different implementations of this spec:
 
