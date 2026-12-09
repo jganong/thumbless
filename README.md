@@ -32,24 +32,25 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ## Try it in two minutes
 
-Open a blank document in any editor. In the table, `+` means press the keys together, and → means let go, then press the next key.
+Open a blank document in any editor.
 
 | Try | What to expect |
 |---|---|
-| Tap Shift, let go, then tap `a` | `A` appears. |
+| Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
+| Press `s`+`f` together, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
 | Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
-| `d`+`f` → `j`, then `e`+`r` → `j` | `4$` appears: the same key gives `4` on the Numbers layer and `$` on Symbols. |
-| `c`+`v` → `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
-| `s`+`d` → Clear (the top-left key) → `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+| Press `d`+`f` together, then tap `j`; then press `e`+`r` together, then tap `j` | `4$` appears: the same key gives `4` on the Numbers layer and `$` on Symbols. |
+| Press `c`+`v` together, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
+| Press `s`+`d` together, then tap Clear (the top-left key), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
-Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
+Start with sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
 
 ## Tips
 
 - **Made a mistake with a sticky key?** Tap Clear (the top-left key). It cancels any sticky modifier or layer and types nothing.
 - **Sticky keys add up.** Chord one sticky key after another and they combine: `s`+`f` (Shift), then `a`+`s`+`d` (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** A sticky key normally lasts for one key press. If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Press both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then `m`+`,` → `c` clicks the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Press both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then press `m`+`,` together and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 - **If `s`+`f` is hard for stiff fingers**, the real Shift keys are sticky too, and so is Ctrl.
 - **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work. `;` is on the home row, so the pinky presses it without stretching.
 - **With kanata, sticky keys lapse after a moment** (1 s for modifiers, 1.5 s for layers). If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of the file. On the Moonlander they don't lapse: they stay on until the next key, or until you tap Clear.
