@@ -39,7 +39,8 @@ Open a blank document in any editor.
 | Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
 | Press `s`+`f` together, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
 | Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
-| Press `d`+`f` together, then tap `j`; then press `e`+`r` together, then tap `j` | `4$` appears: the same key gives `4` on the Numbers layer and `$` on Symbols. |
+| Press `d`+`f` together, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
+| Press `e`+`r` together, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 | Press `c`+`v` together, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
 | Press `s`+`d` together, then tap Clear (the top-left key), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
