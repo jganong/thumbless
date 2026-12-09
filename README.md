@@ -16,7 +16,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 ## The ideas, in one minute
 
-- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. Nothing is ever held down unless you want it to be.
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: hold a chord or modifier to keep it on for several keys in a row.
 - **Chords instead of stretches.** Press two or three keys of one hand at the same moment to get a modifier or a layer: `s`+`d` is Ctrl, `d`+`f` is the Numbers layer, `a`+`s`+`d` is Alt. Every chord is on the home row or the row just above or below it.
 - **One pattern for the layers.** Home row = Numbers, one row up = Symbols, one row down = Extras (arrows, mouse, media). Symbols are just Numbers with Shift held.
 - **No thumbs required.** `;` types Space and `'` types Enter, so neither thumb is needed. The space bar still works whenever your thumbs are up to it.
