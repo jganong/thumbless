@@ -10,7 +10,7 @@ The same Thumbless layout is implemented twice: for ordinary laptop and desktop 
 
 Thumbless is made for Linux, and both versions are tested there. On macOS the typing, chords, layers and Clear work. The screen brightness keys don't, which I leave as an exercise for an ambitious Mac user, and the media, browser Back and mouse keys haven't been checked there. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
-[![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](cheatsheet.html)
+[![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 ## The ideas, in one minute
 
@@ -41,7 +41,7 @@ Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps 
 
 ## The whole layout
 
-See the picture above, the [printable cheat sheet](cheatsheet.html), or [DESIGN.md](DESIGN.md) for a plain-text version of every key, which also suits screen readers.
+See the picture above, the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html), or [DESIGN.md](DESIGN.md) for a plain-text version of every key, which also suits screen readers.
 
 ## Tips
 
