@@ -12,6 +12,8 @@ Thumbless is made for Linux, and both versions are tested there. On macOS the ty
 
 [![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
 
+Click the picture for the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html). [DESIGN.md](DESIGN.md) has a plain-text version of every key, which also suits screen readers.
+
 ## The ideas, in one minute
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. Nothing is ever held down unless you want it to be.
@@ -38,10 +40,6 @@ Open a blank document in any editor. In the table, `+` means press the keys toge
 | `s`+`d` → Clear (the top-left key) → `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
 Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
-
-## The whole layout
-
-See the picture above, the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html), or [DESIGN.md](DESIGN.md) for a plain-text version of every key, which also suits screen readers.
 
 ## Tips
 
