@@ -78,8 +78,8 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
 - Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
-  - macOS, Cmd+Shift+4: Meta (`s d f`), then Symbols (`e r`), then `j` ($, which is Shift+4).
-  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`s f`), then `s`.
+  - macOS, Cmd+Shift+4: Meta (`j k l`), then Symbols (`e r`), then `j` ($, which is Shift+4).
+  - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ## The Clear key
 
