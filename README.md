@@ -14,7 +14,7 @@ Thumbless is made for Linux, and both versions are tested there. On macOS the ty
 
 Click the picture for the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html). [DESIGN.md](DESIGN.md) has a plain-text version of every key, which also suits screen readers.
 
-## The ideas, in one minute
+## The ideas, in two minutes
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: hold a chord or modifier to keep it on for several keys in a row.
 - **Chords instead of the keys around the space bar.** The modifier keys on either side of the space bar (Ctrl, Alt and Meta) are painful for me to press, so each one also has an optional chord, and so do Shift and the layers. A chord (also called a combo) is two or three keys of one hand pressed at the same moment: `s`+`d` is Ctrl, `a`+`s`+`d` is Alt, `d`+`f` is the Numbers layer. Every chord is on the home row or the row just above or below it.
@@ -28,7 +28,7 @@ For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](
 
 On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
 
-## Try it in one minute
+## Try it in two minutes
 
 Open a blank document in any editor. In the table, `+` means press the keys together, and → means let go, then press the next key.
 
