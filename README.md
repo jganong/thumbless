@@ -44,8 +44,6 @@ Open a blank document in any editor.
 | Press `c`+`v` together, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
 | Press `s`+`d` together, then tap Clear (the top-left key), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
-Start with sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
-
 ## Tips
 
 - **Made a mistake with a sticky key?** Tap Clear (the top-left key). It cancels any sticky modifier or layer and types nothing.
