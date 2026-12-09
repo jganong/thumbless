@@ -7,7 +7,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 1. **No thumbs needed.** The thumbs are the problem joint, so nothing requires them.
 2. **No holding.** Every modifier and layer, chord or key, is sticky (a "one-shot"): tap it, release, press the next key. It lasts for one key press, or for as long as you hold it.
 3. **No pinky stretches.** Backspace, Space, Enter and Esc are all reachable without the pinky leaving its home position by more than one key.
-4. **Everything within one row of the home row.** Modifiers and layers come from chords of two or three keys under one hand, on the home row or the row just above or below it.
+4. **Everything within one row of the home row.** Modifiers and layers come from chords on the home row or the row just above or below it.
 5. **Same habits on every keyboard.** See the shared-keys rule below.
 
 ## The shared-keys rule
@@ -25,9 +25,8 @@ Everything not listed types what is printed on it.
 | Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
-| Shift, Ctrl | sticky Shift, sticky Ctrl | no holding |
+| Shift, Ctrl, Alt, Meta | sticky versions of themselves | no holding |
 | Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left |
-| Alt, Meta | sticky Alt, sticky Meta | every modifier is sticky, chord or key |
 
 ## Chords
 
@@ -77,7 +76,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
-- Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version. (A starting point for an ambitious Mac user: macOS changes the brightness with F14 and F15, which PC keyboards call Scroll Lock and Pause, but on Linux those don't change the brightness.)
+- Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
   - macOS, Cmd+Shift+4: Meta (`s d f`), then Shift (`s f`), then `4`.
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
@@ -89,7 +88,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 The two engines need different implementations of this spec:
 
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
-- **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock is F14 on a Mac, which dims the screen; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
+- **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
 If you build Thumbless on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander source it is `ST_MACRO_0` in [`moonlander/keymap.c`](moonlander/keymap.c): `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
 
