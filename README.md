@@ -38,6 +38,7 @@ Open a blank document in any editor. In the table, `+` means press the keys toge
 | Tap Shift, let go, then tap `a` | `A` appears. |
 | Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
 | `d`+`f` → `j`, then `e`+`r` → `j` | `4$` appears: the same key gives `4` on the Numbers layer and `$` on Symbols. |
+| `c`+`v` → `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
 | `s`+`d` → Clear (the top-left key) → `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
 Start with the first two rows: sticky Shift, Space on `;` and Backspace on Caps Lock. Add the chords and layers once those feel natural.
