@@ -2,7 +2,7 @@
 
 Thumbless runs on [kanata](https://github.com/jtroo/kanata), a free keyboard remapper for Linux, macOS and Windows. Kanata reads your keyboard, applies the layout, and passes the result to your computer. Your keyboard itself is not changed, and stopping kanata gives you your normal keyboard back.
 
-Thumbless is made for and tested on Linux. On macOS the typing, chords, layers and Clear work; the screen brightness keys don't, and the media, browser Back and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander, but it hasn't been tested.
+Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, chords, layers and Clear work; the screen brightness keys don't, and the media, browser Back and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander, but it hasn't been tested.
 
 **ZSA Moonlander owners:** you don't need any of this. Open the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0), add it to your account, and flash it as usual.
 
@@ -15,68 +15,38 @@ Thumbless is made for and tested on Linux. On macOS the typing, chords, layers a
 
 ## Linux
 
-These steps follow kanata's Linux guide but haven't been tested; NixOS (below) is what Thumbless is used on.
-
-Kanata needs permission to read the keyboard and to create a virtual one.
+Thumbless is used on NixOS (below). On other distributions, install kanata and set it up with kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md), which covers the permissions kanata needs and how to start it automatically. Use `thumbless.kbd` as the config file, and check it first:
 
 ```bash
-# 1. Install kanata (or download it from https://github.com/jtroo/kanata/releases)
-#    or build it: cargo install kanata
-
-# 2. Check that kanata accepts the layout file
 kanata --check --cfg ~/.config/kanata/thumbless.kbd
-
-# 3. Permissions
-sudo groupadd -f uinput
-sudo usermod -aG input,uinput "$USER"
-echo 'KERNEL=="uinput", MODE="0660", GROUP="uinput", OPTIONS+="static_node=uinput"' \
-  | sudo tee /etc/udev/rules.d/99-kanata.rules
-sudo modprobe uinput
-# Log out and back in, then check with: groups
-
-# 4. Try it
-kanata --cfg ~/.config/kanata/thumbless.kbd
 ```
 
-To start it automatically, create `~/.config/systemd/user/kanata.service`:
-
-```ini
-[Unit]
-Description=Kanata keyboard remapper (Thumbless)
-
-[Service]
-ExecStart=/usr/bin/kanata --cfg %h/.config/kanata/thumbless.kbd
-Restart=on-failure
-
-[Install]
-WantedBy=default.target
-```
-
-```bash
-systemctl --user daemon-reload
-systemctl --user enable --now kanata
-```
-
-(Adjust the path in `ExecStart` if `which kanata` says something else.) Kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md) covers the details.
+These generic steps haven't been tested with Thumbless.
 
 ### NixOS
 
-NixOS has a kanata module. In `configuration.nix`:
+NixOS has a kanata module, which also sets up the permissions kanata needs.
+
+1. Save `thumbless.kbd` next to your `configuration.nix` (usually in `/etc/nixos/`). If your configuration is a flake, also run `git add thumbless.kbd`: a flake can only see files that git tracks.
+2. Check the file. The module doesn't check a config file you provide, so do it yourself:
+   ```bash
+   nix run nixpkgs#kanata -- --check --cfg ./thumbless.kbd
+   ```
+3. Add this to `configuration.nix`:
+   ```nix
+   services.kanata = {
+     enable = true;
+     keyboards.thumbless.configFile = ./thumbless.kbd;
+   };
+   ```
+4. Run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`: `systemctl status kanata-thumbless` shows whether it's running, and `journalctl -u kanata-thumbless` shows its messages.
+
+With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
+
+**Your right-hand Ctrl key, done by Nix.** Instead of editing your copy of the file for step 3 of [Before you start](#before-you-start), you can let Nix make the change. This module reads `thumbless.kbd` unchanged and swaps in your key, here the Right arrow (`rght`). The `assert` stops the rebuild if a newer `thumbless.kbd` no longer contains the line, so the swap can't silently stop working:
 
 ```nix
-services.kanata = {
-  enable = true;
-  keyboards.thumbless = {
-    configFile = ./thumbless.kbd;
-  };
-};
-```
-
-Then run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`. With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
-
-Instead of editing your copy of the file for step 3 of [Before you start](#before-you-start), you can let Nix make the change. This reads `thumbless.kbd` unchanged and swaps in your key, here the Right arrow (`rght`). The `assert` stops the rebuild if a newer `thumbless.kbd` no longer contains the line, so the swap can't silently stop working:
-
-```nix
+{ lib, pkgs, ... }:
 let
   published = builtins.readFile ./thumbless.kbd;
   from = "lctl      rctl";
@@ -87,7 +57,10 @@ let
     pkgs.writeText "thumbless.kbd" (builtins.replaceStrings [ from ] [ to ] published);
 in
 {
-  services.kanata.keyboards.thumbless.configFile = thumblessKbd;
+  services.kanata = {
+    enable = true;
+    keyboards.thumbless.configFile = thumblessKbd;
+  };
 }
 ```
 
@@ -156,6 +129,5 @@ Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Fo
 ## If something goes wrong
 
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
-- **"Permission denied" on Linux:** you're not in the `input` and `uinput` groups yet. Log out and back in.
 - **Nothing changes:** check that kanata is running and that `kanata --check` reports the config as valid.
 - **The key under right Shift isn't Ctrl:** see step 3 of [Before you start](#before-you-start).
