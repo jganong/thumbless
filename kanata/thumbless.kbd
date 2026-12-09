@@ -113,7 +113,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
   mmrt (movemouse-accel-right 1 1000 1 12)
 )
 
-;; The top-left key (` ~, above Tab) is XX (does nothing) on every layer.
+;; The key above Tab (` ~) is XX (does nothing) on every layer.
 ;; Pressing it uses up any active sticky key without typing anything, so
 ;; it is the "never mind" key for a sticky modifier or layer hit by mistake.
 ;; (` and ~ are still available on the Numbers and Symbols layers.)

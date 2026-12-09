@@ -22,7 +22,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 - **A number pad under your right hand.** Even after 50 years of typing, I have trouble hitting the number keys accurately. So there is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 - **No thumbs required.** `;` types Space and `'` types Enter, so neither thumb is needed. The space bar still works whenever your thumbs are up to it. Space on `;` is maybe the hardest thing to get used to in Thumbless, but Space is the most frequent key of all, so I gave it the easiest key I could find.
-- **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the top-left key (`` ` ``, above Tab). It cancels any sticky key and types nothing.
+- **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the key above Tab (`` ` ``). It cancels any sticky key and types nothing.
 
 ## Installation
 
@@ -42,11 +42,11 @@ Open a blank document in any editor.
 | Press `d`+`f` together, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
 | Press `e`+`r` together, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 | Press `c`+`v` together, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold `c`+`v` and tap `h` a few times to move further. |
-| Press `s`+`d` together, then tap Clear (the top-left key), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+| Press `s`+`d` together, then tap Clear (the key above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
 ## Tips
 
-- **Made a mistake with a sticky key?** Tap Clear (the top-left key). It cancels any sticky modifier or layer and types nothing.
+- **Made a mistake with a sticky key?** Tap Clear (the key above Tab). It cancels any sticky modifier or layer and types nothing.
 - **Sticky keys add up.** Chord one sticky key after another and they combine: `s`+`f` (Shift), then `a`+`s`+`d` (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** A sticky key normally lasts for one key press. If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
 - **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Press both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then press `m`+`,` together and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).

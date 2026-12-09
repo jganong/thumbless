@@ -20,7 +20,7 @@ Everything not listed types what is printed on it.
 
 | Position | Types | Why |
 |---|---|---|
-| Top-left (`` ` `` on a laptop) | **Clear** (see below) | a "never mind" key for sticky keys |
+| Above Tab (`` ` ``) | **Clear** (see below) | a "never mind" key for sticky keys |
 | Caps Lock | Backspace | Backspace without a pinky stretch |
 | Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
@@ -86,7 +86,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 
 ## The Clear key
 
-**Spec:** the top-left key cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
+**Spec:** the key above Tab cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
 
 The two engines need different implementations of this spec:
 
