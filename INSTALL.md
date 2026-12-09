@@ -74,6 +74,25 @@ services.kanata = {
 
 Then run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`. With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
+Instead of editing your copy of the file for step 3 of [Before you start](#before-you-start), you can let Nix make the change. This reads `thumbless.kbd` unchanged and swaps in your key, here the Right arrow (`rght`). The `assert` stops the rebuild if a newer `thumbless.kbd` no longer contains the line, so the swap can't silently stop working:
+
+```nix
+let
+  published = builtins.readFile ./thumbless.kbd;
+  from = "lctl      rctl";
+  to = "lctl      rght";   # your key under right Shift
+  thumblessKbd =
+    assert lib.assertMsg (lib.hasInfix from published)
+      "thumbless.kbd no longer contains '${from}'";
+    pkgs.writeText "thumbless.kbd" (builtins.replaceStrings [ from ] [ to ] published);
+in
+{
+  services.kanata.keyboards.thumbless.configFile = thumblessKbd;
+}
+```
+
+With this swap, kanata no longer handles the physical Right Ctrl key, so it types a plain, non-sticky Ctrl. The author's NixOS laptop uses a variant that adds `rght` instead of replacing `rctl`, so both keys are sticky Ctrl. Adding a key means adding it to `defsrc` and one more column to every layer: `@octl` on the base layer, `_` on the others.
+
 ## macOS
 
 These notes worked at one time, but they haven't been retested recently. If something has changed, kanata's own [macOS setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-macos.md) is the reference.
