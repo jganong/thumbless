@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without using my thumbs, unless I want to.
 
-A chord is two or three keys of one hand pressed together, like `s`+`d` for Ctrl. Thumbless has chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too. Every chord is within one row of the home row, and so are Space, Enter and Backspace.
+A chord (also called a combo) is two or three keys of one hand pressed together, like `s`+`d` for Ctrl. Thumbless has chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too. Every chord is within one row of the home row, and so are Space, Enter and Backspace.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
@@ -19,7 +19,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 ## The ideas, in two minutes
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down.
-- **Chords instead of the keys around the space bar.** The modifier keys on either side of the space bar (Ctrl, Alt and Meta) are painful for me to press, so each one also has an optional chord, and so do Shift and the layers. A chord (also called a combo) is two or three keys of one hand pressed at the same moment: `s`+`d` is Ctrl, `a`+`s`+`d` is Alt, `d`+`f` is the Numbers layer. Every chord is on the home row or the row just above or below it.
+- **Chords instead of the keys around the space bar.** The modifier keys on either side of the space bar (Ctrl, Alt and Meta) are painful for me to press, so each one also has an optional chord.
 - **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (`d`+`f` or `j`+`k`), one row up for Symbols (`e`+`r` or `u`+`i`), one row down for Extras (arrows, mouse, media).
 - **A number pad under your right hand.** Even after 50 years of typing, I have trouble hitting the number keys accurately. So there is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
