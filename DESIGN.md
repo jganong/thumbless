@@ -76,6 +76,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
+- Microphone mute on `z`. Both versions send F20, which Linux maps to the microphone mute key (XF86AudioMicMute); QMK has no mic-mute keycode of its own. Linux only: on macOS and Windows F20 does nothing unless you bind it.
 - Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
   - macOS, Cmd+Shift+4: Meta (`j k l`), then Symbols (`e r`), then `j` ($, which is Shift+4).
