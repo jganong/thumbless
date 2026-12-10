@@ -11,7 +11,7 @@
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
 ;;   - Extras layer (c+v, x+c or m+,): arrows on h j k l, Home/End,
 ;;     PgUp/PgDn, Del/Ins, mouse movement and clicks, media keys,
-;;     microphone mute, screen brightness, and Print Screen.
+;;     screen brightness, and Print Screen.
 ;; All chords make sticky keys: chord, let go, press the next key.
 ;; Hold the chord to keep it on. The ` key (above Tab) is Clear.
 ;;
@@ -142,13 +142,11 @@ _     _     _     _     _     _
 )
 
 ;; Extras Tab and Caps Lock are screen brightness up and down.
-;; Extras z is microphone mute: F20, which Linux (xkb) maps to
-;; XF86AudioMicMute. The Moonlander sends F20 too (QMK has no mic-mute key).
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
 @scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
 @scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
-_        f20       mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
+_        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
 _     _     _     _     _     _
 )
 
