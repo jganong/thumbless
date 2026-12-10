@@ -4,9 +4,9 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too.
+Space, Enter and Backspace each have a key of their own, within easy reach on the home row.
 
-Space, Enter and Backspace aren't chords: each has a key of its own.
+Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the layers (Numbers, Symbols and Extras) and for the four modifiers (Shift, Ctrl, Alt and Meta). So I don't need the bottom row of the keyboard at all.
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
 
