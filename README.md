@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a stretch.
 
-Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the layers (Numbers, Symbols and Extras) and for the four modifiers (Shift, Ctrl, Alt and Meta). So I don't need the bottom row of the keyboard at all.
+Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the four modifiers (Shift, Ctrl, Alt and Meta) and for three layers: Numbers, Symbols and Extras. A layer gives the keys new jobs for the next key you press: on the Numbers layer, for example, `j` types `4`. So I don't need the bottom row of the keyboard at all.
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
 
@@ -43,18 +43,18 @@ Open a blank document in any editor.
 | Try | What to expect |
 |---|---|
 | Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
-| Press **sf** together, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
+| Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
 | Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
-| Press **df** together, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
-| Press **er** together, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
-| Press **cv** together, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
-| Press **sd** together, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+| Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
+| Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
+| Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
+| Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
 ## Tips
 
 - **Sticky keys add up.** Chord one sticky key after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then press **m,** together and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then tap **m,** at the same moment and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 - **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work.
 - **Keys a layer doesn't change** type what they type on the base layer: on Extras, `;` is still Space and `'` still Enter. The cheat sheet shows them uncoloured.
 - **Screenshots.** Extras `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
