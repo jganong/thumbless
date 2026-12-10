@@ -8,9 +8,7 @@ Each chord in Thumbless is two or three keys of one hand tapped at the same mome
 
 Space, Enter and Backspace aren't chords: each has a key of its own.
 
-Every key I often want to type is within easy reach: on the home row or the row just above or below it.
-
-The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
+Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
