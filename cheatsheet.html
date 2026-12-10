@@ -48,7 +48,7 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .chords td:nth-child(2){white-space:nowrap}
 .chords th:last-child,.chords td:last-child{text-align:right;white-space:nowrap}
 .chords td:last-child .mini{margin:0 0 0 6px}
-.moved{border-collapse:collapse;font-size:16px}.moved th{text-align:left;font-weight:400;color:var(--mute);font-size:14px;padding:0 18px 4px 0}.moved td{padding:3px 18px 3px 0;border-top:1px solid var(--edge)}.moved td:first-child{font-weight:700;white-space:nowrap}
+.moved{margin:0;padding-left:1.1em;font-size:16px;line-height:1.45}.moved li{margin:2px 0}
 .mini{display:inline-flex;gap:3px;margin-right:6px}
 .or{font-size:15px;font-weight:700;color:var(--ink);margin-right:6px}
 .mini span{display:inline-block;min-width:1.7em;padding:1px 5px;border:1px solid var(--edge);border-bottom-width:2px;border-radius:5px;background:var(--cap);text-align:center;font-size:14px}
@@ -67,7 +67,7 @@ footer{color:var(--mute);font-size:14px}
   .top{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.layers{grid-template-columns:repeat(2,minmax(0,1fr))}
   .kb{min-width:0;gap:3px}.row{gap:3px}
   .k{height:29px;font-size:10px;border-radius:5px;padding-top:10px}.k i{font-size:8px;top:1px;left:3px}.k .two small{font-size:8px}.k .two .ar{font-size:14px}
-  .moved{font-size:10px;line-height:1.2}.moved th{font-size:9px;padding-bottom:1px}.moved td{padding:0 14px 0 0}
+  .moved{font-size:10px;line-height:1.25}.moved li{margin:0}
   .chords{padding:8px 10px}.chords table{font-size:11px}.chords th{font-size:10px}.chords td{padding:2px 0}
   .mini span{font-size:10px}.note,footer{font-size:9px}
 }
@@ -101,13 +101,15 @@ footer{color:var(--mute);font-size:14px}
     <section><h2><span class="sw" style="--c:var(--sym)"></span>Symbols <small>e r or u i: Numbers with Shift</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--ext)"></span>Extras <small>c v, x c or m ,</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
     <section>
-      <h2>A few keys in new places</h2>
-      <table class="moved">
-        <tr><th>Key</th><th>Now on</th><th>Shifted, on Symbols</th></tr>
-        <tr><td>-</td><td>Numbers <b>g</b></td><td>_</td></tr><tr><td>`</td><td>Numbers <b>a</b></td><td>~</td></tr><tr><td>\</td><td>Numbers <b>s</b></td><td>|</td></tr><tr><td>[</td><td>Numbers <b>d</b></td><td>{</td></tr><tr><td>]</td><td>Numbers <b>f</b></td><td>}</td></tr><tr><td>;</td><td>Numbers <b>;</b></td><td>:</td></tr><tr><td>'</td><td>Numbers <b>'</b></td><td>"</td></tr>
-        <tr><td>Caps Lock</td><td colspan="2">gone: that key is Backspace</td></tr>
-      </table>
-      <p style="margin:8px 0 0">For keys on the left side of a layer, use the right-hand chord: <b>j k</b> for Numbers, <b>u i</b> for Symbols. The space bar and Enter key still work.</p>
+      <h2>A few keys around the outer edge changed places</h2>
+      <ul class="moved">
+        <li><b>`</b> is now Clear. To type `, tap <b>d f</b> and then <b>a</b>. For ~, tap <b>e r</b> and then <b>a</b>.</li>
+        <li><b>Caps Lock</b> now types Backspace. Caps Lock itself is gone.</li>
+        <li><b>[</b> now types Esc. To type [, tap <b>d f</b> and then <b>d</b>. For {, tap <b>e r</b> and then <b>d</b>.</li>
+        <li><b>;</b> now types Space. To type ;, tap <b>d f</b> and then <b>;</b>. For :, tap <b>e r</b> and then <b>;</b>.</li>
+        <li><b>'</b> now types Enter. To type ', tap <b>d f</b> and then <b>'</b>. For ", tap <b>e r</b> and then <b>'</b>.</li>
+        <li><b>- \ ]</b> still type themselves on a laptop. They are also on Numbers <b>g s f</b>, and _ | } on Symbols <b>g s f</b>.</li>
+      </ul>
     </section>
   </div>
 </div>
