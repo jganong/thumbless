@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without using my thumbs, unless I want to.
 
-Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. Thumbless has chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too. Each chord is sticky: press it, let go, and it applies to the next key.
+Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too. Each chord is sticky: press it, let go, and it applies to the next key.
 
 Space, Enter and Backspace aren't chords: each has a key of its own.
 
