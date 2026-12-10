@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Space, Enter and Backspace each have a key of their own, within easy reach on the home row.
+Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a stretch.
 
 Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. There are chords for the layers (Numbers, Symbols and Extras) and for the four modifiers (Shift, Ctrl, Alt and Meta). So I don't need the bottom row of the keyboard at all.
 
