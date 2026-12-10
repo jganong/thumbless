@@ -2,7 +2,9 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard keyboard.**
 
-I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without them: Space, Enter, Backspace and the layer and modifier chords are all on keys within one row of the home row.
+I'm a senior, and my thumbs hurt when I type on a standard US keyboard. Thumbless lets me type without using my thumbs, unless I want to.
+
+A chord is two or three keys of one hand pressed together, like `s`+`d` for Ctrl. Thumbless has chords for the layers (Numbers, Symbols and Extras) and for all the modifier keys in the bottom row (Ctrl, Alt and Meta), and Shift has one too. Every chord is within one row of the home row, and so are Space, Enter and Backspace.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
 
