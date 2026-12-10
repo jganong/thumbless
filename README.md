@@ -16,7 +16,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 ## The ideas, in two minutes
 
-- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: hold a chord or modifier to keep it on for several keys in a row.
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down.
 - **Chords instead of the keys around the space bar.** The modifier keys on either side of the space bar (Ctrl, Alt and Meta) are painful for me to press, so each one also has an optional chord, and so do Shift and the layers. A chord (also called a combo) is two or three keys of one hand pressed at the same moment: `s`+`d` is Ctrl, `a`+`s`+`d` is Alt, `d`+`f` is the Numbers layer. Every chord is on the home row or the row just above or below it.
 - **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (`d`+`f` or `j`+`k`), one row up for Symbols (`e`+`r` or `u`+`i`), one row down for Extras (arrows, mouse, media).
 - **A number pad under your right hand.** Even after 50 years of typing, I have trouble hitting the number keys accurately. So there is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
@@ -47,9 +47,9 @@ Open a blank document in any editor.
 ## Tips
 
 - **Sticky keys add up.** Chord one sticky key after another and they combine: `s`+`f` (Shift), then `a`+`s`+`d` (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
-- **Hold the chord to keep it on.** A sticky key normally lasts for one key press. If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
+- **Hold the chord to keep it on.** If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
 - **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then press `m`+`,` together and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
-- **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work. `;` is on the home row, so the pinky presses it without stretching.
+- **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work.
 - **Keys a layer doesn't change** type what they type on the base layer: on Extras, `;` is still Space and `'` still Enter. The cheat sheet shows them uncoloured.
 - **Screenshots.** Extras `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is `j`+`k`+`l` (Meta), `e`+`r` (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is `s`+`d`+`f` (Meta), `j`+`l` (Shift), then `s`.
 - **Screen brightness** is on Extras Tab (up) and Caps Lock (down). It works on Linux only.
