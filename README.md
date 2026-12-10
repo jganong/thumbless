@@ -10,7 +10,7 @@ Space, Enter and Backspace aren't chords: each has a key of its own.
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
 
-It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky (one-shot), so the pinky taps Shift or Ctrl instead of holding it down.
+It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier is sticky, so the pinky taps Shift or Ctrl instead of holding it down.
 
 The same Thumbless layout is implemented twice: for ordinary laptop and desktop keyboards (with [kanata](https://github.com/jtroo/kanata); tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard), and for the ZSA Moonlander (in its own firmware).
 
