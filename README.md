@@ -10,7 +10,7 @@ Each chord in Thumbless is two or three keys of one hand tapped at the same mome
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row: on the Numbers layer, `1` to `-` type F1 to F11, and `[` types F12.
 
-It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier and chord is sticky: tap it, let go, and it applies to the next key you press. So the pinky taps Shift or Ctrl instead of holding it down.
+It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky works a little less, because every modifier and chord is sticky: I tap it, let go, and it applies to the next key I press. So my pinky taps Shift or Ctrl instead of holding it down.
 
 The same Thumbless layout is implemented twice: for ordinary laptop and desktop keyboards (with [kanata](https://github.com/jtroo/kanata); tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard), and for the ZSA Moonlander (in its own firmware).
 
