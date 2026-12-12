@@ -24,15 +24,6 @@ I switch between a laptop and a ZSA Moonlander several times a day, so Thumbless
 
 Click the picture for the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html). [DESIGN.md](DESIGN.md) has a plain-text version of every key, which also suits screen readers.
 
-## The ideas
-
-- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down (but you can).
-- **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (**df** or **jk**), one row up for Symbols (**er** or **ui**), one row down for Extras (arrows, mouse, media).
-- **A number pad under your right hand.** There is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
-- **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
-- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is the most frequent key of all, so I gave it the easiest key I could find.
-- **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
-
 ## Installation
 
 The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata) for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
@@ -59,6 +50,12 @@ Open a blank document in any editor.
 
 ## Tips, details and traps
 
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down (but you can).
+- **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (**df** or **jk**), one row up for Symbols (**er** or **ui**), one row down for Extras (arrows, mouse, media).
+- **A number pad under your right hand.** There is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
+- **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
+- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is the most frequent key of all, so I gave it the easiest key I could find.
+- **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
 - **Sticky keys add up.** Chord one sticky key after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
 - **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
