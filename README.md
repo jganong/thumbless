@@ -12,7 +12,7 @@ Each chord in Thumbless is two or three keys of one hand tapped at the same mome
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are the exception, but I almost never use them. At least they're easier to hit now: on the Numbers layer they're on the number row, instead of the tiny row above it.
 
-Even after 50 years of typing I still cannot accurately hit the number row keys, so the Numbers layer adds a number pad under my right hand. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed.
+Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky has an easier time. Holding Shift or Ctrl down with the pinky while other fingers type is harder than tapping it, and because every modifier and chord is sticky, my pinky only has to tap.
 
