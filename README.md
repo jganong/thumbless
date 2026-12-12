@@ -48,7 +48,7 @@ Open a blank document in any editor.
 | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
-## Tips, details and traps
+## Using Thumbless
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing a long number, or pressing an arrow several times.
 - **Sticky keys add up.** Chord one sticky key after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
