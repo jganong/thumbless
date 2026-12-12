@@ -6,9 +6,9 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a painful long pinky reach.
+Every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a painful long pinky reach.
 
-Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are the exception, but I almost never use them. At least they're easier to hit now: on the Numbers layer they're on the number row, instead of the tiny row above it.
+The function keys are the exception, but I almost never use them. At least they're easier to hit now: on the Numbers layer they're on the number row, instead of the tiny row above it.
 
 Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The modifier keys on either side of the space bar are painful for me to press, so all four modifiers (Shift, Ctrl, Alt and Meta) have chords, and so do the three layers: Numbers, Symbols and Extras. A layer gives the keys new jobs for the next key you press: on the Numbers layer, for example, `j` types `4`. So I don't need the bottom row of the keyboard, the one with the space bar, at all.
 
