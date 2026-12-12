@@ -8,7 +8,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 Every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a painful long pinky reach.
 
-Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The modifier keys on either side of the space bar are painful for me to press, so all four modifiers (Shift, Ctrl, Alt and Meta) have chords, and so do the three layers: Numbers, Symbols and Extras. A layer gives the keys new jobs for the next key you press: on the Numbers layer, for example, `j` types `4`. So I don't need the bottom row of the keyboard, the one with the space bar, at all.
+I don't need the bottom row of the keyboard, the one with the space bar, at all. The modifier keys on either side of the space bar cause me a lot of thumb pain, so I made chords for all four modifiers (Shift, Ctrl, Alt and Meta). A chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key you press: on the Numbers layer, for example, `j` types `4`.
 
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
