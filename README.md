@@ -22,7 +22,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 ## The ideas
 
-- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down.
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down (but you can).
 - **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (**df** or **jk**), one row up for Symbols (**er** or **ui**), one row down for Extras (arrows, mouse, media).
 - **A number pad under your right hand.** Even after 50 years of typing, I have trouble hitting the number keys accurately. So there is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
@@ -53,7 +53,8 @@ Open a blank document in any editor.
 
 - **Sticky keys add up.** Chord one sticky key after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
 - **Hold the chord to keep it on.** If you hold the chord down, it stays on for as long as you hold it: handy for typing a long number, or pressing an arrow several times.
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes. On Linux there is an even shorter way to paste: select some text, then tap **m,** at the same moment and tap `c` to click the middle mouse button, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. Smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
+- **Paste on Linux without copying.** Select some text, then tap **m,** at the same moment and tap `c` to click the middle mouse button. That pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 - **Switch between `;` and the space bar.** Putting Space on `;` takes the load off your thumbs, but space is about one keystroke in six. If your thumbs are having a good day, use the space bar some of the time, so no single finger does all the work.
 - **Keys a layer doesn't change** type what they type on the base layer: on Extras, `;` is still Space and `'` still Enter. The cheat sheet shows them uncoloured.
 - **Screenshots.** Extras `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
