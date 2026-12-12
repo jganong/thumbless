@@ -2,19 +2,21 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard US keyboard.**
 
+## Why I made this
+
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
 Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a painful long pinky reach.
 
 Each chord in Thumbless is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The modifier keys on either side of the space bar are painful for me to press, so all four modifiers (Shift, Ctrl, Alt and Meta) have chords, and so do the three layers: Numbers, Symbols and Extras. A layer gives the keys new jobs for the next key you press: on the Numbers layer, for example, `j` types `4`. So I don't need the bottom row of the keyboard, the one with the space bar, at all.
 
-Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row, on the Numbers layer.
+Every key I often want to type is within easy reach: on the home row or the row just above or below it. The function keys are an exception, but they are easier to reach now, because they have moved down to the number row, on the Numbers layer. And after 50 years of typing I still miss the number keys, so the Numbers layer also puts a number pad under my right hand.
 
 It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. And my pinky has an easier time. Holding Shift or Ctrl down with the pinky while other fingers type is harder than tapping it, and because every modifier and chord is sticky, my pinky only has to tap.
 
-The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata) for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
+I switch between a laptop and a ZSA Moonlander several times a day, so Thumbless works the same on both.
 
-Thumbless is made for Linux, and both versions are tested there. It works on macOS with a few minor limitations, described in [DESIGN.md](DESIGN.md). Windows is untested.
+## Cheat sheet
 
 [![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN.md has the same information as text.](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
 
@@ -24,12 +26,16 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down (but you can).
 - **One pattern for the layer chords.** Each layer has a chord on each hand: the home row for Numbers (**df** or **jk**), one row up for Symbols (**er** or **ui**), one row down for Extras (arrows, mouse, media).
-- **A number pad under your right hand.** Even after 50 years of typing, I have trouble hitting the number keys accurately. So there is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
+- **A number pad under your right hand.** There is an optional number pad built into the letter keys: on the Numbers layer, `u i o` type `7 8 9`, `j k l` type `4 5 6`, `m , .` type `1 2 3`, and `p` types `0`.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 - **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is the most frequent key of all, so I gave it the easiest key I could find.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
 
 ## Installation
+
+The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata) for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
+
+Thumbless is made for Linux, and both versions are tested there. It works on macOS with a few minor limitations, described in [DESIGN.md](DESIGN.md). Windows is untested.
 
 For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). It has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead. Its QMK source is in [`moonlander/`](moonlander/), for anyone who wants to build it themselves or port it to another QMK keyboard (neither has been tried).
 
@@ -64,7 +70,7 @@ Open a blank document in any editor.
 
 ## One layout, two keyboards
 
-I switch between a laptop and a ZSA Moonlander several times a day, so the layout follows one rule:
+Thumbless runs on both a laptop keyboard and the Moonlander, so the layout follows one rule:
 
 > **The layout uses only the keys both keyboards share.** Keys that exist only on the laptop (the big Enter key, `]`, `\`, the space bar) keep their normal jobs. They never get new ones.
 
