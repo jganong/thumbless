@@ -6,8 +6,6 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
-
 ## Cheat sheet
 
 [![Thumbless cheat sheet: the base layer, the chords, and the Numbers, Symbols and Extras layers. DESIGN_DETAILS.md has the same information as text.](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
@@ -15,6 +13,8 @@ I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) seve
 Click the picture for the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html). [DESIGN_DETAILS.md](DESIGN_DETAILS.md) has a plain-text version of every key, which also suits screen readers.
 
 ## Installation
+
+I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
 The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
 
