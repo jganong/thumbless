@@ -6,7 +6,7 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are on the home row and none needs a thumb or a painful long pinky reach.
+Every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position and none needs a thumb or a painful long pinky reach.
 
 I never have to press a key on the bottom row of the keyboard, the one with the space bar. Its modifier keys, on either side of the space bar, cause me a lot of thumb pain, so I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
 
