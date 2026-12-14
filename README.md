@@ -61,7 +61,11 @@ Open a blank document in any editor to try the examples.
 
 | Try it | What to expect |
 |---|---|
-| Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
+| Tap `;` | A space appears. |
+| Tap `'` | Enter starts a new line. |
+| Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
+| Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
+| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
 
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 - **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **er** then `5` types Shift+F5.
