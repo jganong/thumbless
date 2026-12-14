@@ -6,17 +6,17 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position and none needs a thumb or a painful long pinky reach.
+Hitting Space with a thumb hurts, and so do the long pinky reaches to Enter and Backspace. So every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
-I never have to press a key on the bottom row of the keyboard, the one with the space bar. Its modifier keys, on either side of the space bar, cause me a lot of thumb pain, so I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
+The modifier keys on the bottom row of the keyboard, on either side of the space bar, cause me a lot of thumb pain. So I never have to press a key on that row: I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
 
 The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
-The function keys are still out of easy reach, but I almost never use them. At least they're easier to reach than on the tiny row above the number row: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
+The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
 
-It helps in two smaller ways as well. My elbow gets a break, because the Extras layer has mouse keys: I can move the pointer and click from the keyboard instead of reaching for the mouse. For example, **cv** then holding `e` moves the pointer up. And my pinky has an easier time. Holding Shift or Ctrl down with the pinky while other fingers type is harder than tapping it, and because every modifier and chord is sticky (it applies to the next key I press), my pinky only has to tap.
+Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up. And holding Shift or Ctrl down with the pinky while other fingers type is harder than tapping it, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
 
 I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
