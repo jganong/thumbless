@@ -8,8 +8,6 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
-The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
-
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
 The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
@@ -37,6 +35,8 @@ For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](
 On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
 
 ## Using Thumbless
+
+The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
 - **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
