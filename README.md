@@ -8,9 +8,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
-The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
-
-The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
+The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
