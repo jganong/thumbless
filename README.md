@@ -2,7 +2,23 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard US keyboard.**
 
+## Why I made this: my gripes and solutions
+
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
+
+Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
+
+The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
+
+Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
+
+The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
+
+Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up.
+
+Holding down a key with my pinky is fatiguing, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
+
+I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
 ## Cheat sheet
 
@@ -11,8 +27,6 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 Click the picture for the [printable cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html). [DESIGN_DETAILS.md](DESIGN_DETAILS.md) has a plain-text version of every key, which also suits screen readers.
 
 ## Installation
-
-I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
 The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
 
@@ -23,24 +37,6 @@ For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](
 On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
 
 ## Using Thumbless
-
-Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
-
-- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. To type `;` itself, see the cheat sheet's list of keys that changed places.
-
-| Try it | What to expect |
-|---|---|
-| Tap `;` | A space appears. |
-| Tap `'` | Enter starts a new line. |
-| Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
-| Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
-| Tap **df** at the same moment, then tap `'` | `'` appears: on the Numbers layer, `'` is itself. |
-| Tap **er** at the same moment, then tap `'` | `"` appears: on the Symbols layer, `'` is `"` (Shift+'). |
-| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
-
-I also get pain from the modifier keys on the bottom row of the keyboard, on either side of the space bar. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
-
-**Bonus gripe:** Holding down a key with my pinky is fatiguing, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
 - **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
@@ -59,9 +55,17 @@ I also get pain from the modifier keys on the bottom row of the keyboard, on eit
 |---|---|
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 
-Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
+- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. To type `;` itself, see the cheat sheet's list of keys that changed places.
 
-The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
+| Try it | What to expect |
+|---|---|
+| Tap `;` | A space appears. |
+| Tap `'` | Enter starts a new line. |
+| Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
+| Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
+| Tap **df** at the same moment, then tap `'` | `'` appears: on the Numbers layer, `'` is itself. |
+| Tap **er** at the same moment, then tap `'` | `"` appears: on the Symbols layer, `'` is `"` (Shift+'). |
+| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
 
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 - **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **er** then `5` types Shift+F5.
@@ -71,8 +75,6 @@ The function keys, on the tiny row above the number row, are hard to reach. They
 | Hold **df** down and tap `m`, `,` (comma) and `.` | `123` appears, from the number pad. |
 | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
 | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
-
-Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up.
 
 - **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
