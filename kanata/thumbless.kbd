@@ -69,7 +69,7 @@
 (platform (macos)
   (defalias
     my-sreq XX
-    scr-up  XX       ;; screen brightness is Linux only (see DESIGN.md)
+    scr-up  XX       ;; screen brightness is Linux only (see DESIGN_DETAILS.md)
     scr-dn  XX
     www-bck  M-[
   )
