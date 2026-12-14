@@ -68,6 +68,7 @@ The function keys, on the tiny row above the number row, are hard to reach. They
 
 | Try it | What to expect |
 |---|---|
+| Hold **df** down and tap `m`, `,` (comma) and `.` | `123` appears, from the number pad. |
 | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
 | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 
@@ -78,6 +79,7 @@ Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I c
 
 | Try it | What to expect |
 |---|---|
+| Tap **cv** at the same moment, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 
