@@ -64,11 +64,7 @@ Open a blank document in any editor.
 
 ## One layout, two keyboards
 
-Thumbless runs on both a laptop keyboard and the Moonlander, so the layout follows one rule:
-
-> **The layout uses only the keys both keyboards share.** Keys that exist only on the laptop (such as the big Enter key, `=`, `]`, `\` and the space bar) keep their normal jobs. They never get new ones.
-
-That rule is why Enter is on `'`: on the Moonlander there is no key past `'` on the home row. [DESIGN.md](DESIGN.md) describes the whole layout in words, so you can build it on another keyboard too.
+Thumbless runs on both a laptop keyboard and the Moonlander. Enter is on `'` because on the Moonlander there is no key past `'` on the home row. [DESIGN.md](DESIGN.md) describes the whole layout in words, so you can build it on another keyboard too.
 
 ## Credits and license
 
