@@ -34,27 +34,33 @@ For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](
 
 On a laptop, you have to choose one key yourself: the key directly under right Shift, which becomes a second sticky Ctrl. It's Right Ctrl on some keyboards and an arrow key on others. [INSTALL.md](INSTALL.md#before-you-start) says how to set it.
 
+## Try it
+
+Open a blank document in any editor.
+
+| Try | What to expect |
+|---|---|
+| Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
+| Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
+| Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. |
+| Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
+| Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
+| Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
+| Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+
 ## Using Thumbless
 
-Open a blank document in any editor and try each row.
-
-| Feature | Try it | What happens |
-|---|---|---|
-| **Sticky keys instead of held keys** | Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. |
-| **Modifier chords** | Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
-| **Space and Backspace on the home row** | Tap `;`, then tap Caps Lock (on the Moonlander, the key left of `a`) | A space appears, then Backspace removes it. Space on `;` is maybe the hardest thing to get used to, but Space is about one keystroke in six, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. |
-| **Numbers layer** | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
-| **Symbols are the shifted Numbers** | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. If you know where a number is, you know where its symbol is. |
-| **Arrows on the Extras layer** | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. |
-| **Hold a chord to keep it on** | Hold **cv** and tap `h` a few times | The cursor keeps moving left for as long as you hold **cv**. Handy for typing a long number, or pressing an arrow several times. |
-| **Sticky keys add up** | Tap **sf** (Shift), then **asd** (Alt), then a key | You get Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why). |
-| **Clear key for mistakes** | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl, and typed nothing itself. |
-| **With kanata, sticky keys lapse** | Tap **sf**, wait two seconds, then tap `a` | A plain `a` appears: kanata's sticky keys lapse after 1 s (modifiers) or 1.5 s (layers). If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/thumbless.kbd`. On the Moonlander they don't lapse. |
-| **Ctrl+Shift with one pinky** | In a terminal, select some text, smash Shift and Ctrl at once with the side of your pinky, then tap `c` | Ctrl+Shift+C copies the text. Shift and Ctrl sit on top of each other at the corners of the keyboard. |
-| **Paste on Linux without copying** | Select some text, tap `m` and `,` (comma) at the same moment to activate the Extras layer, then tap `c` to produce a middle mouse click | The selection is pasted without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor). |
-| **Screenshots** | Mac: **jkl** (Meta), **er** (Symbols), then `j` ($). Windows: **sdf** (Meta), **jl** (Shift), then `s` | Your system's tool for a screenshot of part of the screen opens (Cmd+Shift+4 or Win+Shift+S). Extras `p` is Print Screen, except on a Mac. |
-| **Function keys** | Tap **df**, then `5`. Then try **er**, then `5` | F5, then Shift+F5. On the Numbers layer, F11 is on `-` and F12 on `[`. On Symbols, the same positions type Shift+F1 to Shift+F12. |
-| **Screen brightness** | Tap **cv**, then Tab | The screen gets brighter. **cv** then Caps Lock makes it dimmer. Linux only. |
+- **Sticky keys instead of held keys.** Tap Shift, let go, then type the letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing a long number, or pressing an arrow several times.
+- **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you chord the whole sequence again (see [DESIGN.md](DESIGN.md#sticky-keys-not-toggles) for why).
+- **With kanata, sticky keys lapse after a moment** (1 s for modifiers, 1.5 s for layers). For example, tap **sf**, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/thumbless.kbd`. On the Moonlander they don't lapse: they stay on until the next key, or until you tap Clear.
+- **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
+- **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
+- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work.
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
+- **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
+- **Screenshots.** Extras `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
+- **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **er** then `5` types Shift+F5.
+- **Screen brightness** is on Extras Tab (up) and Caps Lock (down): **cv** then Tab makes the screen brighter. It works on Linux only.
 
 ## Credits and license
 
