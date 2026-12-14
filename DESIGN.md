@@ -98,6 +98,8 @@ If you build Thumbless on another QMK keyboard, the Num Lock macro should work t
 
 These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear.
 
+With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/thumbless.kbd`.
+
 | Setting | Value | Notes |
 |---|---|---|
 | Sticky modifier timeout | 1000 ms | a forgotten Ctrl can fire a shortcut, so keep it short |
