@@ -2,8 +2,6 @@
 
 **A keyboard layout for people whose thumbs hurt on a standard US keyboard.**
 
-## Why I made this: my gripes and solutions
-
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
 ## Cheat sheet
