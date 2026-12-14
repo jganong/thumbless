@@ -6,8 +6,6 @@
 
 I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs, unless I want to.
 
-Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
-
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
 The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
@@ -54,6 +52,8 @@ The modifier keys on the bottom row of the keyboard, on either side of the space
 | Try it | What to expect |
 |---|---|
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
+
+Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
 - **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. To type `;` itself, see the cheat sheet's list of keys that changed places.
 
