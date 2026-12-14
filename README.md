@@ -62,10 +62,6 @@ Open a blank document in any editor.
 - **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **er** then `5` types Shift+F5.
 - **Screen brightness** is on Extras Tab (up) and Caps Lock (down): **cv** then Tab makes the screen brighter. It works on Linux only.
 
-## One layout, two keyboards
-
-Thumbless runs on both a laptop keyboard and the Moonlander. Enter is on `'` because on the Moonlander there is no key past `'` on the home row. [DESIGN.md](DESIGN.md) describes the whole layout in words, so you can build it on another keyboard too.
-
 ## Credits and license
 
 Built on [kanata](https://github.com/jtroo/kanata) by jtroo and on ZSA's Oryx and QMK. Released under the MIT license; see [LICENSE](LICENSE).
