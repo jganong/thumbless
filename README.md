@@ -38,8 +38,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ## Using Thumbless
 
-Open a blank document in any editor to try the examples.
-
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
 - **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
