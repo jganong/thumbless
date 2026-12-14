@@ -8,7 +8,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 Hitting Space with a thumb hurts, and so do the long pinky reaches to Enter and Backspace. So every key I often want to type is within easy reach: on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
-The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So I never have to press a key on that row: I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
+The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
 
 The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
