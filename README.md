@@ -18,7 +18,7 @@ The function keys, on the tiny row above the number row, are hard to reach. They
 
 Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up.
 
-Holding down a key with my pinky is fatiguing, and holding Shift or Ctrl while other fingers type is harder than tapping it, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
+Holding down a key with my pinky is fatiguing, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
 
 I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
