@@ -16,7 +16,9 @@ Even after 50 years of typing I still cannot accurately hit the keys on the numb
 
 The function keys, on the tiny row above the number row, are hard to reach. They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
 
-Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up. And holding Shift or Ctrl down with the pinky while other fingers type is harder than tapping it, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
+Reaching for the mouse strains my elbow, so the Extras layer has mouse keys: I can move the pointer and click from the keyboard. For example, **cv** then holding `e` moves the pointer up.
+
+Holding down a key with my pinky is fatiguing, and holding Shift or Ctrl while other fingers type is harder than tapping it, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
 
 I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
 
