@@ -24,6 +24,18 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ## Using Thumbless
 
+Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
+
+- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. To type `;` itself, see the cheat sheet's list of keys that changed places.
+
+| Try it | What to expect |
+|---|---|
+| Tap `;` | A space appears. |
+| Tap `'` | Enter starts a new line. |
+| Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
+| Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
+| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
+
 The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
 Holding down a key with my pinky is fatiguing, so every modifier and chord is sticky (it applies to the next key I press), and my pinky only has to tap.
@@ -44,18 +56,6 @@ Holding down a key with my pinky is fatiguing, so every modifier and chord is st
 | Try it | What to expect |
 |---|---|
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
-
-Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace. So that every key that I often type is within easy reach, I put them all on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
-
-- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. To type `;` itself, see the cheat sheet's list of keys that changed places.
-
-| Try it | What to expect |
-|---|---|
-| Tap `;` | A space appears. |
-| Tap `'` | Enter starts a new line. |
-| Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
-| Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
-| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
 
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
