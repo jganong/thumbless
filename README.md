@@ -34,6 +34,8 @@ Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and
 | Tap `'` | Enter starts a new line. |
 | Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
 | Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
+| Tap **df** at the same moment, then tap `'` | `'` appears: on the Numbers layer, `'` is itself. |
+| Tap **er** at the same moment, then tap `'` | `"` appears: on the Symbols layer, `'` is `"` (Shift+'). |
 | Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
 
 The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain. So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl. The three layers, Numbers, Symbols and Extras, have chords too. A layer gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
