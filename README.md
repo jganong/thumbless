@@ -57,6 +57,7 @@ Holding down a key with my pinky is fatiguing, so every modifier and chord is st
 
 | Try it | What to expect |
 |---|---|
+| Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so your pinky only has to tap it. |
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 
 Even after 50 years of typing I still cannot accurately hit the keys on the number row, so the Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. It's optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
