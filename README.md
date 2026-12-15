@@ -89,13 +89,13 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** The function keys, on the tiny row above the number row, are hard to reach.
 
-**Solution:** They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap a Numbers chord with one hand and then its number on the number row with the other, so **jk** then `5` types F5.
+**Solution:** They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I activate the Numbers layer and then tap its number on the number row, so Numbers then `5` types F5.
 
-- **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **ui** then `5` types Shift+F5.
+- **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so Symbols then `5` types Shift+F5.
 
 | Try it | What to expect |
 |---|---|
-| In a web browser, tap **jk** at the same moment, then tap `5` | F5: the page reloads. In general, a Numbers chord then a key from `1` to `0` on the number row types F1 to F10: **jk** for `1` to `6`, **df** for `7` to `0`. |
+| In a web browser, activate the Numbers layer (with the hand that won't press `5`), then tap `5` | F5: the page reloads. In general, Numbers then a key from `1` to `0` on the number row types F1 to F10. |
 | In a web browser, tap **df** at the same moment, then tap `-` | F11: the browser goes full screen. Do it again to go back. |
 
 ### The mouse
