@@ -55,6 +55,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 | Numbers layer | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
 | Symbols layer | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 | Number pad | Hold **df** down and tap `m`, `,` (comma) and `.` | `123` appears, from the number pad. |
+| F11 and F12 | In a web browser, tap **df** at the same moment, then tap `-` | F11: the browser goes full screen. Do it again to go back. |
 | Arrow keys | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | Mouse keys | Tap **cv** at the same moment, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 | Screen brightness | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
