@@ -116,7 +116,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** I standardized them: the Extras layer puts the arrow keys under my right hand, in the same place on every keyboard.
 
-- **Arrow keys on the Extras layer.** `h j k l` are the arrow keys, as in the vim editor: `h` left, `j` down, `k` up, `l` right. Home, End, Page Up, Page Down, Insert and Delete are next to them (see the cheat sheet). To press an arrow several times, hold the Extras chord down and tap the arrow.
+- **Arrow keys on the Extras layer.** `h j k l` are the arrow keys, as in the vim editor: `h` left, `j` down, `k` up, `l` right. Home, End, Page Up, Page Down, Insert and Delete are next to them (see the cheat sheet). To press an arrow several times, hold the Extras chord down and press `h`, `j`, `k` or `l` to move the cursor.
 
 | Try it | What to expect |
 |---|---|
