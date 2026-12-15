@@ -12,7 +12,7 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 ## Installation
 
-I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless works the same on both.
+I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless was made to work the same on both.
 
 The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
 
