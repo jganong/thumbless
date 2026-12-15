@@ -38,7 +38,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|
 | Tap `;` | A space appears. |
 | Tap `'` | Enter starts a new line. |
-| Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
+| Tap `j`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `j` appears, then Backspace removes it. |
 | Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
 | Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
 | Tap **df** at the same moment, then tap `'` | `'` appears: on the Numbers layer, `'` is itself. |
@@ -52,7 +52,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
-| Tap **sf** at the same moment, then tap `a` | `A` appears, from the Shift chord, so your pinky stays on the home row. |
+| Tap **jl** at the same moment, then tap `a` | `A` appears, from the right-hand Shift chord, so your pinky stays on the home row. |
 
 ### Holding keys down
 
@@ -61,14 +61,14 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 **Solution:** Every modifier and layer chord is sticky (it applies to the next key I press), so my pinky only has to tap.
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
-- **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
+- **Sticky keys add up.** Tap one sticky chord after another and they combine: **jl** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
 
 | Try it | What to expect |
 |---|---|
-| Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
-| Tap **sf** at the same moment, then **df** at the same moment, then tap `j` | `$` appears: Shift plus the Numbers layer's `4` gives Shift+4. It's a silly example, since **er** then `j` types `$` more easily, but it shows the sticky keys adding up. |
-| Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+| Tap right Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
+| Tap **jl** at the same moment, then **df** at the same moment, then tap `j` | `$` appears: Shift plus the Numbers layer's `4` gives Shift+4. It's a silly example, since **er** then `j` types `$` more easily, but it shows the sticky keys adding up. |
+| Tap **kl** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `j` | A plain `j` appears. Clear cancelled the sticky Ctrl. |
 
 ### The number row
 
@@ -89,13 +89,13 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** The function keys, on the tiny row above the number row, are hard to reach.
 
-**Solution:** They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap **df** and then its number on the number row, so **df** then `5` types F5.
+**Solution:** They're still out of easy reach in Thumbless, but I almost never use them, and at least they're easier to reach than before: to type one, I tap a Numbers chord with one hand and then its number on the number row with the other, so **jk** then `5` types F5.
 
-- **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **er** then `5` types Shift+F5.
+- **F11 and F12.** On the Numbers layer, F11 is on `-` and F12 on `[`. On the Symbols layer, all the function-key positions type Shift+F1 to Shift+F12, so **ui** then `5` types Shift+F5.
 
 | Try it | What to expect |
 |---|---|
-| In a web browser, tap **df** at the same moment, then tap `5` | F5: the page reloads. In general, **df** then a key from `1` to `0` on the number row types F1 to F10. |
+| In a web browser, tap **jk** at the same moment, then tap `5` | F5: the page reloads. In general, a Numbers chord then a key from `1` to `0` on the number row types F1 to F10: **jk** for `1` to `6`, **df** for `7` to `0`. |
 | In a web browser, tap **df** at the same moment, then tap `-` | F11: the browser goes full screen. Do it again to go back. |
 
 ### The mouse
@@ -128,15 +128,15 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** I added the most useful and common media keys to the Extras layer.
 
-- **Volume and mute.** **cv** then `t` turns the volume up, **cv** then `b` turns it down, and **cv** then `g` mutes or unmutes the sound. I've tested these on Linux but haven't checked them on macOS, where they may work differently, as screenshots do.
-- **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
+- **Volume and mute.** `m` and `,` then `t` turns the volume up, `m` and `,` then `b` turns it down, and `m` and `,` then `g` mutes or unmutes the sound. I've tested these on Linux but haven't checked them on macOS, where they may work differently, as screenshots do.
+- **Screen brightness** is on the Extras layer: `m` and `,` then Tab makes the screen brighter, and `m` and `,` then Caps Lock makes it dimmer. It works on Linux only.
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
 
 | Try it | What to expect |
 |---|---|
-| Tap **cv** at the same moment, then tap `t` | The sound gets louder. Tap **cv** then `b` to make it quieter again. |
-| Tap **cv** at the same moment, then tap `g` | The sound is muted. Do it again to unmute. |
-| On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
+| Tap `m` and `,` at the same moment, then tap `t` | The sound gets louder. Tap `m` and `,` then `b` to make it quieter again. |
+| Tap `m` and `,` at the same moment, then tap `g` | The sound is muted. Do it again to unmute. |
+| On Linux, tap `m` and `,` at the same moment, then tap Tab | The screen gets brighter. Tap `m` and `,` then Caps Lock to dim it again. |
 | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
 
 ### Copy and paste
@@ -150,7 +150,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
-| In a web browser, select a word, then tap **sd** at the same moment and then `c`. Click in a text box and tap **sd** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
+| In a web browser, select a word, then tap **kl** at the same moment and then `c`. Click in a text box and tap **kl** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
 | In a terminal, select a word, then tap **sd**, then **jl**, then `c`. Then tap **sd**, **jl**, `v` | Ctrl+Shift+C copies the word and Ctrl+Shift+V pastes it at the prompt. Plain Ctrl+C won't copy here: in a terminal it usually stops the running program. |
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 
