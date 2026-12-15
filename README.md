@@ -96,6 +96,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
+| Hold **cv** down, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 
