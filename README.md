@@ -121,9 +121,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ### Media keys
 
-**Gripe:** The brightness and Print Screen keys are on the tiny top row, which is hard to reach, and the Moonlander has neither.
+**Gripe:** Several useful media keys are on most keyboards, but not in standard positions. They're in a different place on every keyboard, so I never learned to use them.
 
-**Solution:** Both are on the Extras layer.
+**Solution:** I added the most useful and common media keys to the Extras layer.
 
 - **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
