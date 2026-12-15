@@ -121,7 +121,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ### Media keys
 
-**Gripe:** Several useful media keys are on most keyboards, but not in standard positions. They're in a different place on every keyboard, so I never learned to use them.
+**Gripe:** Several useful media keys are on most keyboards, but in different locations on each keyboard, so I never learned to use them.
 
 **Solution:** I added the most useful and common media keys to the Extras layer.
 
