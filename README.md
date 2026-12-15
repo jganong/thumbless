@@ -12,11 +12,11 @@ Click the picture for the [printable cheat sheet](https://jganong.github.io/thum
 
 ## Installation
 
-I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so Thumbless was made to work the same on both.
+I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day, so I made Thumbless work the same on both.
 
-The same layout is implemented twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
+I implemented the same layout twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
 
-Thumbless is made for Linux, and both versions are tested there. It works on macOS with a few minor limitations, described in [DESIGN_DETAILS.md](DESIGN_DETAILS.md). Windows is untested.
+Thumbless is made for Linux, and both versions are tested there. It works on macOS with a few minor limitations, which [DESIGN_DETAILS.md](DESIGN_DETAILS.md) describes. Windows is untested.
 
 For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). With kanata, sticky keys lapse after a second or so; the Timing section of [DESIGN_DETAILS.md](DESIGN_DETAILS.md#timing) says how to change that. If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead.
 
@@ -46,7 +46,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain.
 
-**Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
+**Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand that you tap at the same moment, like **sd** for Ctrl.
 
 | Try it | What to expect |
 |---|---|
@@ -72,7 +72,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** Even after 50 years of typing I still cannot accurately hit the keys on the number row.
 
-**Solution:** The Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`. The number pad is optional: the number row also types numbers as usual, which is still useful for long numbers because no layer chord is needed. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
+**Solution:** The Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`. The number pad is optional: the number row also types numbers as usual, which is still useful for long numbers because it needs no layer chord. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 
@@ -125,7 +125,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** I added the most useful and common media keys to the Extras layer.
 
-- **Volume and mute.** **cv** then `t` turns the volume up, **cv** then `b` turns it down, and **cv** then `g` mutes or unmutes the sound. These are tested on Linux. On macOS they haven't been checked and may work differently, as screenshots do.
+- **Volume and mute.** **cv** then `t` turns the volume up, **cv** then `b` turns it down, and **cv** then `g` mutes or unmutes the sound. I've tested these on Linux but haven't checked them on macOS, where they may work differently, as screenshots do.
 - **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
 
