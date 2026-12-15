@@ -42,6 +42,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|---|
 | Sticky keys | Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
 | Modifier chords | Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
+| Clear | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 | Space | Tap `;` | A space appears. |
 | Enter | Tap `'` | Enter starts a new line. |
 | Backspace | Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
@@ -54,7 +55,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 | Number pad | Hold **df** down and tap `m`, `,` (comma) and `.` | `123` appears, from the number pad. |
 | Arrow keys | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | Mouse keys | Tap **cv** at the same moment, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
-| Clear | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 | Paste on Linux | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 | Screen brightness | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 
