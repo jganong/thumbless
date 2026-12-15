@@ -125,11 +125,14 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** I added the most useful and common media keys to the Extras layer.
 
+- **Volume and mute.** **cv** then `t` turns the volume up, **cv** then `b` turns it down, and **cv** then `g` mutes or unmutes the sound.
 - **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
 
 | Try it | What to expect |
 |---|---|
+| Tap **cv** at the same moment, then tap `t` | The sound gets louder. Tap **cv** then `b` to make it quieter again. |
+| Tap **cv** at the same moment, then tap `g` | The sound is muted. Do it again to unmute. |
 | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
 
