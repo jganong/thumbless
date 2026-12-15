@@ -48,8 +48,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand tapped at the same moment, like **sd** for Ctrl.
 
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
-
 | Try it | What to expect |
 |---|---|
 | Tap **sf** at the same moment, then tap `a` | `A` appears, from the Shift chord, so your pinky stays on the home row. |
@@ -109,7 +107,11 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|
 | Hold **cv** down, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 
-## More tips
+### Arrow keys
+
+**Gripe:** The arrow keys are far away at the bottom right of the keyboard, so reaching them takes my right hand off the home row.
+
+**Solution:** The Extras layer puts the arrow keys under my right hand.
 
 - **Arrow keys on the Extras layer.** `h j k l` are the arrow keys, as in the vim editor: `h` left, `j` down, `k` up, `l` right. Home, End, Page Up, Page Down, Insert and Delete are next to them (see the cheat sheet). To press an arrow several times, hold **cv** and tap it.
 
@@ -117,18 +119,27 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|
 | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 
+### Screen brightness and screenshots
+
+**Gripe:** The brightness and Print Screen keys are on the tiny top row, which is hard to reach, and the Moonlander has neither.
+
+**Solution:** Both are on the Extras layer.
+
 - **Screen brightness** is on the Extras layer: **cv** then Tab makes the screen brighter, and **cv** then Caps Lock makes it dimmer. It works on Linux only.
-
-| Try it | What to expect |
-|---|---|
-| On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
-
 - **Screenshots.** On Linux, **cv** then `p` is Print Screen. For a screenshot of part of the screen, use your system's shortcut. On a Mac it's Cmd+Shift+4, and one way to type it on Thumbless is **jkl** (Meta), **er** (Symbols), then `j` ($). On Windows it's Win+Shift+S, and one way to type it is **sdf** (Meta), **jl** (Shift), then `s`.
 
 | Try it | What to expect |
 |---|---|
+| On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
 
+### Copy and paste
+
+**Gripe:** Copying and pasting needs Ctrl, and in a terminal Ctrl+Shift, which are bottom-row keys.
+
+**Solution:** The Ctrl and Shift chords are sticky, so copying and pasting is just a few taps. On Linux, a middle click from the Extras layer can paste without copying at all.
+
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
 - **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 
 | Try it | What to expect |
