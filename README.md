@@ -109,9 +109,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 ### Arrow keys
 
-**Gripe:** The arrow keys are far away at the bottom right of the keyboard, so reaching them takes my right hand off the home row.
+**Gripe:** The arrow keys are far away at the bottom right of the keyboard, so reaching them takes my right hand off the home row. They're also in a different place on every keyboard I've tested.
 
-**Solution:** The Extras layer puts the arrow keys under my right hand.
+**Solution:** I standardized them: the Extras layer puts the arrow keys under my right hand, in the same place on every keyboard.
 
 - **Arrow keys on the Extras layer.** `h j k l` are the arrow keys, as in the vim editor: `h` left, `j` down, `k` up, `l` right. Home, End, Page Up, Page Down, Insert and Delete are next to them (see the cheat sheet). To press an arrow several times, hold **cv** and tap it.
 
