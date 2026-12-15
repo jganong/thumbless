@@ -16,7 +16,7 @@ I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) seve
 
 I implemented the same layout twice: with [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, for ordinary laptop and desktop keyboards, and in the ZSA Moonlander's own firmware.
 
-Thumbless is made for Linux, and both versions are tested there. It works on macOS, with support for some media keys missing; [DESIGN_DETAILS.md](DESIGN_DETAILS.md) has the details. Windows is untested.
+Thumbless is made for Linux, and both versions are tested there. It works on macOS, with support for some keys on the Extras layer missing; [DESIGN_DETAILS.md](DESIGN_DETAILS.md) has the details. Windows is untested.
 
 For a laptop or desktop keyboard, the kanata config is [`kanata/thumbless.kbd`](kanata/thumbless.kbd); installation is in [INSTALL.md](INSTALL.md). With kanata, sticky keys lapse after a second or so; the Timing section of [DESIGN_DETAILS.md](DESIGN_DETAILS.md#timing) says how to change that. If you have a ZSA Moonlander, you don't need kanata at all: copy the [Oryx layout](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) instead.
 
