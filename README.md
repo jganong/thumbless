@@ -119,7 +119,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|
 | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 
-### Screen brightness and screenshots
+### Media keys
 
 **Gripe:** The brightness and Print Screen keys are on the tiny top row, which is hard to reach, and the Moonlander has neither.
 
