@@ -57,6 +57,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 | Mouse keys | Tap **cv** at the same moment, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 | Paste on Linux | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 | Screen brightness | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
+| Screenshots | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
 
 ## Using Thumbless
 
