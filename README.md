@@ -28,9 +28,9 @@ I've tested both versions on **Linux**. Thumbless also works on **macOS**, with 
 Once you've installed Thumbless, open a text editor. The examples use the key labels on a standard US keyboard.
 
 1. **Type a space.** Tap `a`, then `;`, then `b`. You should see `a b`.
-2. **Type a semicolon.** Tap `'` to start a new line. Tap `a`. Press `d` and `f` together, let go and immediately tap `;`. Then tap `b`. You should see `a;b`.
+2. **Type a semicolon.** Tap `'` to start a new line. Tap `a`. Tap `d` and `f` at the same moment, let go and immediately tap `;`. Then tap `b`. You should see `a;b`.
 
-Pressing two or three keys together with one hand is called a **chord**. I write a plus sign between keys you press together, like `d`+`f`.
+Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
 A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers layer, where the semicolon key types a semicolon again.
 
@@ -44,15 +44,15 @@ With kanata, you have about a second after releasing a sticky key to press the n
 |---|---|---|
 | Numbers | `d`+`f` or `j`+`k` | Tap `d`+`f`, then `j` to type `4`. |
 | Symbols | `e`+`r` | Tap `e`+`r`, then `j` to type `$`. |
-| Extras | `c`+`v` or `m`+`comma` | Tap `c`+`v`, then `h` to move the cursor left. |
+| Extras | `c`+`v` or `m`+`,` | Tap `c`+`v`, then `h` to move the cursor left. |
 
 ## My gripes and solutions
 
 ### Space, Enter and Backspace
 
-Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
+**Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
 
-**I put all three on the home row.** On the Moonlander, Backspace is the key to the left of `a`.
+**Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
 
 | Tap | What happens in a text editor |
 |---|---|
@@ -60,7 +60,7 @@ Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and
 | `'` | Enter starts a new line. |
 | `j`, then Caps Lock | Backspace erases the `j` you just typed. |
 
-Moving Space may be the hardest change to get used to. I type so many spaces that I wanted the key right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work.
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
 
 Here's where the punctuation went. To type a colon, for example, tap `e`+`r`, let go, then tap `;`.
 
@@ -71,9 +71,9 @@ Here's where the punctuation went. To type a colon, for example, tap `e`+`r`, le
 
 ### Modifier keys
 
-Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
+**Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
 
-**I made one-handed chords for all four modifiers, including Shift.** Here are the chords I use in the examples. The [cheat sheet](#cheat-sheet) shows the full set.
+**Solution:** I made one-handed chords for all four modifiers, including Shift. Here are the chords I use in the examples. The [cheat sheet](#cheat-sheet) shows the full set.
 
 | Modifier | Chord |
 |---|---|
@@ -86,9 +86,9 @@ To type a capital `A`, tap `j`+`l` with your right hand, let go, then tap `a` wi
 
 ### Holding keys down
 
-My pinky gets tired when I hold down a key.
+**Gripe:** My pinky gets tired when I hold down a key.
 
-**I made both the modifier chords and the physical modifier keys sticky.** Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
+**Solution:** I made both the modifier chords and the physical modifier keys sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
 
 You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then the key.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander). Repeat the sequence for each new keystroke.
 
@@ -100,9 +100,9 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 
 ### The number row
 
-Even after 50 years of typing, I still can't reliably hit the keys on the number row.
+**Gripe:** Even after 50 years of typing, I still can't reliably hit the keys on the number row.
 
-**I put a number pad under my right hand.** Tap `d`+`f` with your left hand to type one digit, or hold it to type several.
+**Solution:** I put a number pad under my right hand. Tap `d`+`f` with your left hand to type one digit, or hold it to type several.
 
 | Right-hand keys | Digits |
 |---|---|
@@ -110,7 +110,7 @@ Even after 50 years of typing, I still can't reliably hit the keys on the number
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-To type `123`, hold `d`+`f` and tap `m`, comma and period in order. Let go of `d`+`f` to go back to typing letters.
+To type `123`, hold `d`+`f` and tap `m`, `,` and `.` in order. Let go of `d`+`f` to go back to typing letters.
 
 The Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
@@ -118,35 +118,35 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 ### Function keys
 
-I rarely use the function keys, and they're hard to reach when I do need them.
+**Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
-**I put the function keys on the Numbers layer.** Tap `j`+`k` or `d`+`f`, then tap a key in the table. Use Symbols (`e`+`r`) for the shifted version.
+**Solution:** I put the function keys on the Numbers layer. Tap `j`+`k` or `d`+`f`, then tap a key in the table. Use Symbols (`e`+`r`) for the shifted version.
 
 | Key | Numbers | Symbols |
 |---|---|---|
 | `1` through `9` on the number row | F1 through F9 | Shift+F1 through Shift+F9 |
 | `0` on the number row | F10 | Shift+F10 |
 | `-` | F11 | Shift+F11 |
-| `[` | F12 | Shift+F12 |
+| `[` (on the Moonlander, the key right of `p`) | F12 | Shift+F12 |
 
-**Try it in Firefox on Linux.** Tap `j`+`k`, then `5` to reload the page (F5). Tap `d`+`f`, then `-` to enter full screen (F11). Repeat to leave full screen.
+**Try it in a web browser.** Tap `j`+`k`, then `5` to reload the page (F5). Tap `d`+`f`, then `-` to enter full screen (F11). Repeat to leave full screen.
 
 ### The mouse
 
-Reaching for the mouse strains my elbow.
+**Gripe:** Reaching for the mouse strains my elbow.
 
-**I use the Extras layer to move the pointer and click.** Hold `m`+`comma` with your right hand and use these keys with your left.
+**Solution:** I use the Extras layer to move the pointer and click. Hold `m`+`,` with your right hand and use these keys with your left.
 
 - **Move the pointer** with `e` (up), `s` (left), `d` (down) or `f` (right).
 - **Click** with `x` (left button), `c` (middle button) or `v` (right button).
 
-For example, hold `m`+`comma`, then hold `e`. The longer you hold `e`, the faster the pointer moves up.
+For example, hold `m`+`,`, then hold `e`. The longer you hold `e`, the faster the pointer moves up.
 
 ### Arrow keys
 
-Reaching for the arrow keys takes my right hand off the home row. They're in a different place on every keyboard I've tried.
+**Gripe:** Reaching for the arrow keys takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**I put the arrows under my right hand on the Extras layer.** If you use Vim, you'll recognize them.
+**Solution:** I put the arrows under my right hand on the Extras layer. If you use Vim, you'll recognize them.
 
 | Left | Down | Up | Right |
 |---|---|---|---|
@@ -158,17 +158,17 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the [cheat sheet]
 
 ### Media keys
 
-Media keys move around from keyboard to keyboard, so I never got in the habit of using them.
+**Gripe:** Media keys move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**I put my media keys on the Extras layer.** I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
+**Solution:** I put my media keys on the Extras layer. I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
 
 | Try it on Linux | What the keyboard sends |
 |---|---|
-| Tap `m`+`comma`, then `t`. | Volume up |
-| Tap `m`+`comma`, then `b`. | Volume down |
-| Tap `m`+`comma`, then `g`. | Mute or unmute |
-| Tap `m`+`comma`, then Tab. | Brightness up |
-| Tap `m`+`comma`, then Caps Lock. | Brightness down |
+| Tap `m`+`,`, then `t`. | Volume up |
+| Tap `m`+`,`, then `b`. | Volume down |
+| Tap `m`+`,`, then `g`. | Mute or unmute |
+| Tap `m`+`,`, then Tab. | Brightness up |
+| Tap `m`+`,`, then Caps Lock. | Brightness down |
 | Tap `c`+`v`, then `p`. | Print Screen |
 
 What happens when you press Print Screen depends on your desktop. On GNOME, it [opens the screenshot controls](https://help.gnome.org/gnome-help/screen-shot-record.html) so you can choose what to capture.
@@ -180,9 +180,9 @@ To capture part of the screen on other systems, use the system shortcut.
 
 ### Copy and paste
 
-Reaching for Ctrl is uncomfortable, especially when I need Shift too.
+**Gripe:** Reaching for Ctrl is uncomfortable, especially when I need Shift too.
 
-**I tap a modifier chord, let go, then type `c` or `v`.** In a terminal that uses Ctrl+Shift, I tap both chords in turn.
+**Solution:** I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn.
 
 Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
 
@@ -196,7 +196,7 @@ In GNOME Terminal, those sequences send Ctrl+Shift+C and Ctrl+Shift+V. Plain Ctr
 
 On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
 
-**On Linux, you can sometimes paste without copying first.** If your desktop and app support middle-click paste, select a word and move the pointer where you want to paste it. Tap `m`+`comma`, then `c` for a middle click. Some apps paste the selection at the pointer. Others paste it at the text cursor.
+**On Linux, you can sometimes paste without copying first.** If your desktop and app support middle-click paste, select a word and move the pointer where you want to paste it. Tap `m`+`,`, then `c` for a middle click. Some apps paste the selection at the pointer. Others paste it at the text cursor.
 
 ## Credits and license
 
