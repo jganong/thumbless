@@ -74,7 +74,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** Even after 50 years of typing I still cannot accurately hit the keys on the number row.
 
-**Solution:** The Numbers layer adds a number pad under my right hand. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
+**Solution:** The Numbers layer adds a number pad under my right hand: `u i o`, `j k l` and `m , .` are `7 8 9`, `4 5 6` and `1 2 3`, and `p` is `0`. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
 - **The number row still works.** The number pad is optional: the number row also types numbers as usual, which is still useful for long numbers because it needs no layer chord. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
@@ -150,9 +150,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
-| In a web browser, select a word, then tap **kl** at the same moment and then `c`. Click in a text box and tap **kl** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
+| In a web browser, select a word, then tap **kl** at the same moment and then `c`. Click in a text box and tap **kl** at the same moment and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
 | In a terminal, select a word, then tap **sd**, then **jl**, then `c`. Then tap **sd**, **jl**, `v` | Ctrl+Shift+C copies the word and Ctrl+Shift+V pastes it at the prompt. Plain Ctrl+C won't copy here: in a terminal it usually stops the running program. |
-| On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
+| On Linux, select a word, then tap `m` and `,` at the same moment, then tap `c` | A middle click pastes the word. |
 
 ## Credits and license
 
