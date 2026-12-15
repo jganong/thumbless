@@ -62,6 +62,8 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
+| In a web browser, select a word, then tap **sd** at the same moment and then `c`. Click in a text box and tap **sd** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
+| In a terminal, select a word, then tap **sd**, then **jl**, then `c`. Then tap **sd**, **jl**, `v` | Ctrl+Shift+C copies the word and Ctrl+Shift+V pastes it at the prompt. |
 | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 
 - **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
