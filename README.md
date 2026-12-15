@@ -30,7 +30,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** Every key that I often type is within easy reach, on the home row or the row just above or below it. Space is on `;`, Enter on `'`, and Backspace on Caps Lock, so all three are easy to reach from home position.
 
-- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
+- **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work.
+- **Enter on `'`.** The Moonlander has no key to the right of `'`, so `'` is the closest place to where Enter sits on a laptop.
+- **Typing `;` and `'` themselves.** They moved to the Numbers layer, and `:` and `"` to the Symbols layer. The chords and layers in the last four rows below are explained in the next sections.
 
 | Try it | What to expect |
 |---|---|
@@ -46,7 +48,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** The modifier keys on the bottom row of the keyboard, on either side of the space bar, also cause me thumb pain.
 
-**Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand that you tap at the same moment, like **sd** for Ctrl.
+**Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand that I tap at the same moment, like **sd** for Ctrl.
+
+- **Ctrl+Shift with one pinky.** When you do use the real modifier keys, Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
 
 | Try it | What to expect |
 |---|---|
@@ -56,7 +60,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** Holding down a key with my pinky is fatiguing.
 
-**Solution:** Every modifier and chord is sticky (it applies to the next key I press), so my pinky only has to tap.
+**Solution:** Every modifier and layer chord is sticky (it applies to the next key I press), so my pinky only has to tap.
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
 - **Sticky keys add up.** Tap one sticky chord after another and they combine: **sf** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers. The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
@@ -72,8 +76,9 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Gripe:** Even after 50 years of typing I still cannot accurately hit the keys on the number row.
 
-**Solution:** The Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`. The number pad is optional: the number row also types numbers as usual, which is still useful for long numbers because it needs no layer chord. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
+**Solution:** The Numbers layer adds a number pad under my right hand: holding **df**, `m`, `,` (comma) and `.` type `1`, `2` and `3`. Like Symbols and Extras, the Numbers layer comes from a chord, and it gives the keys new jobs for the next key I press: on the Numbers layer, for example, `j` types `4`.
 
+- **The number row still works.** The number pad is optional: the number row also types numbers as usual, which is still useful for long numbers because it needs no layer chord. For example, I can hold my iPhone in my left hand and type a long phone number from it with just my right hand, along the number row.
 - **Symbols are the shifted Numbers.** Each key on the Symbols layer types the shifted version of what it types on Numbers, so `j` gives `4` on Numbers and `$` (Shift+4) on Symbols. If you know where a number is, you know where its symbol is.
 
 | Try it | What to expect |
@@ -105,7 +110,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
-| Hold **cv** down, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
+| Hold `m` and `,` (comma) down with your right hand, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
 
 ### Arrow keys
 
@@ -117,11 +122,11 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
-| Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
+| Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left. |
 
 ### Media keys
 
-**Gripe:** Several useful media keys are on most keyboards, but in different positions on each keyboard, and some keyboards don't have them at all, even though most software can act on them. So I never learned to use them.
+**Gripe:** Most keyboards have several useful media keys, and most software responds to them. But they're in different positions on each keyboard, and some keyboards don't have them at all, so I never learned to use them.
 
 **Solution:** I added the most useful and common media keys to the Extras layer.
 
@@ -142,7 +147,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** The Ctrl and Shift chords are sticky, so copying and pasting is just a few taps. On Linux, a middle click from the Extras layer can paste without copying at all.
 
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
 - **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 
 | Try it | What to expect |
