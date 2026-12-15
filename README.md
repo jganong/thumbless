@@ -81,6 +81,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 | Try it | What to expect |
 |---|---|
+| In a web browser, tap **df** at the same moment, then tap `5` | F5: the page reloads. In general, **df** then a key from `1` to `0` on the number row types F1 to F10. |
 | In a web browser, tap **df** at the same moment, then tap `-` | F11: the browser goes full screen. Do it again to go back. |
 
 - **Arrow keys on the Extras layer.** `h j k l` are the arrow keys, as in the vim editor: `h` left, `j` down, `k` up, `l` right. Home, End, Page Up, Page Down, Insert and Delete are next to them (see the cheat sheet). To press an arrow several times, hold **cv** and tap it.
