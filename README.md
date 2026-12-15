@@ -61,7 +61,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 **Solution:** Every modifier and layer chord is sticky (it applies to the next key I press), so my pinky only has to tap.
 
 - **Sticky keys instead of held keys.** Tap Shift, let go, then type a letter. Every modifier works this way: Shift, Ctrl, Alt and Meta, whether you use a chord or a real modifier key. You never have to hold anything down, but you can: if you hold a chord down, it stays on for as long as you hold it. That's handy for typing several digits on the number pad, or pressing an arrow several times.
-- **Sticky keys add up.** Tap one sticky chord after another and they combine: **jl** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. This works for any mix of modifiers and layers, but on the Moonlander tap the modifiers before the layer (see [DESIGN_DETAILS.md](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander)). The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
+- **Sticky keys add up.** Tap one sticky chord after another and they combine: **jl** (Shift), then **asd** (Alt), then a key gives Shift+Alt+that key. You can combine any modifiers with one layer: tap the modifiers first, then the layer. Other orders don't work on the Moonlander (see [DESIGN_DETAILS.md](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander)). The combination lasts for one key only, so to press Shift+Alt+that key again, you tap the whole sequence again.
 - **A Clear key for mistakes.** Pressed a sticky key by accident? Tap the `` ` `` key (above Tab). It cancels any sticky key and types nothing.
 
 | Try it | What to expect |
