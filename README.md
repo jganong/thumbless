@@ -50,8 +50,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** So that I never have to press a key on that row, I made chords for all four modifiers (Shift, Ctrl, Alt and Meta, which is the Windows, Super or Cmd key). Each chord is two or three keys of one hand that I tap at the same moment, like **sd** for Ctrl.
 
-- **Ctrl+Shift with one pinky.** When you do use the real modifier keys, Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
-
 | Try it | What to expect |
 |---|---|
 | Tap **sf** at the same moment, then tap `a` | `A` appears, from the Shift chord, so your pinky stays on the home row. |
@@ -147,6 +145,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 
 **Solution:** The Ctrl and Shift chords are sticky, so copying and pasting is just a few taps. On Linux, a middle click from the Extras layer can paste without copying at all.
 
+- **Ctrl+Shift with one pinky.** When you do use the real modifier keys, Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
 - **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
 
 | Try it | What to expect |
