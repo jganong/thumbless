@@ -42,6 +42,7 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|---|
 | Sticky keys | Tap Shift, let go, then tap `a` | `A` appears: Shift is sticky, so you don't hold it. |
 | Modifier chords | Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
+| Sticky keys add up | Tap **sf** at the same moment, then **df** at the same moment, then tap `j` | `$` appears: Shift plus the Numbers layer's `4` gives Shift+4. |
 | Clear | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 | Space | Tap `;` | A space appears. |
 | Enter | Tap `'` | Enter starts a new line. |
