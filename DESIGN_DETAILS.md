@@ -52,6 +52,8 @@ Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key
 
 Toggles (press once to turn a modifier or layer on, press again to turn it off) would avoid that, but they were left out on purpose: with toggles you have to keep track of which modifiers and layers are on, and that mental load is exactly what this layout tries to remove. With a sticky key there is nothing to remember, because everything turns itself off after one key.
 
+Tapping the same sticky modifier twice is harmless: it stays on for one key, just as with one tap. On the Moonlander that isn't true of layers; see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+
 ## Layers
 
 A key that a layer doesn't list types what it types on the base layer. For example, on Extras, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
@@ -105,3 +107,16 @@ With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, 
 | Sticky modifier timeout | 1000 ms | a forgotten Ctrl can fire a shortcut, so keep it short |
 | Sticky layer timeout | 1500 ms | a forgotten layer only types a wrong character |
 | Chord window | 50 ms | longer catches more accidental chords in fast typing (`er` in "there") |
+
+## Known bug: chords after a layer chord on the Moonlander
+
+On the Moonlander, a chord typed after a layer chord fails if its keys mean something else on that layer. The keys type their layer characters instead, and the first one uses up the sticky layer. For example:
+
+- **df** then **df** types `[f` instead of keeping the Numbers layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
+- **df** then **sf** then `j` types `\fj` instead of `$`, because on Numbers `s` is `\` and `f` is `]`.
+
+Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`. kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
+
+**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
+
+**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `moonlander/config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means building the firmware from the `moonlander/` source (ZSA's QMK fork) and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers layer, `d` and `f` pressed together would turn Numbers on again instead of typing `[]`.
