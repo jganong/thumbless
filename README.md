@@ -44,19 +44,19 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 | Modifier chords | Tap **sf** at the same moment, then tap `a` | `A` appears again, this time from the Shift chord, so your pinky stays on the home row. |
 | Sticky keys add up | Tap **sf** at the same moment, then **df** at the same moment, then tap `j` | `$` appears: Shift plus the Numbers layer's `4` gives Shift+4. It's a silly example, since **er** then `j` types `$` more easily, but it shows the sticky keys adding up. |
 | Clear | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
+| Paste on Linux | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 | Space | Tap `;` | A space appears. |
 | Enter | Tap `'` | Enter starts a new line. |
 | Backspace | Tap `x`, then tap Caps Lock (on the Moonlander, the key left of `a`) | `x` appears, then Backspace removes it. |
-| Numbers layer | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
-| Symbols layer | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 | `;` and `:` | Tap **df** at the same moment, then tap `;` | `;` appears: on the Numbers layer, `;` is itself. |
 | `;` and `:` | Tap **er** at the same moment, then tap `;` | `:` appears: on the Symbols layer, `;` is `:` (Shift+;). |
 | `'` and `"` | Tap **df** at the same moment, then tap `'` | `'` appears: on the Numbers layer, `'` is itself. |
 | `'` and `"` | Tap **er** at the same moment, then tap `'` | `"` appears: on the Symbols layer, `'` is `"` (Shift+'). |
+| Numbers layer | Tap **df** at the same moment, then tap `j` | `4` appears: on the Numbers layer, `j` is `4`. |
+| Symbols layer | Tap **er** at the same moment, then tap `j` | `$` appears: the same key gives `$` (Shift+4) on the Symbols layer. |
 | Number pad | Hold **df** down and tap `m`, `,` (comma) and `.` | `123` appears, from the number pad. |
 | Arrow keys | Tap **cv** at the same moment, then tap `h` | The cursor moves one character to the left: on the Extras layer, `h j k l` are the arrow keys. Hold **cv** and tap `h` a few times to move further. |
 | Mouse keys | Tap **cv** at the same moment, then hold `e` | The mouse pointer moves up, faster the longer you hold. |
-| Paste on Linux | On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 | Screen brightness | On Linux, tap **cv** at the same moment, then tap Tab | The screen gets brighter. Tap **cv** then Caps Lock to dim it again. |
 | Screenshots | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
 
