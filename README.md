@@ -57,15 +57,6 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 |---|---|
 | Tap **sd** at the same moment, then tap Clear (the `` ` `` key, above Tab), then tap `a` | A plain `a` appears. Clear cancelled the sticky Ctrl. |
 
-- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
-- **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
-
-| Try it | What to expect |
-|---|---|
-| In a web browser, select a word, then tap **sd** at the same moment and then `c`. Click in a text box and tap **sd** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
-| In a terminal, select a word, then tap **sd**, then **jl**, then `c`. Then tap **sd**, **jl**, `v` | Ctrl+Shift+C copies the word and Ctrl+Shift+V pastes it at the prompt. Plain Ctrl+C won't copy here: in a terminal it usually stops the running program. |
-| On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
-
 - **Space on `;`.** This is maybe the hardest thing to get used to in Thumbless, but Space is about one keystroke in six, the most frequent key of all, so I gave it the easiest key I could find. If your thumbs are having a good day, use the space bar some of the time too, so no single finger does all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
 
 | Try it | What to expect |
@@ -115,6 +106,15 @@ On a laptop, you have to choose one key yourself: the key directly under right S
 | Try it | What to expect |
 |---|---|
 | On Linux, tap **cv** at the same moment, then tap `p` | Print Screen: your system takes a screenshot. |
+
+- **Ctrl+Shift with one pinky.** Shift and Ctrl sit on top of each other at the bottom corners of the keyboard. If you like, smash both at once with the side of your pinky for Ctrl+Shift. Many terminal programs need it to copy and paste with the clipboard: Ctrl+Shift+C copies, Ctrl+Shift+V pastes.
+- **Paste on Linux without copying.** Select some text, then tap `m` and `,` (comma) at the same moment to activate the Extras layer, and tap `c` to produce a middle mouse click, which pastes the selection without copying it first (in some programs it pastes where the mouse pointer is, not at the cursor).
+
+| Try it | What to expect |
+|---|---|
+| In a web browser, select a word, then tap **sd** at the same moment and then `c`. Click in a text box and tap **sd** and then `v` | Ctrl+C copies the word and Ctrl+V pastes it. |
+| In a terminal, select a word, then tap **sd**, then **jl**, then `c`. Then tap **sd**, **jl**, `v` | Ctrl+Shift+C copies the word and Ctrl+Shift+V pastes it at the prompt. Plain Ctrl+C won't copy here: in a terminal it usually stops the running program. |
+| On Linux, select a word, then tap `m` and `,` (comma) at the same moment, then tap `c` | A middle click pastes the word. |
 
 ## Credits and license
 
