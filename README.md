@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the apostrophe key**, and **Caps Lock is Backspace**. The space bar still works, too.
 
-[Installation](#installation) · [Try it](#try-it) · [My gripes and solutions](#my-gripes-and-solutions)
+[Installation](#installation-overview) · [Try it](#try-it) · [My gripes and solutions](#my-gripes-and-solutions)
 
 ## Cheat sheet
 
@@ -14,14 +14,16 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
-## Installation
+## Installation overview
 
-I switch between a laptop and a ZSA Moonlander (a split ergonomic keyboard) several times a day. I wanted the same keys under my fingers on both.
+Thumbless comes in two versions that put the same keys in the same places:
 
-- **Laptop or desktop keyboard.** Follow [INSTALL.md](INSTALL.md) to set up [kanata](https://github.com/jtroo/kanata), a free program that remaps keys, with [`kanata/thumbless.kbd`](kanata/thumbless.kbd). On a laptop, [check which key sits directly below right Shift](INSTALL.md#before-you-start) before you start. It might be right Ctrl or an arrow key. That key becomes a second Ctrl you can tap and release before typing the next key.
-- **ZSA Moonlander.** Copy the [Thumbless layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) and follow [ZSA's instructions for flashing it to your keyboard](https://www.zsa.io/flash). The layout runs on the keyboard itself, so you don't need kanata.
+- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. It costs nothing, and there's nothing extra to carry. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/thumbless.kbd`](kanata/thumbless.kbd). On a laptop, first [check which key is directly below right Shift](INSTALL.md#before-you-start). It may be right Ctrl or an arrow key. Thumbless turns that key into a second Ctrl that you tap and release before the next key.
+- **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. The layout runs on the keyboard itself, so there's no software to install on the computer. Copy the [Thumbless layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0), then follow [ZSA's instructions for flashing it to the keyboard](https://www.zsa.io/flash).
 
-I've tested both versions on **Linux**. Thumbless also works on **macOS**, with [some limitations on the Extras layer](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
+I love my Moonlander, but it's pricey, it's one more thing in my laptop bag, and sometimes I forget to bring it. kanata solves all three problems, so I use both. I keep kanata running even when the Moonlander is plugged in. The kanata config skips the Moonlander, so its keys aren't remapped twice. That works on Linux and macOS. On Windows, kanata remaps every keyboard, so stop it while you use the Moonlander.
+
+I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Extras layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
 ## Try it
 
