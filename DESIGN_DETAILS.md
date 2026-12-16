@@ -85,6 +85,12 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
   - macOS, Cmd+Shift+4: Meta (`j k l`), then Symbols (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
+## Lights on the Moonlander
+
+The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers, red for Symbols and magenta for Extras. On the base layer the lights are off. The cheat sheet uses the same colors.
+
+The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in [`moonlander/keymap.c`](moonlander/keymap.c) to check `get_oneshot_mods()` and building from source. kanata has no lights to work with.
+
 ## The Clear key
 
 **Spec:** the `` ` `` key (above Tab) cancels any active sticky modifier or sticky layer, and types nothing. It does the same on every layer.
