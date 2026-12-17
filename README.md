@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the apostrophe key**, and **Caps Lock is Backspace**. The space bar still works, too.
 
-[Installation](#installation-overview) · [Try it](#try-it) · [My gripes and solutions](#my-gripes-and-solutions)
+[Installation](#installation-overview) · [Using Thumbless](#using-thumbless) · [My gripes and solutions](#my-gripes-and-solutions)
 
 ## Cheat sheet
 
@@ -25,7 +25,7 @@ I love my Moonlander, but it's pricey, it's one more thing in my laptop bag, and
 
 I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Extras layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
-## Try it
+## Using Thumbless
 
 Once you've installed Thumbless, open a text editor. The examples use the key labels on a standard US keyboard.
 
@@ -100,7 +100,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear, then `j`. | Clear cancels Ctrl, so you get a plain `j`. |
 
-### The number row
+### Numbers
 
 **Gripe:** Even after 50 years of typing, I still can't reliably hit the keys on the number row.
 
