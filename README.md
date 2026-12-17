@@ -18,10 +18,10 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 Thumbless comes in two versions that put the same keys in the same places:
 
-- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. It costs nothing, and there's nothing extra to carry. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/thumbless.kbd`](kanata/thumbless.kbd). On a laptop, first [check which key is directly below right Shift](INSTALL.md#before-you-start). It may be right Ctrl or an arrow key. Thumbless turns that key into a second Ctrl that you tap and release before the next key.
+- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. It costs nothing. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/thumbless.kbd`](kanata/thumbless.kbd). On a laptop, first [check which key is directly below right Shift](INSTALL.md#before-you-start). It may be right Ctrl or an arrow key. Thumbless turns that key into a second Ctrl that you tap and release before the next key.
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. The layout runs on the keyboard itself, so there's no software to install on the computer. Copy the [Thumbless layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0), then follow [ZSA's instructions for flashing it to the keyboard](https://www.zsa.io/flash).
 
-I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. kanata can be configured for any keyboard without needing the Moonlander, so I can function with just my laptop, or with any keyboard at work. I keep kanata running even when the Moonlander is plugged in, so that my laptop keyboard and Moonlander both work the same way. The kanata config skips the Moonlander, so its keys aren't remapped twice. That works on Linux and macOS.
+I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. With kanata, I can function with just my laptop, or with any keyboard at work. I keep kanata running even when the Moonlander is plugged in. The kanata config skips the Moonlander, so its keys aren't remapped twice.
 
 I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Extras layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
