@@ -70,7 +70,10 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Alt | `a`+`s`+`d` |
 | Meta (Super, Windows or Command) | `s`+`d`+`f` or `j`+`k`+`l` |
 
-To type a capital `A`, tap `j`+`l` with your right hand, let go, then tap `a` with your left.
+| Try it | What happens |
+|---|---|
+| Tap `j`+`l` with your right hand, let go, then tap `a` with your left. | You get a capital `A`. |
+| Tap `j`+`l`, then `/`. | You get a question mark: `?`. |
 
 ### Holding keys down
 
