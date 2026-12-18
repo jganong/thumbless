@@ -143,10 +143,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the mouse strains my elbow.
 
-**Solution:** I use the Extras layer to move the pointer and click. Hold `m`+`,` with your right hand and use these keys with your left.
-
-- **Move the pointer** with `e` (up), `s` (left), `d` (down) or `f` (right).
-- **Click** with `x` (left button), `c` (middle button) or `v` (right button).
+**Solution:** I use the Extras layer to move the pointer and click.
 
 | Try it | What happens |
 |---|---|
@@ -154,6 +151,9 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | Hold `m`+`,`, then hold `s`. | The pointer moves left. |
 | Hold `m`+`,`, then hold `d`. | The pointer moves down. |
 | Hold `m`+`,`, then hold `f`. | The pointer moves right. |
+| Tap `m`+`,`, then `x`. | Left click. |
+| Tap `m`+`,`, then `c`. | Middle click. |
+| Tap `m`+`,`, then `v`. | Right click. |
 
 ### Arrow keys
 
