@@ -47,14 +47,10 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 
 | Try it | What happens |
 |---|---|
-| Tap `a`, then `;`, then `b`. | You see `a b`. |
-| Tap `'` to start a new line. Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
-
-| Tap | What happens in a text editor |
-|---|---|
-| `;` | You get a space. |
-| `'` | Enter starts a new line. |
-| `j`, then Caps Lock | Backspace erases the `j` you just typed. |
+| Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
+| Tap `'`. | Enter starts a new line. |
+| Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
+| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
 
 Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
 
