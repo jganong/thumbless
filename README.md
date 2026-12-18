@@ -193,19 +193,20 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer.
 
 **Solution:** I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn.
 
-Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
-
-| Where | Copy | Paste |
-|---|---|---|
-| Most Linux desktop apps | `k`+`l`, then `c` | `k`+`l`, then `v` |
-| [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html) | `s`+`d`, then `j`+`l`, then `c` | `s`+`d`, then `j`+`l`, then `v` |
-| Most Mac apps | `j`+`k`+`l`, then `c` | `j`+`k`+`l`, then `v` |
-
-In GNOME Terminal, those sequences send Ctrl+Shift+C and Ctrl+Shift+V. Plain Ctrl+C usually interrupts the running program.
-
 On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
 
 **On Linux, you can sometimes paste without copying first.** If your desktop and app support middle-click paste, select a word and move the pointer where you want to paste it. Tap `m`+`,`, then `c` for a middle click. Some apps paste the selection at the pointer. Others paste it at the text cursor.
+
+Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
+
+| Try it | What happens |
+|---|---|
+| On Linux, in most desktop apps, tap `k`+`l`, then `c`. | Ctrl+C copies. |
+| On Linux, in most desktop apps, tap `k`+`l`, then `v`. | Ctrl+V pastes. |
+| On Linux, in most terminal programs, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. |
+| On Linux, in most terminal programs, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
+| On a Mac, in most apps, tap `j`+`k`+`l`, then `c`. | Command+C copies. |
+| On a Mac, in most apps, tap `j`+`k`+`l`, then `v`. | Command+V pastes. |
 
 ## Credits and license
 
