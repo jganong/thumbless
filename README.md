@@ -161,13 +161,15 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Solution:** I put the arrows under my right hand on the Extras layer. If you use Vim, you'll recognize them.
 
-| Left | Down | Up | Right |
-|---|---|---|---|
-| `h` | `j` | `k` | `l` |
-
-Tap `c`+`v`, then `h` to move left one character. To move three characters, hold `c`+`v` and tap `h` three times.
-
 Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer. See the [cheat sheet](#cheat-sheet).
+
+| Try it | What happens |
+|---|---|
+| Tap `c`+`v`, then `h`. | The cursor moves left one character. |
+| Tap `c`+`v`, then `j`. | The cursor moves down one line. |
+| Tap `c`+`v`, then `k`. | The cursor moves up one line. |
+| Tap `c`+`v`, then `l`. | The cursor moves right one character. |
+| Hold `c`+`v` and tap `h` three times. | The cursor moves left three characters. |
 
 ### Media keys
 
