@@ -6,7 +6,7 @@ I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without usi
 
 I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the apostrophe key**, and **Caps Lock is Backspace**. The space bar still works, too.
 
-[Installation overview](#installation-overview) · [Using Thumbless](#using-thumbless) · [My gripes and solutions](#my-gripes-and-solutions)
+[Installation overview](#installation-overview) · [My gripes and solutions](#my-gripes-and-solutions)
 
 ## Cheat sheet
 
@@ -25,36 +25,30 @@ You can also use the two versions together: the Moonlander when you have it with
 
 I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Extras layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
-## Using Thumbless
-
-Once you've installed Thumbless, open a text editor. The examples use the key labels on a standard US keyboard.
-
-1. **Type a space.** Tap `a`, then `;`, then `b`. You should see `a b`.
-2. **Type a semicolon.** Tap `'` to start a new line. Tap `a`. Tap `d` and `f` at the same moment, let go and immediately tap `;`. Then tap `b`. You should see `a;b`.
-
-Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
-
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers layer, where the semicolon key types a semicolon again.
-
-- **Tap** a chord and let go. It stays active for the next keystroke. That's what I mean by **sticky**.
-- **Hold** a chord to use it for several keystrokes. Release it when you're done.
-- If you tap a sticky key by mistake, tap **Clear** to cancel it. Clear is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
-
-With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
-
-| Layer | Example chords | Try it |
-|---|---|---|
-| Numbers | `d`+`f` or `j`+`k` | Tap `d`+`f`, then `j` to type `4`. |
-| Symbols | `e`+`r` | Tap `e`+`r`, then `j` to type `$`. |
-| Extras | `c`+`v` or `m`+`,` | Tap `c`+`v`, then `h` to move the cursor left. |
-
 ## My gripes and solutions
+
+Once you've installed Thumbless, open a text editor to try the examples. They use the key labels on a standard US keyboard.
 
 ### Space, Enter and Backspace
 
 **Gripe:** Hitting Space with my thumb hurts, and so do the long pinky reaches to Enter and Backspace.
 
 **Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
+
+Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
+
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers layer, where the semicolon key types a semicolon again.
+
+| Layer | Example chords |
+|---|---|
+| Numbers | `d`+`f` or `j`+`k` |
+| Symbols | `e`+`r` |
+| Extras | `c`+`v` or `m`+`,` |
+
+| Try it | What happens |
+|---|---|
+| Tap `a`, then `;`, then `b`. | You see `a b`. |
+| Tap `'` to start a new line. Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
 
 | Tap | What happens in a text editor |
 |---|---|
@@ -91,6 +85,12 @@ To type a capital `A`, tap `j`+`l` with your right hand, let go, then tap `a` wi
 **Gripe:** My pinky gets tired when I hold down a key.
 
 **Solution:** I made both the modifier chords and the physical modifier keys sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
+
+- **Tap** a chord and let go. It stays active for the next keystroke. That's what I mean by **sticky**.
+- **Hold** a chord to use it for several keystrokes. Release it when you're done.
+- If you tap a sticky key by mistake, tap **Clear** to cancel it. Clear is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
+
+With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
 You can combine sticky keys. **Tap the modifiers first, then one layer if you need it, then the key.** The order matters because of a [Moonlander bug with chords after a layer chord](DESIGN_DETAILS.md#known-bug-chords-after-a-layer-chord-on-the-moonlander). Repeat the sequence for each new keystroke.
 
