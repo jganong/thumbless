@@ -148,7 +148,12 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 - **Move the pointer** with `e` (up), `s` (left), `d` (down) or `f` (right).
 - **Click** with `x` (left button), `c` (middle button) or `v` (right button).
 
-For example, hold `m`+`,`, then hold `e`. The longer you hold `e`, the faster the pointer moves up.
+| Try it | What happens |
+|---|---|
+| Hold `m`+`,`, then hold `e`. | The pointer moves up. The longer you hold `e`, the faster it goes. |
+| Hold `m`+`,`, then hold `s`. | The pointer moves left. |
+| Hold `m`+`,`, then hold `d`. | The pointer moves down. |
+| Hold `m`+`,`, then hold `f`. | The pointer moves right. |
 
 ### Arrow keys
 
