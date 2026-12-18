@@ -65,6 +65,8 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
 
+A better design might be a `w`+`e` chord that turns on a function-key layer laid out like the right-hand number pad, with F1 to F9 on the same keys as the digits `1` to `9`. That would keep the function keys off the hard-to-reach number row. I didn't do that.
+
 ### Symbols (`e`+`r` or `u`+`i`)
 
 Exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
