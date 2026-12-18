@@ -191,11 +191,9 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer.
 
 **Gripe:** Reaching for Ctrl is uncomfortable, especially when I need Shift too.
 
-**Solution:** I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn.
+**Solution:** Because the modifier chords are sticky, I never have to hold Ctrl down. I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn, and both stay on for the next key.
 
 On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
-
-**On Linux, you can sometimes paste without copying first.** If your desktop and app support middle-click paste, select a word and move the pointer where you want to paste it. Tap `m`+`,`, then `c` for a middle click. Some apps paste the selection at the pointer. Others paste it at the text cursor.
 
 Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
 
@@ -207,6 +205,7 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 | On Linux, in most terminal programs, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `c`. | Command+C copies. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `v`. | Command+V pastes. |
+| On Linux, select a word, move the pointer where you want to paste it, then tap `m`+`,`, then `c`. | A middle click pastes the selection without copying it first, if your desktop and app support middle-click paste. Some apps paste at the pointer, others at the text cursor. |
 
 ## Credits and license
 
