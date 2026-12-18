@@ -177,7 +177,7 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer.
 
 **Solution:** I put my media keys on the Extras layer. I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
 
-| Try it on Linux | What the keyboard sends |
+| Try it | What the keyboard sends |
 |---|---|
 | Tap `m`+`,`, then `t`. | Volume up |
 | Tap `m`+`,`, then `b`. | Volume down |
@@ -185,13 +185,9 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer.
 | Tap `m`+`,`, then Tab. | Brightness up |
 | Tap `m`+`,`, then Caps Lock. | Brightness down |
 | Tap `c`+`v`, then `p`. | Print Screen |
+| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
 What happens when you press Print Screen depends on your desktop. On GNOME, it [opens the screenshot controls](https://help.gnome.org/gnome-help/screen-shot-record.html) so you can choose what to capture.
-
-To capture part of the screen on other systems, use the system shortcut.
-
-- **macOS (Command+Shift+4).** Tap `j`+`k`+`l` for Command, then `e`+`r` for Symbols, then `j` for Shift+4.
-- **Windows (Win+Shift+S).** The expected sequence is `s`+`d`+`f` for Windows, then `j`+`l` for Shift, then `s`. I haven't tested it on Windows.
 
 ### Copy and paste
 
