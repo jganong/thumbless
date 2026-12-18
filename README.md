@@ -201,8 +201,8 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 |---|---|
 | On Linux, in most desktop apps, but not in terminal apps, tap `k`+`l`, then `c`. | Ctrl+C copies. |
 | On Linux, in most desktop apps, but not in terminal apps, tap `k`+`l`, then `v`. | Ctrl+V pastes. |
-| On Linux, in most terminal programs, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. |
-| On Linux, in most terminal programs, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
+| On Linux, in most terminal apps, such as [GNOME Terminal](https://help.gnome.org/gnome-terminal/txt-copy-paste.html), tap `s`+`d`, then `j`+`l`, then `c`. | Ctrl+Shift+C copies. Plain Ctrl+C usually interrupts the running program. |
+| On Linux, in most terminal apps, tap `s`+`d`, then `j`+`l`, then `v`. | Ctrl+Shift+V pastes. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `c`. | Command+C copies. |
 | On a Mac, in most apps, tap `j`+`k`+`l`, then `v`. | Command+V pastes. |
 | On Linux, select a word, move the pointer where you want to paste it, then tap `m`+`,`, then `c`. | A middle click pastes the selection without copying it first, if your desktop and app support middle-click paste. Some apps paste at the pointer, others at the text cursor. |
