@@ -53,9 +53,9 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`. |
 | Tap `'`. | Enter starts a new line. |
-| Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 | Tap `d`+`f`, then `'`. | You get an apostrophe: `'`. |
 | Tap `e`+`r`, then `'`. | You get a quotation mark: `"`. |
+| Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Modifier keys
 
