@@ -91,12 +91,12 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 
 | Try it | What happens |
 |---|---|
-| In a web browser, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
-| In a text editor, tap `k`+`l`, then `j`+`l`, then `c`+`v`, then `h`. | Ctrl+Shift+Left selects the word to the left of the cursor. `h` is Left on the Extras layer. |
+| In a web browser on Linux, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
+| In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
+| In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `c`+`v`, then `h`. | Ctrl+Shift+Left selects the word to the left of the cursor. `h` is Left on the Extras layer. |
+| In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `c`+`v`, then `h`. | Option+Shift+Left selects the word to the left of the cursor. |
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear, then `j`. | Clear cancels Ctrl, so you get a plain `j`. |
-
-On a Mac, use Command (`j`+`k`+`l`) instead of Ctrl to reopen a tab, and Option (`a`+`s`+`d`) instead of Ctrl to select a word.
 
 ### Numbers
 
