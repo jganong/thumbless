@@ -35,6 +35,8 @@ Once you've installed Thumbless, open a text editor to try the examples. They us
 
 **Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
 
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
+
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
 A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers layer, where the semicolon key types a semicolon again.
@@ -51,15 +53,9 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Tap `'`. | Enter starts a new line. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
-
-Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
-
-Here's where the punctuation went. To type a colon, for example, tap `e`+`r`, let go, then tap `;`.
-
-| Key | Numbers (`d`+`f`) | Symbols (`e`+`r`) |
-|---|---|---|
-| `;` | `;` | `:` |
-| `'` | `'` | `"` |
+| Tap `e`+`r`, then `;`. | You get a colon: `:`. |
+| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`. |
+| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`. |
 
 ### Modifier keys
 
