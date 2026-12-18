@@ -110,13 +110,12 @@ On a Mac, use Command (`j`+`k`+`l`) instead of Ctrl to reopen a tab, and Option 
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-To type `123`, hold `d`+`f` and tap `m`, `,` and `.` in order. Let go of `d`+`f` to go back to typing letters.
-
 The Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
 | Try it | What happens |
 |---|---|
 | Tap `d`+`f`, then `j`. | You get `4`. |
+| Hold `d`+`f` and tap `m`, `,` and `.` in order, then let go of `d`+`f`. | You get `123`, and the keys go back to typing letters. |
 | Tap `e`+`r`, then `j`. | You get `$`. |
 
 The number row still works. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
