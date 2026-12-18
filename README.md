@@ -42,8 +42,8 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Layer | Example chords |
 |---|---|
 | Numbers | `d`+`f` or `j`+`k` |
-| Symbols | `e`+`r` |
-| Extras | `c`+`v` or `m`+`,` |
+| Symbols | `e`+`r` or `u`+`i` |
+| Extras | `c`+`v`, `x`+`c` or `m`+`,` |
 
 | Try it | What happens |
 |---|---|
