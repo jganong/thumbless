@@ -167,7 +167,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 Tap `c`+`v`, then `h` to move left one character. To move three characters, hold `c`+`v` and tap `h` three times.
 
-Home, End, Page Up, Page Down, Insert and Delete are nearby on the [cheat sheet](#cheat-sheet).
+Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer. See the [cheat sheet](#cheat-sheet).
 
 ### Media keys
 
