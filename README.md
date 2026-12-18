@@ -187,8 +187,6 @@ Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer.
 | On Linux, tap `c`+`v`, then `p`. | Print Screen |
 | On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
-What happens when you press Print Screen depends on your desktop. On GNOME, it [opens the screenshot controls](https://help.gnome.org/gnome-help/screen-shot-record.html) so you can choose what to capture.
-
 ### Copy and paste
 
 **Gripe:** Reaching for Ctrl is uncomfortable, especially when I need Shift too.
