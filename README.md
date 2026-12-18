@@ -133,7 +133,11 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 | `-` | F11 | Shift+F11 |
 | `[` (on the Moonlander, the key right of `p`) | F12 | Shift+F12 |
 
-**Try it in a web browser.** Tap `j`+`k`, then `5` to reload the page (F5). Tap `d`+`f`, then `-` to enter full screen (F11). Repeat to leave full screen.
+| Try it in a web browser | What happens |
+|---|---|
+| Tap `j`+`k`, then `5`. | F5 reloads the page. |
+| Tap `d`+`f`, then `-`. | F11 enters full screen. |
+| Tap `d`+`f`, then `-` again. | F11 leaves full screen. |
 
 ### The mouse
 
