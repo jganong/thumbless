@@ -114,6 +114,11 @@ To type `123`, hold `d`+`f` and tap `m`, `,` and `.` in order. Let go of `d`+`f`
 
 The Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
+| Try it | What happens |
+|---|---|
+| Tap `d`+`f`, then `j`. | You get `4`. |
+| Tap `e`+`r`, then `j`. | You get `$`. |
+
 The number row still works. When I'm holding my phone in my left hand, I can type a long phone number with just my right hand.
 
 ### Function keys
