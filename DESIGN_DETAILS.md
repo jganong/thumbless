@@ -65,8 +65,6 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
 
-A better design might be a `w`+`e` chord that turns on a function-key layer laid out like the right-hand number pad, with F1 to F9 on the same keys as the digits `1` to `9`. That would keep the function keys off the hard-to-reach number row. I didn't do that because I rarely use the function keys, and the number row is good enough for the few times I need them.
-
 ### Symbols (`e`+`r` or `u`+`i`)
 
 Exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
@@ -128,3 +126,7 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 **Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
 
 **Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `moonlander/config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means building the firmware from the `moonlander/` source (ZSA's QMK fork) and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers layer, `d` and `f` pressed together would turn Numbers on again instead of typing `[]`.
+
+## Ideas for further work
+
+None of these have been tried. An `i`+`o` chord could turn on an arrow layer with the arrows in an upside-down T on `e s d f` (`e` up, `s` left, `d` down, `f` right), the same keys and directions as the mouse keys on Extras, so the cursor and the pointer would move the same way. A `w`+`e` chord could turn on a function-key layer laid out like the right-hand number pad, with F1 to F9 on the same keys as the digits `1` to `9`, which would keep the function keys off the hard-to-reach number row. I didn't do that because I rarely use the function keys, and the number row is good enough for the few times I need them. These two chords would break the rule that every chord exists for both hands, because `w`+`e` is the mirror of `i`+`o`. Finally, newcomers might find Thumbless easier to learn in stages: first Caps Lock as Backspace and the sticky modifiers, then Space and Enter, then the layers. That would mean simpler versions of the layout to start with.
