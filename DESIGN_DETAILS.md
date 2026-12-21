@@ -14,9 +14,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. Three more keys get special jobs: the `` ` `` key (above Tab) is Clear, and left and right Ctrl are sticky Ctrl. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
-
-On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift: press both keys at once with the side of one pinky. Not every keyboard allows this. Desktop keyboards usually have left Ctrl below left Shift, but not always, and ThinkPads and Macs put Fn there. The key below right Shift is different on almost every keyboard: Right Ctrl, an arrow key, or a Copilot key. [INSTALL.md](INSTALL.md) explains how to put the right-hand sticky Ctrl on a different key.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. Three more keys get special jobs: the `` ` `` key (above Tab) is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -30,7 +28,7 @@ Everything not listed types what is printed on it.
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl, Alt, Meta | sticky versions of themselves | no holding |
-| Right Ctrl, or another key you choose (see [INSTALL.md](INSTALL.md)) | sticky Ctrl | a Ctrl for each hand |
+| Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left |
 
 ## Chords
 
