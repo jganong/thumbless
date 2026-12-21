@@ -44,13 +44,13 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 | Try it | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
-| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. `d`+`f` turns on Numbers & Symbols. |
-| Tap `e`+`r`, then `;`. | You get a colon: `:`. `e`+`r` turns on Shifted Numbers & Symbols. |
+| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
+| Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
 | Tap `'`. | Enter starts a new line. |
-| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from Numbers & Symbols. |
-| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from Shifted Numbers & Symbols. |
-| Tap `j`+`i`, then `s`. | The text cursor moves one character left, from Arrows & Function Keys. |
-| Tap `m`+`,`, then `f`. | The mouse pointer moves right, from Mouse & Media. |
+| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from the Numbers & Symbols layer. |
+| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from the Shifted Numbers & Symbols layer. |
+| Tap `j`+`i`, then `s`. | The text cursor moves one character left, from the Arrows & Function Keys layer. |
+| Tap `m`+`,`, then `f`. | The mouse pointer moves right, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Modifier keys
