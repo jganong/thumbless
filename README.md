@@ -188,8 +188,6 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Extras layer. See th
 
 **Solution:** Because the modifier chords are sticky, I never have to hold Ctrl down. I tap a modifier chord, let go, then type `c` or `v`. In a terminal that uses Ctrl+Shift, I tap both chords in turn, and both stay on for the next key.
 
-On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
-
 Select a word and try the copy sequence. Then put the cursor where you want the word and try the paste sequence.
 
 | Try it | What happens |
