@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers and Symbols, Shifted, Mouse and Media, and Arrows and Function Keys layers](cheatsheet.png?v=shifted)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers and Symbols, Shifted Numbers and Shifted Symbols, Mouse and Media, and Arrows and Function Keys layers](cheatsheet.png?v=shifted2)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -44,7 +44,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers and
 | Layer | Example chords |
 |---|---|
 | Numbers and Symbols | `d`+`f` or `j`+`k` |
-| Shifted | `e`+`r` or `u`+`i` |
+| Shifted Numbers and Shifted Symbols | `e`+`r` or `u`+`i` |
 | Mouse and Media | `c`+`v`, `x`+`c` or `m`+`,` |
 | Arrows and Function Keys | `e`+`f` or `j`+`i` |
 
@@ -108,7 +108,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-The Shifted layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
+The Shifted Numbers and Shifted Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
 | Try it | What happens |
 |---|---|
@@ -177,7 +177,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse and Media laye
 | On Linux, tap `c`+`v`, then `;`. | Brightness up |
 | On Linux, tap `c`+`v`, then `'`. | Brightness down |
 | On Linux, tap `c`+`v`, then `p`. | Print Screen |
-| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
+| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted Numbers and Shifted Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
 ### Copy and paste
 

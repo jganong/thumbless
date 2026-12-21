@@ -39,7 +39,7 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
 | Numbers and Symbols layer | `d` `f` | `j` `k` | home row |
-| Shifted layer | `e` `r` | `u` `i` | the row above |
+| Shifted Numbers and Shifted Symbols layer | `e` `r` | `u` `i` | the row above |
 | Mouse and Media layer | `c` `v`, `x` `c` | `m` `,` | the row below |
 | Arrows and Function Keys layer | `e` `f` | `j` `i` | the row above and the home row |
 | Ctrl | `s` `d` | `k` `l` | |
@@ -67,7 +67,7 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
 
-### Shifted (`e`+`r` or `u`+`i`)
+### Shifted Numbers and Shifted Symbols (`e`+`r` or `u`+`i`)
 
 Exactly the Numbers and Symbols layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
 
@@ -82,7 +82,7 @@ Exactly the Numbers and Symbols layer with Shift held. That rule has no exceptio
 - Media, on the right hand: Previous track on `h`, Next track on `j`, Play/Pause on `k`, Mute on `l`; Volume up on `o`, Volume down on `.`.
 - Screen brightness: up on `;`, down on `'`. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
-  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted (`e r`), then `j` ($, which is Shift+4).
+  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers and Shifted Symbols (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
 ### Arrows and Function Keys (`e`+`f` or `j`+`i`)
@@ -90,11 +90,11 @@ Exactly the Numbers and Symbols layer with Shift held. That rule has no exceptio
 - Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse and Media: `e` up, `s` left, `d` down, `f` right.
 - Right hand, function keys where Numbers and Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 
-This follows the same "you already know it" pattern as Shifted: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
+This follows the same "you already know it" pattern as Shifted Numbers and Shifted Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers and Symbols, red for Shifted, magenta for Mouse and Media, and blue for Arrows and Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
+The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers and Symbols, red for Shifted Numbers and Shifted Symbols, magenta for Mouse and Media, and blue for Arrows and Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
 
 The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
 
