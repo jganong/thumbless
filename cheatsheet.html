@@ -45,13 +45,14 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .chords table{width:100%;border-collapse:collapse;font-size:16px}
 .chords th{text-align:left;font-weight:400;color:var(--mute);font-size:14px;padding:0 0 6px}
 .chords td{padding:5px 0;border-top:1px solid var(--edge);vertical-align:middle}
-.chords td:first-child{font-weight:700;white-space:nowrap;padding-right:10px}
+.chords td:first-child{font-weight:700;white-space:nowrap;padding-right:6px}
 .chords td:nth-child(2){white-space:nowrap}
 .chords th:last-child,.chords td:last-child{text-align:right;white-space:nowrap}
-.chords td:last-child .mini{margin:0 0 0 6px}
+.chords td:last-child .mini{margin:0 0 0 4px}
 .movedbox{margin-top:16px}.movedbox h2{font-size:17px}
 .moved{margin:0;padding-left:1.1em;font-size:16px;line-height:1.45}.moved li{margin:2px 0}
 .mini{display:inline-flex;gap:3px;margin-right:6px}
+.chords td.either{font-weight:700;text-align:center;padding:0 2px}
 .or{font-size:15px;font-weight:700;color:var(--ink);margin-right:6px}
 .mini span{display:inline-block;min-width:1.7em;padding:1px 5px;border:1px solid var(--edge);border-bottom-width:2px;border-radius:5px;background:var(--cap);text-align:center;font-size:14px}
 .sw{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:1px}
@@ -103,7 +104,7 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
     <section class="chords">
       <h2>Chords</h2>
       <table>
-        <thead><tr><th>To Get</th><th>Left hand</th><th>Right hand</th></tr></thead>
+        <thead><tr><th>To Get</th><th>Left hand</th><th></th><th>Right hand</th></tr></thead>
         <tbody id="chords"></tbody>
       </table>
     </section>
@@ -176,7 +177,7 @@ const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ')
 document.getElementById('chords').innerHTML=CH.map(([n,c,l,r])=>{
   const sw=c&&!c.startsWith('(')?`<span class="sw" style="--c:${c}"></span>`:'';
   const sub=c.startsWith('(')?`<br><small style="font-weight:400;color:var(--mute)">${esc(c)}</small>`:'';
-  return `<tr><td>${sw}${esc(n).replace('\n','<br>')}${sub}</td><td>${mini(l)}</td><td>${mini(r)}</td></tr>`;
+  return `<tr><td>${sw}${esc(n).replace('\n','<br>')}${sub}</td><td>${mini(l)}</td><td class="either">or</td><td>${mini(r)}</td></tr>`;
 }).join('');
 }
 </script>
