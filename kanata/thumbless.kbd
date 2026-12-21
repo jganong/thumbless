@@ -75,7 +75,9 @@
 )
 
 ;; ADAPT TO YOUR KEYBOARD: `lctl` and `rctl` on the last line below become
-;; sticky Ctrl. To choose different keys, see step 3 of INSTALL.md.
+;; sticky Ctrl. Where Ctrl sits directly below Shift, the side of one pinky
+;; can press both keys at once for Ctrl+Shift. To choose different keys,
+;; see step 3 of INSTALL.md.
 (defsrc
 grv      1        2         3         4         5         6     7         8         9         0         -         =         bspc
 tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
