@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers & Symbols, Shifted Numbers & Shifted Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=amp)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers & Symbols, Shifted Numbers & Shifted Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=pending)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -80,7 +80,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 
 - **Tap** a chord and let go. It stays active for the next keystroke. That's what I mean by **sticky**.
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
-- If you tap a sticky key by mistake, tap **Clear** to cancel it. Clear is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
+- If you tap a sticky key by mistake, tap **Clear Pending** to cancel it. Clear Pending is the backtick key (`` ` ``) above Tab on a US keyboard. It types nothing.
 
 With kanata, you have about a second after releasing a sticky key to press the next key. You can [give yourself more time](DESIGN_DETAILS.md#timing).
 
@@ -94,7 +94,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Arrows & Function Keys layer. |
 | In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers & Symbols layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
-| Tap `k`+`l`, then Clear, then `j`. | Clear cancels Ctrl, so you get a plain `j`. |
+| Tap `k`+`l`, then Clear Pending, then `j`. | Clear Pending cancels Ctrl, so you get a plain `j`. |
 
 ### Numbers & Symbols
 
