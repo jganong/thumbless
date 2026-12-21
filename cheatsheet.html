@@ -9,7 +9,7 @@
 /* VOICE everyday reference card, calm and legible for older eyes
    IDEA the printed legend card that comes in a keyboard's box: real keycaps, one colour per layer
    PICTURE the keyboards themselves, drawn as keycaps, one per layer, with what each key types
-   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers, red Symbols, magenta Mouse and Media, blue Arrows and Function Keys
+   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers and Symbols, red Shifted, magenta Mouse and Media, blue Arrows and Function Keys
    TYPE Atkinson Hyperlegible (designed for low vision) for everything
    LAYOUT title and rules across the top, chords beside the base keyboard; four layer keyboards below; one landscape page in print */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#17824f,#5fd39a);--sym:light-dark(#c62828,#ff7b6e);--ext:light-dark(#a3238f,#f08ad9);--arr:light-dark(#1f5fbf,#7fb0ff);--base:light-dark(#16181b,#eceae5)}
@@ -109,8 +109,8 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
   </div>
 
   <div class="layers">
-    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers <small>d f or j k</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--sym)"></span>Symbols <small>e r or u i: Numbers with Shift</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers and Symbols <small>d f or j k</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted <small>e r or u i: Numbers and Symbols with Shift</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse and Media <small>c v, x c or m ,</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
     <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows and Function Keys <small>e f or j i</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
   </div>
@@ -166,8 +166,8 @@ const CH=[
   ['Shift','',['s','f'],['j','l']],
   ['Alt','',['a','s','d'],['k','l',';']],
   ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']],
-  ['Numbers','var(--num)',['d','f'],['j','k']],
-  ['Symbols','var(--sym)',['e','r'],['u','i']],
+  ['Numbers and\nSymbols','var(--num)',['d','f'],['j','k']],
+  ['Shifted','var(--sym)',['e','r'],['u','i']],
   ['Mouse and Media','var(--ext)',['c','v','|','x','c'],['m',',']],
   ['Arrows and\nFunction Keys','var(--arr)',['e','f'],['j','i']]
 ];

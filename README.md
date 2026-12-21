@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers, Symbols, Mouse and Media, and Arrows and Function Keys layers](cheatsheet.png?v=names)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers and Symbols, Shifted, Mouse and Media, and Arrows and Function Keys layers](cheatsheet.png?v=shifted)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -39,12 +39,12 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers layer, where the semicolon key types a semicolon again.
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers and Symbols layer, where the semicolon key types a semicolon again.
 
 | Layer | Example chords |
 |---|---|
-| Numbers | `d`+`f` or `j`+`k` |
-| Symbols | `e`+`r` or `u`+`i` |
+| Numbers and Symbols | `d`+`f` or `j`+`k` |
+| Shifted | `e`+`r` or `u`+`i` |
 | Mouse and Media | `c`+`v`, `x`+`c` or `m`+`,` |
 | Arrows and Function Keys | `e`+`f` or `j`+`i` |
 
@@ -93,10 +93,10 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
 | In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Arrows and Function Keys layer. |
 | In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
-| Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
+| Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers and Symbols layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear, then `j`. | Clear cancels Ctrl, so you get a plain `j`. |
 
-### Numbers
+### Numbers and Symbols
 
 **Gripe:** Even after 50 years of typing, I still can't reliably hit the keys on the number row.
 
@@ -108,7 +108,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 | `j` `k` `l` | `4` `5` `6` |
 | `m` `,` `.` | `1` `2` `3` |
 
-The Symbols layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
+The Shifted layer gives you the shifted versions of the digits. If you know where `4` is, you know where `$` is. Both are on `j`.
 
 | Try it | What happens |
 |---|---|
@@ -122,7 +122,7 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Arrows and Function Keys layer, on the same keys as the digits on the Numbers layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is, F11 is on `[` (on the Moonlander, the key right of `p`), and F12 is on `'`.
+**Solution:** I put the function keys on the Arrows and Function Keys layer, on the same keys as the digits on the Numbers and Symbols layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is, F11 is on `[` (on the Moonlander, the key right of `p`), and F12 is on `'`.
 
 | Try it in a web browser | What happens |
 |---|---|
@@ -177,7 +177,7 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Mouse and Media laye
 | On Linux, tap `c`+`v`, then `;`. | Brightness up |
 | On Linux, tap `c`+`v`, then `'`. | Brightness down |
 | On Linux, tap `c`+`v`, then `p`. | Print Screen |
-| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
+| On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Shifted, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
 ### Copy and paste
 
