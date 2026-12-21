@@ -87,7 +87,7 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
     <section>
       <h2>Base layer <small>white keys type as usual</small></h2>
       <div class="scroll"><div class="kb" id="kb-base"></div></div>
-      <p class="note">The Shift, Ctrl, Alt and Meta keys are all sticky. With kanata, you choose the Ctrl key under right Shift in thumbless.kbd; the file assumes Right Ctrl (see INSTALL.md).</p>
+      <p class="note">The Shift, Ctrl, Alt and Meta keys are all sticky, wherever they are on your keyboard. With kanata, the right-hand sticky Ctrl is Right Ctrl, unless you choose another key in thumbless.kbd (see INSTALL.md).</p>
       <div class="movedbox">
       <h2>A few keys around the outer edge changed places</h2>
       <ul class="moved">
@@ -155,11 +155,8 @@ const draw=(el,name)=>{
   const L=LAYERS[name];
   let rows=ROWS;
   if(name!=='base')rows=ROWS.map(r=>r.map(([id,w])=>[id,w]));
-  el.innerHTML=rows.map(r=>`<div class="row">${r.map(([id,w])=>key(id,w,L)).join('')}</div>`).join('')+
-    (name==='base'?`<div class="row">${key('lctl',1.25,{c:L.c,keys:{lctl:'Ctrl'}})}<div class="gap" style="--w:11"></div>${key('rctl',1.25,{c:L.c,keys:{rctl:'Ctrl'}})}</div>`:'');
+  el.innerHTML=rows.map(r=>`<div class="row">${r.map(([id,w])=>key(id,w,L)).join('')}</div>`).join('');
 };
-CAP.lctl='Ctrl';
-CAP.rctl='';  // the key under right Shift: its printed label varies by keyboard
 draw(document.getElementById('kb-base'),'base');
 draw(document.getElementById('kb-num'),'num');
 draw(document.getElementById('kb-sym'),'sym');
