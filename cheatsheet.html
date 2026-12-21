@@ -21,6 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hype
 h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
 h2{font-size:20px;margin:0 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 h2 small{font-size:15px;font-weight:400;color:var(--mute)}
+h2 small b{color:var(--ink)}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:6px 28px;margin:0 0 22px;padding:0;list-style:none;font-size:16px}
 .rules b{font-weight:700}
 .top{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}
@@ -121,10 +122,10 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
   </div>
 
   <div class="layers">
-    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers &amp; Symbols <small>d f or j k</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted Numbers &amp; Symbols <small>e r or u i</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse &amp; Media <small>c v, x c or m ,</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows &amp; Function Keys <small>e f or j i</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers &amp; Symbols <small>tap <b>d f</b> at the same moment or tap <b>j k</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted Numbers &amp; Symbols <small>tap <b>e r</b> at the same moment or tap <b>u i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse &amp; Media <small>tap <b>c v</b> at the same moment, tap <b>x c</b> at the same moment or tap <b>m ,</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows &amp; Function Keys <small>tap <b>e f</b> at the same moment or tap <b>j i</b> at the same moment, and then one of the colored keys below</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
   </div>
 </div>
 <footer class="band">Thumbless keyboard layout for kanata and the ZSA Moonlander. Instructions and kanata file: <a href="https://github.com/jganong/thumbless">github.com/jganong/thumbless</a>. Moonlander layout: <a href="https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0">configure.zsa.io/moonlander/layouts/3OGAB</a>.</footer>
