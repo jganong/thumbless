@@ -39,7 +39,7 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. The Chords section of the [cheat sheet](#cheat-sheet) lists the chord for every layer.
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. The [cheat sheet](#cheat-sheet) has a picture of each layer, and the heading above each picture gives the chords that turn that layer on.
 
 | Try it | What happens |
 |---|---|
@@ -57,7 +57,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 
 **Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
 
-**Solution:** I made one-handed chords for all four modifiers, including Shift. Each chord has a mirror image for the other hand. The Chords section of the [cheat sheet](#cheat-sheet) shows them all.
+**Solution:** I made one-handed chords for all four modifiers, including Shift. Each chord has a mirror image for the other hand. The Modifier Chords section of the [cheat sheet](#cheat-sheet) shows them all.
 
 | Try it | What happens |
 |---|---|
