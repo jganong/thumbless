@@ -80,7 +80,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 
 **Gripe:** My pinky gets tired holding Shift.
 
-**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
+**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky.
 
 - **Tap** a chord and let go. It stays active for the next keystroke. That's what I mean by **sticky**.
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
@@ -92,6 +92,7 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 
 | Try it | What happens |
 |---|---|
+| Tap right Shift, let go, then tap `a`. | `A`, the same as with the `j`+`l` chord. |
 | In a web browser on Linux, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
 | In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Arrows layer. |
