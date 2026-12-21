@@ -40,14 +40,14 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 |---|---|---|---|
 | Numbers layer | `d` `f` | `j` `k` | home row |
 | Symbols layer | `e` `r` | `u` `i` | the row above |
-| Extras layer | `c` `v`, `x` `c` | `m` `,` | the row below |
-| Arrows layer | `e` `f` | `j` `i` | the row above and the home row |
+| Mouse and Media layer | `c` `v`, `x` `c` | `m` `,` | the row below |
+| Arrows and Function Keys layer | `e` `f` | `j` `i` | the row above and the home row |
 | Ctrl | `s` `d` | `k` `l` | |
 | Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-Extras is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
+Mouse and Media is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
 
 ## Sticky keys, not toggles
 
@@ -59,7 +59,7 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Layers
 
-A key that a layer doesn't list types what it types on the base layer. For example, on Extras, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+A key that a layer doesn't list types what it types on the base layer. For example, on Mouse and Media, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
 
 ### Numbers (`d`+`f` or `j`+`k`)
 
@@ -75,7 +75,7 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
 - `:` on `;` and `"` on `'`.
 
-### Extras (`c`+`v`, `x`+`c` or `m`+`,`)
+### Mouse and Media (`c`+`v`, `x`+`c` or `m`+`,`)
 
 - Navigation: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
@@ -85,16 +85,16 @@ Exactly the Numbers layer with Shift held. That rule has no exceptions, which is
   - macOS, Cmd+Shift+4: Meta (`j k l`), then Symbols (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
-### Arrows (`e`+`f` or `j`+`i`)
+### Arrows and Function Keys (`e`+`f` or `j`+`i`)
 
-- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Extras: `e` up, `s` left, `d` down, `f` right.
+- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse and Media: `e` up, `s` left, `d` down, `f` right.
 - Right hand, function keys where Numbers has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 
 This follows the same "you already know it" pattern as Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers, red for Symbols, magenta for Extras and blue for Arrows. On the base layer the lights are off. The cheat sheet uses the same colors.
+The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers, red for Symbols, magenta for Mouse and Media, and blue for Arrows and Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
 
 The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
 
@@ -140,4 +140,4 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 The goal of these ideas is to lower the mental load of using Thumbless. None of them have been tried. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
 
-The media keys could follow the Accessibility Keyboard, macOS's on-screen keyboard, which has a nice selection of media keys. To find out which key codes those keys send, try pressing them while a program shows each key event. kanata's `--debug` option might log them, but kanata reads the physical keyboard, so it may never see keys from an on-screen keyboard. A key event viewer such as Karabiner-EventViewer might work better. Their set could be the minimum that Extras offers, and the cheat sheet could reuse its icons. Apple's icons may not be licensed for use outside Apple's own platforms, so free look-alike icons might be needed instead.
+The media keys could follow the Accessibility Keyboard, macOS's on-screen keyboard, which has a nice selection of media keys. To find out which key codes those keys send, try pressing them while a program shows each key event. kanata's `--debug` option might log them, but kanata reads the physical keyboard, so it may never see keys from an on-screen keyboard. A key event viewer such as Karabiner-EventViewer might work better. Their set could be the minimum that Mouse and Media offers, and the cheat sheet could reuse its icons. Apple's icons may not be licensed for use outside Apple's own platforms, so free look-alike icons might be needed instead.
