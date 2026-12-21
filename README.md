@@ -49,6 +49,8 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 | Tap `'`. | Enter starts a new line. |
 | Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from Numbers & Symbols. |
 | Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from Shifted Numbers & Symbols. |
+| Tap `j`+`i`, then `s`. | The text cursor moves one character left, from Arrows & Function Keys. |
+| Tap `m`+`,`, then `f`. | The mouse pointer moves right, from Mouse & Media. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Modifier keys
