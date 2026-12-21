@@ -41,8 +41,9 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .k.clear i{color:var(--bg);font-size:36px;line-height:1;top:3px;left:7px}
 .k.off,.k.inh{background:#16181b;border-color:#000;color:#fff}
 .k.inh i{color:#fff}
-#kb-base .k.on,#kb-base .k.clear{background:#8a8d92;border-color:#5f6267;color:#000}
-#kb-base .k.on i,#kb-base .k.clear i{color:#fff}
+#kb-base .k.on,.k.clear,.k.inh.bchg{background:#8a8d92;border-color:#5f6267;color:#000}
+.k.inh.bchg{font-weight:700}
+#kb-base .k.on i,.k.clear i,.k.inh.bchg i{color:#fff}
 .k.clear{font-size:11px;padding-left:1px;padding-right:1px}
 .gap{flex:var(--w) var(--w) 0}
 .chords{border:1px solid var(--edge);border-radius:12px;padding:16px 18px}
@@ -151,8 +152,8 @@ const key=(id,w,L)=>{
     if(L===LAYERS.base||!L.keys)return `<div class="k off" style="--w:${w}">${esc(cap)}</div>`;
     // not on this layer: falls through to what the base layer types
     const b=LAYERS.base.keys[id];
-    return b===undefined||b===cap?`<div class="k inh" style="--w:${w}">${esc(cap)}</div>`
-      :`<div class="k inh" style="--w:${w}"><i>${esc(cap)}</i>${esc(b)}</div>`;
+    return b===undefined?`<div class="k inh" style="--w:${w}">${esc(cap)}</div>`
+      :`<div class="k inh bchg" style="--w:${w}"><i>${esc(cap)}</i>${esc(b)}</div>`;
   }
   const lab=cap?`<i>${esc(cap)}</i>`:'';
   return `<div class="k on" style="--w:${w};--c:${L.c}">${lab}${arrows(esc(out))}</div>`;
