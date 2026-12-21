@@ -39,23 +39,16 @@ Moving Space may be the hardest change to get used to. Space is about one keystr
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
-A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again.
-
-| Layer | Example chords |
-|---|---|
-| Numbers & Symbols | `d`+`f` or `j`+`k` |
-| Shifted Numbers & Symbols | `e`+`r` or `u`+`i` |
-| Mouse & Media | `c`+`v`, `x`+`c` or `m`+`,` |
-| Arrows & Function Keys | `e`+`f` or `j`+`i` |
+A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & Symbols layer, where the semicolon key types a semicolon again. The Chords section of the [cheat sheet](#cheat-sheet) lists the chord for every layer.
 
 | Try it | What happens |
 |---|---|
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
-| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. |
-| Tap `e`+`r`, then `;`. | You get a colon: `:`. |
+| Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`. `d`+`f` turns on Numbers & Symbols. |
+| Tap `e`+`r`, then `;`. | You get a colon: `:`. `e`+`r` turns on Shifted Numbers & Symbols. |
 | Tap `'`. | Enter starts a new line. |
-| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`. |
-| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`. |
+| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from Numbers & Symbols. |
+| Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from Shifted Numbers & Symbols. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Modifier keys
