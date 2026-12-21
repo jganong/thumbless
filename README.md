@@ -80,7 +80,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 
 **Gripe:** My pinky gets tired holding Shift.
 
-**Solution:** I made both the modifier chords and the physical modifier keys sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
+**Solution:** I made the modifier chords, the physical modifier keys and the layer chords sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
 
 - **Tap** a chord and let go. It stays active for the next keystroke. That's what I mean by **sticky**.
 - **Hold** a chord to use it for several keystrokes. Release it when you're done.
