@@ -181,7 +181,7 @@ draw(document.getElementById('kb-arr'),'arr');
 const CH=[
   ['Ctrl','',['s','d'],['k','l']],
   ['Shift','',['s','f'],['j','l']],
-  ['Alt','',['a','s','d'],['k','l',';']],
+  ['Alt','(Option on macOS)',['a','s','d'],['k','l',';']],
   ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']]
 ];
 const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('<span class="or">or</span>');
