@@ -55,15 +55,12 @@
 
 
 ;; this is meant to deal with the fact that prtsc is not defined on macos
-;; browser-back (KEY_BACK) is likewise undefined on macos, so it gets the
-;; same treatment
 (platform (win winiov2 wintercept linux)
   (defalias
     ;; Safe to define here; macOS won't parse it
     my-sreq prtsc
     scr-up  brup     ;; screen brightness
     scr-dn  brdown
-    www-bck  bck
   )
 )
 
@@ -74,7 +71,6 @@
     my-sreq XX
     scr-up  XX       ;; screen brightness is Linux only (see DESIGN_DETAILS.md)
     scr-dn  XX
-    www-bck  M-[
   )
 )
 
@@ -145,12 +141,13 @@ _        _         _        _        _        _        _        S-1      S-2    
 _     _     _     _     _     _
 )
 
-;; Extras Tab and Caps Lock are screen brightness up and down.
+;; Extras: mouse on the left hand; navigation and media on the right.
+;; Screen brightness up and down are on ; and '.
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
-@scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
-@scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    _         _        _         _        _        _         _
-_        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
+_        _         _        @mmup    _        _       pgup      home     ins       volu     @my-sreq  _         _        _
+_        _         @mmlt    @mmdn    @mmrt    _       prev      next     pp        mute     @scr-up   @scr-dn   _
+_        _         mlft     mmid     mrgt     _       pgdn      end      del       vold     _        _
 _     _     _     _     _     _
 )
 

@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers, Symbols, Extras and Arrows layers](cheatsheet.png?v=footer)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers, Symbols, Extras and Arrows layers](cheatsheet.png?v=media)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -169,15 +169,16 @@ Home, End, Page Up, Page Down, Insert and Delete are on the Extras layer. See th
 
 **Gripe:** Media keys move around from keyboard to keyboard, and some keyboards don't have them at all, so I never got in the habit of using them.
 
-**Solution:** I put my media keys on the Extras layer. I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
+**Solution:** I put my media keys on the Extras layer, under my right hand, mostly on the home row. I've tested these controls on Linux. Brightness control is specific to Linux, and I haven't checked the volume keys on macOS.
 
 | Try it | What the keyboard sends |
 |---|---|
-| Tap `m`+`,`, then `t`. | Volume up |
-| Tap `m`+`,`, then `b`. | Volume down |
-| Tap `m`+`,`, then `g`. | Mute or unmute |
-| On Linux, tap `m`+`,`, then Tab. | Brightness up |
-| On Linux, tap `m`+`,`, then Caps Lock. | Brightness down |
+| Tap `c`+`v`, then `o`. | Volume up |
+| Tap `c`+`v`, then `.`. | Volume down |
+| Tap `c`+`v`, then `k`. | Play or pause |
+| Tap `c`+`v`, then `l`. | Mute or unmute |
+| On Linux, tap `c`+`v`, then `;`. | Brightness up |
+| On Linux, tap `c`+`v`, then `'`. | Brightness down |
 | On Linux, tap `c`+`v`, then `p`. | Print Screen |
 | On a Mac, tap `j`+`k`+`l` for Command, then `e`+`r` for Symbols, then `j` for Shift+4. | Command+Shift+4, which captures part of the screen |
 
