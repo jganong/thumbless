@@ -9,9 +9,12 @@
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
-;;   - Extras layer (c+v, x+c or m+,): arrows on h j k l, Home/End,
-;;     PgUp/PgDn, Del/Ins, mouse movement and clicks, media keys,
-;;     screen brightness, and Print Screen.
+;;   - Extras layer (c+v, x+c or m+,): Home/End, PgUp/PgDn, Del/Ins,
+;;     mouse movement and clicks, media keys, screen brightness, and
+;;     Print Screen.
+;;   - Arrows layer (e+f or j+i): arrows in an upside-down T on e s d f
+;;     (like the mouse keys on Extras), and F1 to F12 on the right hand
+;;     where the Numbers layer has its digits.
 ;; All chords make sticky keys: chord, let go, press the next key.
 ;; Hold the chord to keep it on. The ` key (above Tab) is Clear.
 ;;
@@ -81,7 +84,7 @@
 ;; directly under right Shift is something else (often `up` or `rght`),
 ;; you can name that key instead, so the side of the right pinky can press
 ;; Shift+Ctrl together, mirroring the left hand. Doing so takes that key's
-;; normal job away (arrows are also on the Extras layer).
+;; normal job away (arrows are also on the Arrows layer).
 (defsrc
 grv      1        2         3         4         5         6     7         8         9         0         -         =         bspc
 tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
@@ -103,6 +106,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
   osl1 (one-shot $sticky-layer-ms (layer-toggle numbers))
   osl2 (one-shot $sticky-layer-ms (layer-toggle extras))
   osl3 (one-shot $sticky-layer-ms (layer-toggle symbols))
+  osl4 (one-shot $sticky-layer-ms (layer-toggle arrows))
 
   ;; Mouse cursor (KC_MS_UP / DOWN / LEFT / RIGHT).
   ;; QMK's mouse keys ramp while held, so accel is the closer match.
@@ -126,16 +130,16 @@ bspc       a        s         d        f        g        h        j        k    
 )
 
 (deflayer numbers
-XX       f1        f2       f3       f4       f5        f6       f7       f8       f9       f10       f11      _        _
-_        _        _         _        _        _         _        7        8        9        0         f12      _        _
+XX       _         _        _        _        _        _         _        _        _        _        _         _        _
+_        _        _         _        _        _         _        7        8        9        0         _        _        _
 _        grv       \        [        ]         -        =        4        5        6        scln      '        _
 _        _        _         _        _         _        _        1        2        3        _         _
 _     _     _     _     _     _
 )
 
 (deflayer symbols
-XX       S-f1      S-f2     S-f3     S-f4     S-f5     S-f6     S-f7     S-f8     S-f9     S-f10     S-f11     _        _
-_        _         _        _        _        _        _        S-7      S-8      S-9      S-0       S-f12     _        _
+XX       _         _        _        _        _        _         _        _        _        _        _         _        _
+_        _         _        _        _        _        _        S-7      S-8      S-9      S-0       _         _        _
 _        S-grv     S-\      S-[      S-]      S--      S-=      S-4      S-5      S-6      S-scln    S-'       _
 _        _         _        _        _        _        _        S-1      S-2      S-3      _        _
 _     _     _     _     _     _
@@ -145,8 +149,20 @@ _     _     _     _     _     _
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
 @scr-up  prev      next     @mmup    @www-bck volu    pgup      home     ins       _        @my-sreq         _         _        _
-@scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    left      down     up        rght     _        _         _
+@scr-dn  pp        @mmlt    @mmdn    @mmrt    mute    _         _        _         _        _        _         _
 _        _         mlft     mmid     mrgt     vold    pgdn      end      del       _        _        _
+_     _     _     _     _     _
+)
+
+;; Arrows: an upside-down T on e s d f, the same keys and directions as
+;; the mouse keys on Extras. Right hand: function keys where the Numbers
+;; layer has its digits (F1 on 1's key ... F10 on 0's key), plus F11 on [
+;; and F12 on '. Hold the chord with one hand, use the keys with the other.
+(deflayer arrows
+XX       _         _        _        _        _        _         _        _        _        _        _         _        _
+_        _         _        up       _        _        _         f7       f8       f9       f10      f11       _        _
+_        _         left     down     rght     _        _         f4       f5       f6       _        f12       _
+_        _         _        _        _        _        _         f1       f2       f3       _        _
 _     _     _     _     _     _
 )
 
@@ -174,6 +190,9 @@ _     _     _     _     _     _
   (m ,)     @osl2 $chord-ms all-released ()
   (c v)     @osl2 $chord-ms all-released ()
   (x c)     @osl2 $chord-ms all-released ()
+
+  (e f)     @osl4 $chord-ms all-released ()
+  (j i)     @osl4 $chord-ms all-released ()
 
 )
 
