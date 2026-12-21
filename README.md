@@ -70,7 +70,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Tap `j`+`l`, then `/`. | Shift gives you a question mark: `?`. |
 | On Linux, in most apps, tap `k`+`l`, then `a`. | Ctrl+A selects everything. |
 | On Linux, in a web browser, tap `a`+`s`+`d`, then `j`+`i`, then `s`. | Alt+Left goes back a page. `s` is Left on the Arrows layer. |
-| On a Mac, tap `j`+`k`+`l`, then `;`. | Command+Space opens Spotlight. `;` is Space in Thumbless. |
+| Tap `j`+`k`+`l`, then Tab. | Meta+Tab usually switches to another app or window. On a Mac, that's Command+Tab. |
 
 ### Holding keys down
 
