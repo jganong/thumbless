@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers, Symbols and Extras layers](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers, Symbols, Extras and Arrows layers](cheatsheet.png)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
@@ -47,8 +47,6 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Symbols | `e`+`r` or `u`+`i` |
 | Extras | `c`+`v`, `x`+`c` or `m`+`,` |
 | Arrows | `e`+`f` or `j`+`i` |
-
-So far, the Arrows layer is only in the kanata version. The Moonlander layout doesn't have it yet.
 
 | Try it | What happens |
 |---|---|
