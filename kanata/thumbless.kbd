@@ -5,16 +5,16 @@
 ;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
 ;;   - Caps Lock is Backspace; ` is Clear.
 ;;   - Space on ;  Enter on '  Esc on [  (no thumbs needed)
-;;   - Numbers and Symbols layer (d+f or j+k) and Shifted Numbers and Shifted Symbols layer (e+r or u+i).
+;;   - Numbers & Symbols layer (d+f or j+k) and Shifted Numbers & Shifted Symbols layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
 ;;       a+s+d / k+l+;  Alt       s+d+f / j+k+l  Meta (Super/Win/Cmd)
-;;   - Mouse and Media layer (c+v, x+c or m+,): Home/End, PgUp/PgDn, Del/Ins,
+;;   - Mouse & Media layer (c+v, x+c or m+,): Home/End, PgUp/PgDn, Del/Ins,
 ;;     mouse movement and clicks, media keys, screen brightness, and
 ;;     Print Screen.
-;;   - Arrows and Function Keys layer (e+f or j+i): arrows in an upside-down T on e s d f
-;;     (like the mouse keys on Mouse and Media), and F1 to F12 on the right hand
-;;     where the Numbers and Symbols layer has its digits.
+;;   - Arrows & Function Keys layer (e+f or j+i): arrows in an upside-down T on e s d f
+;;     (like the mouse keys on Mouse & Media), and F1 to F12 on the right hand
+;;     where the Numbers & Symbols layer has its digits.
 ;; All chords make sticky keys: chord, let go, press the next key.
 ;; Hold the chord to keep it on. The ` key (above Tab) is Clear.
 ;;
@@ -64,7 +64,7 @@
   )
 )
 
-;; macOS has no Print Screen key, so there `p` on Mouse and Media does nothing. For a
+;; macOS has no Print Screen key, so there `p` on Mouse & Media does nothing. For a
 ;; screenshot of part of the screen, Mac users chord Cmd+Shift+4 (s+d+f, s+f, 4).
 (platform (macos)
   (defalias
@@ -113,7 +113,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
 ;; The ` key (above Tab) is XX (does nothing) on every layer.
 ;; Pressing it uses up any active sticky key without typing anything, so
 ;; it is the "never mind" key for a sticky modifier or layer hit by mistake.
-;; (` and ~ are still available on the Numbers and Symbols layer and the Shifted Numbers and Shifted Symbols layer.)
+;; (` and ~ are still available on the Numbers & Symbols layer and the Shifted Numbers & Shifted Symbols layer.)
 (deflayer base
 XX        1        2         3        4        5        6        7        8        9        0         -         =        _
 tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
@@ -138,7 +138,7 @@ _        _         _        _        _        _        _        S-1      S-2    
 _     _     _     _     _     _
 )
 
-;; Mouse and Media: mouse on the left hand; navigation and media on the right.
+;; Mouse & Media: mouse on the left hand; navigation and media on the right.
 ;; Screen brightness up and down are on ; and '.
 (deflayer extras
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
@@ -148,8 +148,8 @@ _        _         mlft     mmid     mrgt     _       pgdn      end      del    
 _     _     _     _     _     _
 )
 
-;; Arrows and Function Keys: an upside-down T on e s d f, the same keys and directions as
-;; the mouse keys on Mouse and Media. Right hand: function keys where the Numbers and Symbols
+;; Arrows & Function Keys: an upside-down T on e s d f, the same keys and directions as
+;; the mouse keys on Mouse & Media. Right hand: function keys where the Numbers & Symbols
 ;; layer has its digits (F1 on 1's key ... F10 on 0's key), plus F11 on [
 ;; and F12 on '. Hold the chord with one hand, use the keys with the other.
 (deflayer arrows

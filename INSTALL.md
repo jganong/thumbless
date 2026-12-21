@@ -12,7 +12,7 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
 3. **Optional: check your Ctrl keys.** Thumbless makes left Ctrl and right Ctrl sticky: you tap one and release it before the next key. To change which keys these are, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and edit the line `lctl      rctl ...` just below it.
    - **Left:** most keyboards have left Ctrl in the bottom-left corner, under left Shift, but ThinkPads and Macs put Fn there. Kanata usually can't remap Fn, because on most laptops the keyboard handles Fn itself and never sends it to the computer. If you want Ctrl in the corner, look for a setting that swaps Fn and Ctrl (ThinkPads have one in the BIOS). Or leave `lctl` as it is and use left Ctrl wherever it sits.
-   - **Right:** many laptops have no right Ctrl, or have an arrow key or a Copilot key under right Shift instead. You can replace `rctl` with the key you want as the right-hand sticky Ctrl, such as the Up arrow (`up`) or the Right arrow (`rght`). That key then stops doing its usual job, but the arrows are all on the Arrows and Function Keys layer as well.
+   - **Right:** many laptops have no right Ctrl, or have an arrow key or a Copilot key under right Shift instead. You can replace `rctl` with the key you want as the right-hand sticky Ctrl, such as the Up arrow (`up`) or the Right arrow (`rght`). That key then stops doing its usual job, but the arrows are all on the Arrows & Function Keys layer as well.
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
@@ -120,13 +120,13 @@ To start it at boot, create `/Library/LaunchDaemons/com.kanata.plist`, replacing
 sudo launchctl load /Library/LaunchDaemons/com.kanata.plist
 ```
 
-On a Mac, Meta is Cmd and Alt is Option. The Mouse and Media brightness keys (`;` and `'`) do nothing on a Mac.
+On a Mac, Meta is Cmd and Alt is Option. The Mouse & Media brightness keys (`;` and `'`) do nothing on a Mac.
 
 ## Windows
 
 Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Follow kanata's own [usage instructions](https://github.com/jtroo/kanata#usage) and its [tips for running it in the background](https://github.com/jtroo/kanata/discussions/193), using `thumbless.kbd` as the config file. If something doesn't work, please [open an issue](https://github.com/jganong/thumbless/issues). On Windows, Meta is the Windows key.
 
-**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, so it would remap the Moonlander's keys a second time (for example, Numbers and Symbols `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
+**If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, so it would remap the Moonlander's keys a second time (for example, Numbers & Symbols `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
 
 ## If something goes wrong
 

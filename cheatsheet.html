@@ -9,7 +9,7 @@
 /* VOICE everyday reference card, calm and legible for older eyes
    IDEA the printed legend card that comes in a keyboard's box: real keycaps, one colour per layer
    PICTURE the keyboards themselves, drawn as keycaps, one per layer, with what each key types
-   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers and Symbols, red Shifted Numbers and Shifted Symbols, magenta Mouse and Media, blue Arrows and Function Keys
+   COLOUR white ground, near-black ink, warm grey caps; layer colours match the Moonlander's lights: green Numbers & Symbols, red Shifted Numbers & Shifted Symbols, magenta Mouse & Media, blue Arrows & Function Keys
    TYPE Atkinson Hyperlegible (designed for low vision) for everything
    LAYOUT title and rules across the top, chords beside the base keyboard; four layer keyboards below; one landscape page in print */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#16181b,#eceae5);--mute:light-dark(#6b6e74,#9a9da3);--cap:light-dark(#f2efe9,#24272c);--edge:light-dark(#d6d1c7,#3a3e45);--blank:light-dark(#faf9f6,#1b1d21);--num:light-dark(#17824f,#5fd39a);--sym:light-dark(#c62828,#ff7b6e);--ext:light-dark(#a3238f,#f08ad9);--arr:light-dark(#1f5fbf,#7fb0ff);--base:light-dark(#16181b,#eceae5)}
@@ -109,10 +109,10 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
   </div>
 
   <div class="layers">
-    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers and Symbols <small>d f or j k</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted Numbers and Shifted Symbols <small>e r or u i</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse and Media <small>c v, x c or m ,</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
-    <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows and Function Keys <small>e f or j i</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--num)"></span>Numbers &amp; Symbols <small>d f or j k</small></h2><div class="scroll"><div class="kb" id="kb-num"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--sym)"></span>Shifted Numbers &amp; Shifted Symbols <small>e r or u i</small></h2><div class="scroll"><div class="kb" id="kb-sym"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--ext)"></span>Mouse &amp; Media <small>c v, x c or m ,</small></h2><div class="scroll"><div class="kb" id="kb-ext"></div></div></section>
+    <section><h2><span class="sw" style="--c:var(--arr)"></span>Arrows &amp; Function Keys <small>e f or j i</small></h2><div class="scroll"><div class="kb" id="kb-arr"></div></div></section>
   </div>
 </div>
 <footer class="band">Thumbless keyboard layout for kanata and the ZSA Moonlander. Instructions and kanata file: <a href="https://github.com/jganong/thumbless">github.com/jganong/thumbless</a>. Moonlander layout: <a href="https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0">configure.zsa.io/moonlander/layouts/3OGAB</a>.</footer>
@@ -166,10 +166,10 @@ const CH=[
   ['Shift','',['s','f'],['j','l']],
   ['Alt','',['a','s','d'],['k','l',';']],
   ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']],
-  ['Numbers and\nSymbols','var(--num)',['d','f'],['j','k']],
-  ['Shifted Numbers\nand Shifted Symbols','var(--sym)',['e','r'],['u','i']],
-  ['Mouse and Media','var(--ext)',['c','v','|','x','c'],['m',',']],
-  ['Arrows and\nFunction Keys','var(--arr)',['e','f'],['j','i']]
+  ['Numbers &\nSymbols','var(--num)',['d','f'],['j','k']],
+  ['Shifted Numbers\n& Shifted Symbols','var(--sym)',['e','r'],['u','i']],
+  ['Mouse & Media','var(--ext)',['c','v','|','x','c'],['m',',']],
+  ['Arrows &\nFunction Keys','var(--arr)',['e','f'],['j','i']]
 ];
 const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('<span class="or">or</span>');
 document.getElementById('chords').innerHTML=CH.map(([n,c,l,r])=>{

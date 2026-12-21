@@ -38,16 +38,16 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 
 | Gives | Left | Right | Pattern |
 |---|---|---|---|
-| Numbers and Symbols layer | `d` `f` | `j` `k` | home row |
-| Shifted Numbers and Shifted Symbols layer | `e` `r` | `u` `i` | the row above |
-| Mouse and Media layer | `c` `v`, `x` `c` | `m` `,` | the row below |
-| Arrows and Function Keys layer | `e` `f` | `j` `i` | the row above and the home row |
+| Numbers & Symbols layer | `d` `f` | `j` `k` | home row |
+| Shifted Numbers & Shifted Symbols layer | `e` `r` | `u` `i` | the row above |
+| Mouse & Media layer | `c` `v`, `x` `c` | `m` `,` | the row below |
+| Arrows & Function Keys layer | `e` `f` | `j` `i` | the row above and the home row |
 | Ctrl | `s` `d` | `k` `l` | |
 | Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
 | Meta | `s` `d` `f` | `j` `k` `l` | |
 
-Mouse and Media is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
+Mouse & Media is the two keys under `d` and `f`. On columnar keyboards like the Moonlander that's `c v`. On staggered laptop keyboards it can feel like `x c`, so both versions accept both. The right hand has only `m ,`: on the keyboards tried so far it lines up consistently under `j k`.
 
 ## Sticky keys, not toggles
 
@@ -59,42 +59,42 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Layers
 
-A key that a layer doesn't list types what it types on the base layer. For example, on Mouse and Media, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+A key that a layer doesn't list types what it types on the base layer. For example, on Mouse & Media, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
 
-### Numbers and Symbols (`d`+`f` or `j`+`k`)
+### Numbers & Symbols (`d`+`f` or `j`+`k`)
 
 - Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
 
-### Shifted Numbers and Shifted Symbols (`e`+`r` or `u`+`i`)
+### Shifted Numbers & Shifted Symbols (`e`+`r` or `u`+`i`)
 
-Exactly the Numbers and Symbols layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
+Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
 
 - Right hand: `& * ( )` on `u i o p`, `$ % ^` on `j k l`, `! @ #` on `m , .`.
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
 - `:` on `;` and `"` on `'`.
 
-### Mouse and Media (`c`+`v`, `x`+`c` or `m`+`,`)
+### Mouse & Media (`c`+`v`, `x`+`c` or `m`+`,`)
 
 - Navigation: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Media, on the right hand: Previous track on `h`, Next track on `j`, Play/Pause on `k`, Mute on `l`; Volume up on `o`, Volume down on `.`.
 - Screen brightness: up on `;`, down on `'`. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
-  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers and Shifted Symbols (`e r`), then `j` ($, which is Shift+4).
+  - macOS, Cmd+Shift+4: Meta (`j k l`), then Shifted Numbers & Shifted Symbols (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
 
-### Arrows and Function Keys (`e`+`f` or `j`+`i`)
+### Arrows & Function Keys (`e`+`f` or `j`+`i`)
 
-- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse and Media: `e` up, `s` left, `d` down, `f` right.
-- Right hand, function keys where Numbers and Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
+- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
+- Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
 
-This follows the same "you already know it" pattern as Shifted Numbers and Shifted Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
+This follows the same "you already know it" pattern as Shifted Numbers & Shifted Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
 
 ## Lights on the Moonlander
 
-The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers and Symbols, red for Shifted Numbers and Shifted Symbols, magenta for Mouse and Media, and blue for Arrows and Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
+The Moonlander's lights show which layer is on. The whole keyboard lights up in one color: green for Numbers & Symbols, red for Shifted Numbers & Shifted Symbols, magenta for Mouse & Media, and blue for Arrows & Function Keys. On the base layer the lights are off. The cheat sheet uses the same colors.
 
 The lights only show layers, not modifiers, so nothing tells you that a sticky Shift or Ctrl is waiting for its key. Lighting a few keys while a sticky modifier is on would be a good project for a QMK hacker. It would mean editing `rgb_matrix_indicators_user` in `keymap.c` to check `get_oneshot_mods()`, and building from the QMK source that Oryx downloads. On a laptop, kanata has no lights to work with, so a Linux hacker might want to add an on-screen indicator that shows which layer or sticky modifier is on, much like the Moonlander lights. kanata can report layer changes over its TCP server (the `--port` option), which would be a place to start.
 
@@ -125,19 +125,19 @@ With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, 
 
 On the Moonlander, a chord typed after a layer chord fails if its keys mean something else on that layer. The keys type their layer characters instead, and the first one uses up the sticky layer. For example:
 
-- **df** then **df** types `[f` instead of keeping the Numbers and Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
-- **df** then **sf** then `j` types `\fj` instead of `$`, because on Numbers and Symbols `s` is `\` and `f` is `]`.
+- **df** then **df** types `[f` instead of keeping the Numbers & Symbols layer on. So tapping a sticky layer twice is not harmless there, though tapping a sticky modifier twice is.
+- **df** then **sf** then `j` types `\fj` instead of `$`, because on Numbers & Symbols `s` is `\` and `f` is `]`.
 
 Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`. kanata doesn't have the bug, because its chords belong to physical keys whatever layer is on.
 
-**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers and Symbols layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
+**Cause.** QMK matches a combo by the keycodes on the active layer, not by physical keys. On the Numbers & Symbols layer the `d` and `f` positions hold `[` and `]`, so the `KC_D, KC_F` combo no longer matches.
 
-**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers and Symbols layer, `d` and `f` pressed together would turn Numbers and Symbols on again instead of typing `[]`.
+**Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers & Symbols layer, `d` and `f` pressed together would turn Numbers & Symbols on again instead of typing `[]`.
 
-**Another possible fix, not tried.** Each chord could get an extra combo on each layer, made from the keycodes its keys have on that layer. On Numbers and Symbols, for example, a `[`+`]` combo (the `d` and `f` positions) would turn Numbers and Symbols on again, and a `\`+`]` combo (the `s` and `f` positions) would be Shift. I'm not sure this will work, but I think it probably would. If Oryx allows combos made of layer keys, it could be done there, without building the firmware. It would have the same side effect as the fix above. If it works, sticky keys could go in any order, which would remove the "tap the modifiers first" rule from the README and give users one less thing to remember.
+**Another possible fix, not tried.** Each chord could get an extra combo on each layer, made from the keycodes its keys have on that layer. On Numbers & Symbols, for example, a `[`+`]` combo (the `d` and `f` positions) would turn Numbers & Symbols on again, and a `\`+`]` combo (the `s` and `f` positions) would be Shift. I'm not sure this will work, but I think it probably would. If Oryx allows combos made of layer keys, it could be done there, without building the firmware. It would have the same side effect as the fix above. If it works, sticky keys could go in any order, which would remove the "tap the modifiers first" rule from the README and give users one less thing to remember.
 
 ## Ideas for further work
 
 The goal of these ideas is to lower the mental load of using Thumbless. None of them have been tried. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
 
-The media keys could follow the Accessibility Keyboard, macOS's on-screen keyboard, which has a nice selection of media keys. To find out which key codes those keys send, try pressing them while a program shows each key event. kanata's `--debug` option might log them, but kanata reads the physical keyboard, so it may never see keys from an on-screen keyboard. A key event viewer such as Karabiner-EventViewer might work better. Their set could be the minimum that Mouse and Media offers, and the cheat sheet could reuse its icons. Apple's icons may not be licensed for use outside Apple's own platforms, so free look-alike icons might be needed instead.
+The media keys could follow the Accessibility Keyboard, macOS's on-screen keyboard, which has a nice selection of media keys. To find out which key codes those keys send, try pressing them while a program shows each key event. kanata's `--debug` option might log them, but kanata reads the physical keyboard, so it may never see keys from an on-screen keyboard. A key event viewer such as Karabiner-EventViewer might work better. Their set could be the minimum that Mouse & Media offers, and the cheat sheet could reuse its icons. Apple's icons may not be licensed for use outside Apple's own platforms, so free look-alike icons might be needed instead.
