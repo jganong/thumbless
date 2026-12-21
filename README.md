@@ -49,8 +49,8 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 | Tap `'`. | Enter starts a new line. |
 | Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from the Shifted Numbers & Symbols layer. |
-| In a web browser, tap `e`+`f`, then `k`. | F5 reloads the page, from the Arrows & Function Keys layer. |
-| Tap `c`+`v`, then `o`. | The volume goes up, from the Mouse & Media layer. |
+| Tap `e`+`f`, then `m`. | F1, which opens Help in many apps, from the Arrows & Function Keys layer. |
+| While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
 ### Modifier keys
