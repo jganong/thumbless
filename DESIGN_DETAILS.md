@@ -136,6 +136,17 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 **Another possible fix, not tried.** Each chord could get an extra combo on each layer, made from the keycodes its keys have on that layer. On Numbers & Symbols, for example, a `[`+`]` combo (the `d` and `f` positions) would turn Numbers & Symbols on again, and a `\`+`]` combo (the `s` and `f` positions) would be Shift. I'm not sure this will work, but I think it probably would. If Oryx allows combos made of layer keys, it could be done there, without building the firmware. It would have the same side effect as the fix above. If it works, sticky keys could go in any order, which would remove the "tap the modifiers first" rule from the README and give users one less thing to remember.
 
+## Room for expansion
+
+Each layer still has plenty of keys that it doesn't change, shown in black on the cheat sheet. On every layer that includes the whole number row (`1` to `0`, `-` and `=`), Tab and both Shift keys. The other keys left over on each layer are:
+
+- **Numbers & Symbols:** `q w e r t y` and `z x c v b n /`.
+- **Shifted Numbers & Symbols:** the same as Numbers & Symbols, `q w e r t y` and `z x c v b n /`.
+- **Mouse & Media:** `q w r t`, `a g` and `z b /`.
+- **Arrows & Function Keys:** `q w r t y`, `a g h` and `z x c v b n /`.
+
+It would also be easy to add yet another layer. `d`+`c`, `d`+`v` and `j`+`m` aren't used by any chord yet, so any of them could turn it on. In kanata that means one more `deflayer` and one more line in `defchordsv2`; in Oryx, one more layer and one more combo.
+
 ## Ideas for further work
 
 The goal of these ideas is to lower the mental load of using Thumbless. None of them have been tried. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
