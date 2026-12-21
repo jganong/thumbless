@@ -78,7 +78,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 
 ### Holding keys down
 
-**Gripe:** My pinky gets tired when I hold down a key.
+**Gripe:** My pinky gets tired holding Shift.
 
 **Solution:** I made both the modifier chords and the physical modifier keys sticky. Tap right Shift, let go, then tap `a`. You get the same `A` as with the `j`+`l` chord.
 
