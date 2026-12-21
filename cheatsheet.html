@@ -43,6 +43,9 @@ h2 small{font-size:15px;font-weight:400;color:var(--mute)}
 .k.inh i{color:#fff}
 #kb-base .k.on,.k.clear,.k.inh.bchg{background:#8a8d92;border-color:#5f6267;color:#000}
 .k.inh.bchg{font-weight:700}
+.kb:not(#kb-base) .k.on{background:var(--kbg);border-color:color-mix(in srgb,var(--kbg) 65%,#000);color:#000}
+.kb:not(#kb-base) .k.on i{color:#fff}
+#kb-num{--kbg:#579f74}#kb-sym{--kbg:#db6158}#kb-ext{--kbg:#c663b2}#kb-arr{--kbg:#5a8ddc}
 #kb-base .k.on i,.k.clear i,.k.inh.bchg i{color:#fff}
 .k.clear{font-size:11px;padding-left:1px;padding-right:1px}
 .gap{flex:var(--w) var(--w) 0}
