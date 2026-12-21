@@ -10,7 +10,7 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, chords, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=grave)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![Thumbless keyboard layout showing the base layer, chords, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=darkbase)](https://jganong.github.io/thumbless/cheatsheet.html)
 
 [Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
