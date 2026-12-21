@@ -21,7 +21,7 @@ Thumbless comes in two versions that put the same keys in the same places:
 - **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [Thumbless layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
 - **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 
-You can also use the two versions together: the Moonlander when you have it with you, and kanata on every other keyboard. I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. With kanata, I can function with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has Thumbless built in.
+I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why Thumbless works both ways: use the Moonlander when you have the Moonlander with you, and kanata on every other keyboard. With kanata, I can function with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has Thumbless built in.
 
 I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Extras layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
