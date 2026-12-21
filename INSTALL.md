@@ -10,7 +10,7 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
-3. **Optional: choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. You tap that Ctrl and release it before the next key. The file assumes the key is Right Ctrl (`rctl`), and you can leave it that way. On some laptops, though, the key under right Shift is the Up arrow (`up`) or the Right arrow (`rght`). To put the sticky Ctrl there, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Extras layer as well.
+3. **Optional: choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. You tap that Ctrl and release it before the next key. The file assumes the key is Right Ctrl (`rctl`), and you can leave it that way. On some laptops, though, the key under right Shift is the Up arrow (`up`) or the Right arrow (`rght`). To put the sticky Ctrl there, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Arrows layer as well.
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux

@@ -46,6 +46,9 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 | Numbers | `d`+`f` or `j`+`k` |
 | Symbols | `e`+`r` or `u`+`i` |
 | Extras | `c`+`v`, `x`+`c` or `m`+`,` |
+| Arrows | `e`+`f` or `j`+`i` |
+
+So far, the Arrows layer is only in the kanata version. The Moonlander layout doesn't have it yet.
 
 | Try it | What happens |
 |---|---|
@@ -93,8 +96,8 @@ You can combine sticky keys. **Tap the modifiers first, then one layer if you ne
 |---|---|
 | In a web browser on Linux, tap `k`+`l`, then `j`+`l`, then `t`. | Ctrl+Shift+T reopens the tab you just closed. |
 | In a web browser on a Mac, tap `j`+`k`+`l`, then `j`+`l`, then `t`. | Command+Shift+T reopens the tab you just closed. |
-| In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `c`+`v`, then `h`. | Ctrl+Shift+Left selects the word to the left of the cursor. `h` is Left on the Extras layer. |
-| In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `c`+`v`, then `h`. | Option+Shift+Left selects the word to the left of the cursor. |
+| In a text editor on Linux, tap `k`+`l`, then `j`+`l`, then `j`+`i`, then `s`. | Ctrl+Shift+Left selects the word to the left of the cursor. `s` is Left on the Arrows layer. |
+| In a text editor on a Mac, tap `a`+`s`+`d`, then `j`+`l`, then `j`+`i`, then `s`. | Option+Shift+Left selects the word to the left of the cursor. |
 | Tap `j`+`l`, then `d`+`f`, then `j`. | Shift turns the Numbers layer's `4` into `$`. The shorter way is `e`+`r`, then `j`. |
 | Tap `k`+`l`, then Clear, then `j`. | Clear cancels Ctrl, so you get a plain `j`. |
 
@@ -124,20 +127,13 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** I rarely use the function keys, and they're hard to reach when I do need them.
 
-**Solution:** I put the function keys on the Numbers layer. Tap `j`+`k` or `d`+`f`, then tap a key in the table. Use Symbols (`e`+`r`) for the shifted version.
-
-| Key | Numbers | Symbols |
-|---|---|---|
-| `1` through `9` on the number row | F1 through F9 | Shift+F1 through Shift+F9 |
-| `0` on the number row | F10 | Shift+F10 |
-| `-` | F11 | Shift+F11 |
-| `[` (on the Moonlander, the key right of `p`) | F12 | Shift+F12 |
+**Solution:** I put the function keys on the Arrows layer, on the same keys as the digits on the Numbers layer. If you know where `5` is, you know where F5 is. F10 is on `p`, where `0` is, F11 is on `[` (on the Moonlander, the key right of `p`), and F12 is on `'`.
 
 | Try it in a web browser | What happens |
 |---|---|
-| Tap `j`+`k`, then `5`. | F5 reloads the page. |
-| Tap `d`+`f`, then `-`. | F11 enters full screen. |
-| Tap `d`+`f`, then `-` again. | F11 leaves full screen. |
+| Tap `e`+`f`, then `k`. | F5 reloads the page. |
+| Tap `e`+`f`, then `[`. | F11 enters full screen. |
+| Tap `e`+`f`, then `[` again. | F11 leaves full screen. |
 
 ### The mouse
 
@@ -159,17 +155,17 @@ The number row still works. When I'm holding my phone in my left hand, I can typ
 
 **Gripe:** Reaching for the arrow keys takes my right hand off the home row. They're in a different place on every keyboard I've tried.
 
-**Solution:** I put the arrows under my right hand on the Extras layer. If you use Vim, you'll recognize them.
+**Solution:** I put the arrows under my left hand on the Arrows layer, in the same upside-down T as the arrow keys on most keyboards: `e` up, `s` left, `d` down, `f` right. The mouse keys on Extras use the same keys, so the cursor and the pointer move the same way.
 
-Home, End, Page Up, Page Down, Insert and Delete are nearby on the Extras layer. See the [cheat sheet](#cheat-sheet).
+Home, End, Page Up, Page Down, Insert and Delete are on the Extras layer. See the [cheat sheet](#cheat-sheet).
 
 | Try it | What happens |
 |---|---|
-| Tap `c`+`v`, then `h`. | The cursor moves left one character. |
-| Tap `c`+`v`, then `j`. | The cursor moves down one line. |
-| Tap `c`+`v`, then `k`. | The cursor moves up one line. |
-| Tap `c`+`v`, then `l`. | The cursor moves right one character. |
-| Hold `c`+`v` and tap `h` three times. | The cursor moves left three characters. |
+| Tap `j`+`i`, then `s`. | The cursor moves left one character. |
+| Tap `j`+`i`, then `d`. | The cursor moves down one line. |
+| Tap `j`+`i`, then `e`. | The cursor moves up one line. |
+| Tap `j`+`i`, then `f`. | The cursor moves right one character. |
+| Hold `j`+`i` and tap `s` three times. | The cursor moves left three characters. |
 
 ### Media keys
 

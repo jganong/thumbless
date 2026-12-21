@@ -1,6 +1,6 @@
 # Thumbless: the design
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. The Moonlander's QMK source is in [`moonlander/`](moonlander/), for anyone who wants to build it themselves or port it to another QMK keyboard (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media, browser Back and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here, except that the Arrows layer is in the kanata version only so far. The Moonlander's QMK source is in [`moonlander/`](moonlander/), for anyone who wants to build it themselves or port it to another QMK keyboard (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media, browser Back and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
 **Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys.
 
@@ -14,7 +14,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift, plus the number row, for easier-to-reach function keys (F1, F2 and so on). Three more keys get special jobs: the `` ` `` key (above Tab) is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. Three more keys get special jobs: the `` ` `` key (above Tab) is Clear, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
 ## Base layer
 
@@ -39,6 +39,7 @@ Each chord uses two or three keys of one hand (Shift skips the key in between), 
 | Numbers layer | `d` `f` | `j` `k` | home row |
 | Symbols layer | `e` `r` | `u` `i` | the row above |
 | Extras layer | `c` `v`, `x` `c` | `m` `,` | the row below |
+| Arrows layer | `e` `f` | `j` `i` | the row above and the home row |
 | Ctrl | `s` `d` | `k` `l` | |
 | Shift | `s` `f` | `j` `l` | skips `d` / `k` |
 | Alt | `a` `s` `d` | `k` `l` `;` | |
@@ -60,7 +61,6 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 
 ### Numbers (`d`+`f` or `j`+`k`)
 
-- Number row: F1 to F11 on `1` to `-`. F12 is on `[` (right of `p`).
 - Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
 - `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
@@ -69,21 +69,28 @@ A key that a layer doesn't list types what it types on the base layer. For examp
 
 Exactly the Numbers layer with Shift held. That rule has no exceptions, which is what makes it easy to remember.
 
-- Number row: Shift+F1 to Shift+F11 on `1` to `-`. Shift+F12 is on `[`.
 - Right hand: `& * ( )` on `u i o p`, `$ % ^` on `j k l`, `! @ #` on `m , .`.
 - Left hand: `~` on `a`, `|` on `s`, `{` on `d`, `}` on `f`, `_` on `g`; `+` on `h`.
 - `:` on `;` and `"` on `'`.
 
 ### Extras (`c`+`v`, `x`+`c` or `m`+`,`)
 
-- Arrows on `h j k l`, as in the vim editor: `h` left, `j` down, `k` up, `l` right.
-- Navigation next to them: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
+- Navigation: PgUp on `y`, Home on `u`, Insert on `i`; PgDn on `n`, End on `m`, Delete on `,`.
 - Mouse movement on `e s d f`: `e` up, `s` left, `d` down, `f` right. Mouse clicks on `x c v`: left, middle, right.
 - Media and browser: Previous track on `q`, Next track on `w`, browser Back on `r`, Volume up on `t`, Play/Pause on `a`, Mute on `g`, Volume down on `b`.
 - Screen brightness: up on Tab, down on Caps Lock. Linux only: macOS ignores these key codes, so on a Mac they do nothing in either version.
 - Screenshots: Print Screen on `p`. Macs have no Print Screen key, so on macOS `p` does nothing. For a screenshot of part of the screen, use your system's own shortcut, built from sticky keys:
   - macOS, Cmd+Shift+4: Meta (`j k l`), then Symbols (`e r`), then `j` ($, which is Shift+4).
   - Windows, Win+Shift+S: Meta (`s d f`), then Shift (`j l`), then `s`.
+
+### Arrows (`e`+`f` or `j`+`i`)
+
+Kanata version only so far.
+
+- Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Extras: `e` up, `s` left, `d` down, `f` right.
+- Right hand, function keys where Numbers has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
+
+This follows the same "you already know it" pattern as Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
 
 ## Lights on the Moonlander
 
@@ -131,6 +138,6 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 ## Ideas for further work
 
-The goal of these three ideas is to lower the mental load of using Thumbless. None of them have been tried. One new layer could hold both arrows and function keys, turned on by `w`+`e` or `i`+`o`, a mirrored pair like the other layer chords. `e`+`f` or `j`+`i` would be good trigger chords too, and better than `w`+`e` and `i`+`o`, because they are more comfortable for me to type. On the left hand, the arrows would sit in an upside-down T on `e s d f` (`e` up, `s` left, `d` down, `f` right), the same keys and directions as the mouse keys on Extras, so the cursor and the pointer would move the same way. On the right hand, the number pad would type function keys instead of digits, with F1 to F9 on the same keys as `1` to `9`, which would keep the function keys off the hard-to-reach number row. The function keys could then come off the number row on Numbers and Symbols. That would take the number row out of the shared-keys rule and let me remove the awkward Function keys section from the README. This follows the same "you already know it" pattern as Symbols, which is Numbers with Shift: the arrows have the upside-down T shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. To keep that pattern, I would probably drop the vim-style `h j k l` arrows from Extras. As with Numbers, you would hold the chord with one hand and use the keys with the other. I haven't done this because I rarely use the function keys, and the number row is good enough for the few times I need them. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
+The goal of these ideas is to lower the mental load of using Thumbless. None of them have been tried. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
 
 The media keys could follow the Accessibility Keyboard, macOS's on-screen keyboard, which has a nice selection of media keys. To find out which key codes those keys send, try pressing them while a program shows each key event. kanata's `--debug` option might log them, but kanata reads the physical keyboard, so it may never see keys from an on-screen keyboard. A key event viewer such as Karabiner-EventViewer might work better. Their set could be the minimum that Extras offers, and the cheat sheet could reuse its icons. Apple's icons may not be licensed for use outside Apple's own platforms, so free look-alike icons might be needed instead.
