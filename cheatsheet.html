@@ -113,7 +113,7 @@ footer{color:var(--mute);font-size:14px}footer a{color:inherit}
       </div>
     </section>
     <section class="chords">
-      <h2>Chords</h2>
+      <h2>Modifiers</h2>
       <table>
         <thead><tr><th>To Get</th><th>Left hand</th><th class="either"><b>or</b></th><th>Right hand</th></tr></thead>
         <tbody id="chords"></tbody>
@@ -178,11 +178,7 @@ const CH=[
   ['Ctrl','',['s','d'],['k','l']],
   ['Shift','',['s','f'],['j','l']],
   ['Alt','',['a','s','d'],['k','l',';']],
-  ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']],
-  ['Numbers &\nSymbols','var(--num)',['d','f'],['j','k']],
-  ['Shifted Numbers\n& Symbols','var(--sym)',['e','r'],['u','i']],
-  ['Mouse & Media','var(--ext)',['c','v','|','x','c'],['m',',']],
-  ['Arrows &\nFunction Keys','var(--arr)',['e','f'],['j','i']]
+  ['Meta','(Super / Win / Cmd)',['s','d','f'],['j','k','l']]
 ];
 const mini=a=>a.join(' ').split(' | ').map(g=>`<span class="mini">${g.split(' ').map(k=>`<span>${esc(k)}</span>`).join('')}</span>`).join('<span class="or">or</span>');
 document.getElementById('chords').innerHTML=CH.map(([n,c,l,r])=>{
