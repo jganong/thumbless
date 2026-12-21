@@ -62,7 +62,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers lay
 
 **Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
 
-**Solution:** I made one-handed chords for all four modifiers, including Shift. Each chord works with either hand. The Chords section of the [cheat sheet](#cheat-sheet) shows them all.
+**Solution:** I made one-handed chords for all four modifiers, including Shift. Each chord has a mirror image for the other hand. The Chords section of the [cheat sheet](#cheat-sheet) shows them all.
 
 | Try it | What happens |
 |---|---|
