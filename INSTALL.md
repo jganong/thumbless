@@ -10,7 +10,9 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
-3. **Optional: choose your right-hand Ctrl key.** Thumbless puts a sticky Ctrl on the key directly under right Shift, so the side of your right pinky can press Shift and Ctrl together. You tap that Ctrl and release it before the next key. The file assumes the key is Right Ctrl (`rctl`), and you can leave it that way. On some laptops, though, the key under right Shift is the Up arrow (`up`) or the Right arrow (`rght`). To put the sticky Ctrl there, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and on the line `lctl      rctl ...` just below it, replace `rctl` with your key's name. That key then stops doing its usual job, but the arrows are all on the Arrows layer as well.
+3. **Optional: check your Ctrl keys.** Thumbless makes left Ctrl and right Ctrl sticky: you tap one and release it before the next key. To change which keys these are, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and edit the line `lctl      rctl ...` just below it.
+   - **Left:** most keyboards have left Ctrl in the bottom-left corner, under left Shift, but ThinkPads and Macs put Fn there. Kanata usually can't remap Fn, because on most laptops the keyboard handles Fn itself and never sends it to the computer. If you want Ctrl in the corner, look for a setting that swaps Fn and Ctrl (ThinkPads have one in the BIOS). Or leave `lctl` as it is and use left Ctrl wherever it sits.
+   - **Right:** many laptops have no right Ctrl, or have an arrow key or a Copilot key under right Shift instead. You can replace `rctl` with the key you want as the right-hand sticky Ctrl, such as the Up arrow (`up`) or the Right arrow (`rght`). That key then stops doing its usual job, but the arrows are all on the Arrows layer as well.
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux

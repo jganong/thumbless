@@ -74,20 +74,8 @@
   )
 )
 
-;; ADAPT TO YOUR KEYBOARD: the last line below lists `lctl` and `rctl`
-;; (left and right Ctrl), and both become sticky Ctrl. Keyboards differ, so
-;; check both keys:
-;;
-;; - Left: most keyboards have left Ctrl in the bottom-left corner, under
-;;   left Shift, but ThinkPads and Macs put Fn there. Kanata usually can't
-;;   remap Fn, because on most laptops the keyboard handles Fn itself and
-;;   never sends it to the computer. If you want Ctrl in the corner, look
-;;   for a setting that swaps Fn and Ctrl (ThinkPads have one in the BIOS).
-;;   Or leave `lctl` as it is and use left Ctrl wherever it sits.
-;; - Right: many laptops have no right Ctrl, or have an arrow key or a
-;;   Copilot key under right Shift instead. You can replace `rctl` with the
-;;   key you want as the right-hand sticky Ctrl, such as `up` or `rght`.
-;;   That key then loses its normal job (arrows are also on the Arrows layer).
+;; ADAPT TO YOUR KEYBOARD: `lctl` and `rctl` on the last line below become
+;; sticky Ctrl. To choose different keys, see step 3 of INSTALL.md.
 (defsrc
 grv      1        2         3         4         5         6     7         8         9         0         -         =         bspc
 tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
