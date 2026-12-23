@@ -141,7 +141,7 @@ Thumbless covers the basics without using your thumbs, but everyone also needs a
 
 **Unused keys on each layer.** On the cheat sheet, look at the layers with colored keys. Every black key there is a key that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keys alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab and the Shift keys alone too, unless you put them on another key or chord first.
 
-**Another layer.** It would also be easy to add yet another layer. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and one more line in `defchordsv2`; in Oryx, one more layer and one more combo.
+**Another layer.** It would also be easy to add yet another layer. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and three more lines in `defchordsv2`; in Oryx, one more layer and three more combos.
 
 ## Ideas for further work
 
