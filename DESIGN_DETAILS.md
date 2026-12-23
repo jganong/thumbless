@@ -14,9 +14,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 ## The shared-keys rule
 
-The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. Three more keys get special jobs: the `` ` `` key (above Tab) is Clear Pending, and the keys directly below each Shift are sticky Ctrl. Every keyboard has all these keys, though which key sits below right Shift varies. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
-
-On keyboards where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
+The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on. Sticky Ctrl on the keys below each Shift is one of these extras; see [Optional: sticky Ctrl below Shift](#optional-sticky-ctrl-below-shift).
 
 ## Base layer
 
@@ -30,7 +28,7 @@ Everything not listed types what is printed on it.
 | Right of `l` (`;`) | Space | Space without a thumb |
 | End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl, Alt, Meta | sticky versions of themselves | no holding |
-| Key under right Shift | sticky Ctrl | right pinky presses Shift and Ctrl together, like the left |
+| Keys under each Shift | sticky Ctrl, optional | see [Optional: sticky Ctrl below Shift](#optional-sticky-ctrl-below-shift) |
 
 ## Chords
 
@@ -56,6 +54,40 @@ Sticky keys can be stacked: Shift, then Alt, then a key gives Shift+Alt+that key
 Toggles (press once to turn a modifier or layer on, press again to turn it off) would avoid that, but they were left out on purpose: with toggles you have to keep track of which modifiers and layers are on, and that mental load is exactly what this layout tries to remove. With a sticky key there is nothing to remember, because everything turns itself off after one key.
 
 Tapping the same sticky modifier twice is harmless: it stays on for one key, just as with one tap. On the Moonlander that isn't true of layers; see [Known bug](#known-bug-chords-after-a-layer-chord-on-the-moonlander).
+
+## Optional: sticky Ctrl below Shift
+
+Thumbless makes the keys directly below each Shift sticky Ctrl. This can't be universal, because not every keyboard has a Ctrl key there: ThinkPads and Macs put Fn in the bottom-left corner, many laptops have no right Ctrl, and a keyboard such as the ZSA Voyager has no row below Shift at all. So it is optional. Ctrl always comes from the `s`+`d` and `k`+`l` chords, and nothing depends on these keys.
+
+Where Ctrl sits directly below Shift, there's another way to type Ctrl+Shift. I can press both keys at once with the side of one pinky.
+
+**Choosing the keys in kanata.** By default kanata makes left Ctrl and right Ctrl sticky. To change which keys these are, open `thumbless.kbd`, find the comment marked `ADAPT TO YOUR KEYBOARD`, and edit the line `lctl      rctl ...` just below it.
+
+- **Left:** most keyboards have left Ctrl in the bottom-left corner, under left Shift, but ThinkPads and Macs put Fn there. Kanata usually can't remap Fn, because on most laptops the keyboard handles Fn itself and never sends it to the computer. If you want Ctrl in the corner, look for a setting that swaps Fn and Ctrl (ThinkPads have one in the BIOS). Or leave `lctl` as it is and use left Ctrl wherever it sits.
+- **Right:** many laptops have no right Ctrl, or have an arrow key or a Copilot key under right Shift instead. You can replace `rctl` with the key you want as the right-hand sticky Ctrl, such as the Up arrow (`up`) or the Right arrow (`rght`). That key then stops doing its usual job, but the arrows are all on the Arrows & Function Keys layer as well.
+
+**Choosing the right-hand key with Nix.** Instead of editing your copy of the file, you can let Nix make the change. This module reads `thumbless.kbd` unchanged and swaps in your key, here the Right arrow (`rght`). The `assert` stops the rebuild if a newer `thumbless.kbd` no longer contains the line, so the swap can't silently stop working:
+
+```nix
+{ lib, pkgs, ... }:
+let
+  published = builtins.readFile ./thumbless.kbd;
+  from = "lctl      rctl";
+  to = "lctl      rght";   # your key under right Shift
+  thumblessKbd =
+    assert lib.assertMsg (lib.hasInfix from published)
+      "thumbless.kbd no longer contains '${from}'";
+    pkgs.writeText "thumbless.kbd" (builtins.replaceStrings [ from ] [ to ] published);
+in
+{
+  services.kanata = {
+    enable = true;
+    keyboards.thumbless.configFile = thumblessKbd;
+  };
+}
+```
+
+With this swap, kanata no longer handles the physical Right Ctrl key, so it types a plain, non-sticky Ctrl. The author's NixOS laptop uses a variant that adds `rght` instead of replacing `rctl`, so both keys are sticky Ctrl. Adding a key means adding it to `defsrc` and one more column to every layer: `@octl` on the base layer, `_` on the others.
 
 ## Layers
 

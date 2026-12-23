@@ -10,9 +10,7 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
-3. **Optional: check your Ctrl keys.** Thumbless makes left Ctrl and right Ctrl sticky: you tap one and release it before the next key. To change which keys these are, open the file, find the comment marked `ADAPT TO YOUR KEYBOARD`, and edit the line `lctl      rctl ...` just below it.
-   - **Left:** most keyboards have left Ctrl in the bottom-left corner, under left Shift, but ThinkPads and Macs put Fn there. Kanata usually can't remap Fn, because on most laptops the keyboard handles Fn itself and never sends it to the computer. If you want Ctrl in the corner, look for a setting that swaps Fn and Ctrl (ThinkPads have one in the BIOS). Or leave `lctl` as it is and use left Ctrl wherever it sits.
-   - **Right:** many laptops have no right Ctrl, or have an arrow key or a Copilot key under right Shift instead. You can replace `rctl` with the key you want as the right-hand sticky Ctrl, such as the Up arrow (`up`) or the Right arrow (`rght`). That key then stops doing its usual job, but the arrows are all on the Arrows & Function Keys layer as well.
+3. **Optional: choose your sticky Ctrl keys.** By default, left Ctrl and right Ctrl are sticky Ctrl. To use other keys, see [Optional: sticky Ctrl below Shift](DESIGN_DETAILS.md#optional-sticky-ctrl-below-shift).
 4. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
@@ -44,29 +42,6 @@ NixOS has a kanata module, which also sets up the permissions kanata needs.
 4. Run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`: `systemctl status kanata-thumbless` shows whether it's running, and `journalctl -u kanata-thumbless` shows its messages.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
-
-**Your right-hand Ctrl key, done by Nix.** Instead of editing your copy of the file for step 3 of [Before you start](#before-you-start), you can let Nix make the change. This module reads `thumbless.kbd` unchanged and swaps in your key, here the Right arrow (`rght`). The `assert` stops the rebuild if a newer `thumbless.kbd` no longer contains the line, so the swap can't silently stop working:
-
-```nix
-{ lib, pkgs, ... }:
-let
-  published = builtins.readFile ./thumbless.kbd;
-  from = "lctl      rctl";
-  to = "lctl      rght";   # your key under right Shift
-  thumblessKbd =
-    assert lib.assertMsg (lib.hasInfix from published)
-      "thumbless.kbd no longer contains '${from}'";
-    pkgs.writeText "thumbless.kbd" (builtins.replaceStrings [ from ] [ to ] published);
-in
-{
-  services.kanata = {
-    enable = true;
-    keyboards.thumbless.configFile = thumblessKbd;
-  };
-}
-```
-
-With this swap, kanata no longer handles the physical Right Ctrl key, so it types a plain, non-sticky Ctrl. The author's NixOS laptop uses a variant that adds `rght` instead of replacing `rctl`, so both keys are sticky Ctrl. Adding a key means adding it to `defsrc` and one more column to every layer: `@octl` on the base layer, `_` on the others.
 
 ## macOS
 
@@ -132,4 +107,4 @@ Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Fo
 
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
 - **Nothing changes:** check that kanata is running and that `kanata --check` reports the config as valid.
-- **The key under right Shift isn't Ctrl:** see step 3 of [Before you start](#before-you-start).
+- **The key under right Shift isn't Ctrl:** see [Optional: sticky Ctrl below Shift](DESIGN_DETAILS.md#optional-sticky-ctrl-below-shift).
