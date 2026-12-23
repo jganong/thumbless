@@ -94,7 +94,7 @@ On a Mac, Meta is Cmd and Alt is Option. The Mouse & Media brightness keys (`;` 
 
 ## Windows
 
-Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Follow kanata's own [usage instructions](https://github.com/jtroo/kanata#usage) and its [tips for running it in the background](https://github.com/jtroo/kanata/discussions/193), using `thumbless.kbd` as the config file. If something doesn't work, you're on your own, I'm afraid: I don't have a Windows computer to debug it on. On Windows, Meta is the Windows key.
+Kanata and the Moonlander work on Windows, but `thumbless.kbd` hasn't been tested there. Follow kanata's own [usage instructions](https://github.com/jtroo/kanata#usage) and its [tips for running it in the background](https://github.com/jtroo/kanata/discussions/193), using `thumbless.kbd` as the config file. If something doesn't work, you're on your own, I'm afraid: I don't have a Windows computer to debug it on. On Windows, Meta is the Windows key.
 
 **If you also use a ZSA Moonlander on the same Windows computer:** the standard Windows version of kanata remaps every keyboard, so it would remap the Moonlander's keys a second time (for example, Numbers & Symbols `;` would come out as Space). Stop kanata while you use the Moonlander. On Linux and macOS this isn't a problem, because the file tells kanata to leave the Moonlander alone.
 
