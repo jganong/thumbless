@@ -139,12 +139,7 @@ Thumbless covers the basics without using your thumbs, but everyone also needs a
 
 **Keys outside the easy-reach zone.** Apart from making the modifier keys sticky and turning `` ` `` into Clear Pending, Thumbless leaves every key outside the zone described in [the shared-keys rule](#the-shared-keys-rule) alone: the number row on the base layer, the function keys, `]`, `\`, Backspace, Enter, the space bar, the arrow keys and any extra keys your keyboard has. All of them are free to remap.
 
-**Unused keys on each layer.** Each layer still has plenty of keys that it doesn't change, shown in black on the cheat sheet. On every layer that includes the whole number row (`1` to `0`, `-` and `=`), Tab and both Shift keys. The other keys left over on each layer are:
-
-- **Numbers & Symbols:** `q w e r t y` and `z x c v b n /`.
-- **Shifted Numbers & Symbols:** the same as Numbers & Symbols, `q w e r t y` and `z x c v b n /`.
-- **Mouse & Media:** `q w r t`, `a g` and `z b /`.
-- **Arrows & Function Keys:** `q w r t y`, `a g h` and `z x c v b n /`.
+**Unused keys on each layer.** On the cheat sheet, look at the layers with colored keys. Every black key there is a key that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keys alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab alone too, unless you put Tab on another key or chord first.
 
 **Another layer.** It would also be easy to add yet another layer. `d`+`c`, `d`+`v` and `j`+`m` aren't used by any chord yet, so any of them could turn it on. In kanata that means one more `deflayer` and one more line in `defchordsv2`; in Oryx, one more layer and one more combo.
 
