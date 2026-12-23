@@ -106,4 +106,3 @@ Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Fo
 
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
 - **Nothing changes:** check that kanata is running and that `kanata --check` reports the config as valid.
-- **The key under right Shift isn't Ctrl:** see [Optional: sticky Ctrl below Shift](DESIGN_DETAILS.md#optional-sticky-ctrl-below-shift).

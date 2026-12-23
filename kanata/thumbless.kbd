@@ -75,8 +75,8 @@
 )
 
 ;; ADAPT TO YOUR KEYBOARD (optional): `lctl` and `rctl` on the last line
-;; below become sticky Ctrl. To choose different keys, see "Optional: sticky
-;; Ctrl below Shift" in DESIGN_DETAILS.md.
+;; below become sticky Ctrl. To use different keys, replace them with
+;; other key names, such as `rght` for the Right arrow.
 (defsrc
 grv      1        2         3         4         5         6     7         8         9         0         -         =         bspc
 tab       q        w         e         r         t         y     u         i         o         p         [         ]         \
