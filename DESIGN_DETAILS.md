@@ -145,7 +145,7 @@ Thumbless covers the basics without using your thumbs, but everyone also needs a
 
 ## About the name
 
-In hindsight, I wish I had called it Lessthumbs, meaning "use your thumbs a lot less", rather than a name that sounds completely thumb-free. For me the space bar is fine some of the time, but the modifier keys on the bottom row really hurt. Even so, a beginner is probably better off with those keys still working as usual.
+In hindsight, I wish I had called it LessThumbs, meaning "use your thumbs a lot less", rather than a name that sounds completely thumb-free. For me the space bar is fine some of the time, but the modifier keys on the bottom row really hurt. Even so, a beginner is probably better off with those keys still working as usual.
 
 ## Ideas for further work
 
