@@ -135,7 +135,7 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 ## Room for expansion
 
-Thumbless covers the basics in a way that suits most people, but everyone also needs a few keys of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If Thumbless works for you as a base, there is plenty of room to add your own.
+Thumbless covers the basics without using your thumbs, but everyone also needs a few keys of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If Thumbless works for you as a base, there is plenty of room to add your own.
 
 **Keys outside the easy-reach zone.** Apart from making the modifier keys sticky and turning `` ` `` into Clear Pending, Thumbless leaves every key outside the zone described in [the shared-keys rule](#the-shared-keys-rule) alone: the number row on the base layer, the function keys, `]`, `\`, Backspace, Enter, the space bar, the arrow keys and any extra keys your keyboard has. All of them are free to remap.
 
