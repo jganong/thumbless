@@ -133,8 +133,6 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 **Fix, not applied.** Adding `#define COMBO_ONLY_FROM_LAYER 0` to `config.h` makes QMK match every combo against the base layer, as kanata does. Oryx doesn't offer that setting, so it means downloading the QMK source from Oryx, building the firmware with ZSA's QMK fork and flashing it with Keymapp, and re-adding the line after every Oryx change. A side effect, shared with kanata: on the Numbers & Symbols layer, `d` and `f` pressed together would turn Numbers & Symbols on again instead of typing `[]`.
 
-**Another possible fix, not tried.** Each chord could get an extra combo on each layer, made from the keycodes its keys have on that layer. On Numbers & Symbols, for example, a `[`+`]` combo (the `d` and `f` positions) would turn Numbers & Symbols on again, and a `\`+`]` combo (the `s` and `f` positions) would be Shift. I'm not sure this will work, but I think it probably would. If Oryx allows combos made of layer keys, it could be done there, without building the firmware. It would have the same side effect as the fix above. If it works, sticky keys could go in any order, which would remove the "tap the modifiers first" rule from the README and give users one less thing to remember.
-
 ## Room for expansion
 
 Each layer still has plenty of keys that it doesn't change, shown in black on the cheat sheet. On every layer that includes the whole number row (`1` to `0`, `-` and `=`), Tab and both Shift keys. The other keys left over on each layer are:
