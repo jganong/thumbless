@@ -33,7 +33,7 @@ NixOS has a kanata module, which also sets up the permissions kanata needs.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
-**Author's note: how I rebuild.** My `thumbless` folder is its own git repo inside my `~/nixos` folder, and my NixOS flake reads Thumbless from GitHub, not from that folder. So after pushing a Thumbless change to GitHub, I run:
+**Author's note: how I rebuild.** My `thumbless` folder is its own git repo inside my `~/nixos` folder. It's listed in the nixos repo's `.gitignore`, so the two folders stay two separate repos, one for NixOS and one for Thumbless. My NixOS flake reads Thumbless from GitHub, not from that folder. So after pushing a Thumbless change to GitHub, I run:
 
 ```bash
 cd ~/nixos
