@@ -10,7 +10,6 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 1. Download [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
 2. Save it as `~/.config/kanata/thumbless.kbd`, or anywhere you like.
-3. **Know the way out.** Pressing **Left Ctrl + Space + Esc** together stops kanata immediately, whatever the layout is doing.
 
 ## Linux
 
