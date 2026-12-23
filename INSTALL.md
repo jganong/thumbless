@@ -13,11 +13,7 @@ Thumbless is made for Linux and tested there (on NixOS). On macOS the typing, ch
 
 ## Linux
 
-Thumbless is used on NixOS (below). On other distributions, install kanata and set it up with kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md), which covers the permissions kanata needs and how to start it automatically. Use `thumbless.kbd` as the config file, and check it first:
-
-```bash
-kanata --check --cfg ~/.config/kanata/thumbless.kbd
-```
+Thumbless is used on NixOS (below). On other distributions, install kanata and set it up with kanata's own [Linux setup guide](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md), which covers the permissions kanata needs and how to start it automatically. Use `thumbless.kbd` as the config file.
 
 These generic steps haven't been tested with Thumbless.
 
@@ -26,18 +22,14 @@ These generic steps haven't been tested with Thumbless.
 NixOS has a kanata module, which also sets up the permissions kanata needs.
 
 1. Save `thumbless.kbd` next to your `configuration.nix` (usually in `/etc/nixos/`). If your configuration is a flake, also run `git add thumbless.kbd`: a flake can only see files that git tracks.
-2. Check the file. The module doesn't check a config file you provide, so do it yourself:
-   ```bash
-   nix run nixpkgs#kanata -- --check --cfg ./thumbless.kbd
-   ```
-3. Add this to `configuration.nix`:
+2. Add this to `configuration.nix`:
    ```nix
    services.kanata = {
      enable = true;
      keyboards.thumbless.configFile = ./thumbless.kbd;
    };
    ```
-4. Run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`: `systemctl status kanata-thumbless` shows whether it's running, and `journalctl -u kanata-thumbless` shows its messages.
+3. Run `sudo nixos-rebuild switch`. The service is called `kanata-thumbless`: `systemctl status kanata-thumbless` shows whether it's running, and `journalctl -u kanata-thumbless` shows its messages.
 
 With `configFile`, the module ignores its `devices` option, so kanata reads every keyboard; the file tells it to leave the Moonlander alone.
 
@@ -62,17 +54,13 @@ On macOS, kanata needs Karabiner's virtual keyboard driver. It doesn't need the 
    brew install kanata
    ```
    Kanata's [release notes](https://github.com/jtroo/kanata/releases) say which driver version each release needs. If they don't match, install that driver version directly.
-2. Check that kanata accepts the layout file:
-   ```bash
-   kanata --check --cfg ~/.config/kanata/thumbless.kbd
-   ```
-3. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
+2. Activate the driver and allow it under **System Settings → General → Login Items & Extensions** if asked:
    ```bash
    /Applications/.Karabiner-VirtualHIDDevice-Manager.app/Contents/MacOS/Karabiner-VirtualHIDDevice-Manager activate
    systemextensionsctl list | grep -i karabiner     # should say [activated enabled]
    ```
-4. **Important:** open Karabiner-Elements → **Devices** and *uncheck* your physical keyboards, so that kanata can use them instead.
-5. Give your terminal **Input Monitoring** permission (System Settings → Privacy & Security), then run:
+3. **Important:** open Karabiner-Elements → **Devices** and *uncheck* your physical keyboards, so that kanata can use them instead.
+4. Give your terminal **Input Monitoring** permission (System Settings → Privacy & Security), then run:
    ```bash
    sudo kanata --cfg ~/.config/kanata/thumbless.kbd
    ```
@@ -113,4 +101,9 @@ Kanata itself works on Windows, but `thumbless.kbd` hasn't been tested there. Fo
 ## If something goes wrong
 
 - **Keyboard stuck or behaving oddly:** press Left Ctrl + Space + Esc to stop kanata.
-- **Nothing changes:** check that kanata is running and that `kanata --check` reports the config as valid.
+- **Nothing changes:** check that kanata is running.
+- **Kanata won't start, or you edited the file:** check that kanata accepts the layout file. The published file has been checked many times, so this mostly matters after your own changes:
+  ```bash
+  kanata --check --cfg ~/.config/kanata/thumbless.kbd
+  ```
+  On NixOS, the kanata module doesn't check a config file you provide, so run the check yourself: `nix run nixpkgs#kanata -- --check --cfg ./thumbless.kbd`.
