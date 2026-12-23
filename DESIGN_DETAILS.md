@@ -137,7 +137,7 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 Thumbless covers the basics without using your thumbs, but everyone also needs a few keys of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If Thumbless works for you as a base, there is plenty of room to add your own.
 
-**Keys outside the easy-reach zone.** Apart from making the modifier keys sticky and turning `` ` `` into Clear Pending, Thumbless leaves every key outside the zone described in [the shared-keys rule](#the-shared-keys-rule) alone: the number row on the base layer, the function keys, `]`, `\`, Backspace, Enter, the space bar, the arrow keys and any extra keys your keyboard has. All of them are free to remap.
+**Keys outside the easy-reach zone.** Compare the black-and-gray base layer on the cheat sheet with a real keyboard. The number row, the function keys and the arrow keys aren't changed by Thumbless, yet its layers already give you digits, function keys and arrows. That makes those physical keys prime spots for keys of your own. If you're completely at home with the chords, you could also take over the modifier keys on the bottom row, or the Moonlander's thumb keys, but that rather misses the point of giving your thumbs a break.
 
 **Unused keys on each layer.** On the cheat sheet, look at the layers with colored keys. Every black key there is a key that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keys alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab and the Shift keys alone too, unless you put them on another key or chord first.
 
