@@ -143,6 +143,10 @@ Thumbless covers the basics without using your thumbs, but everyone also needs a
 
 **Another layer.** It would also be easy to add yet another layer. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and three more lines in `defchordsv2`; in Oryx, one more layer and three more combos.
 
+## About the name
+
+In hindsight, I wish I had called it Thumb-less, meaning "use your thumbs a lot less", rather than a name that sounds completely thumb-free. For me the space bar is fine some of the time, but the modifier keys on the bottom row really hurt. Even so, a beginner is probably better off with those keys still working as usual. A more advanced user could disable them, or have them beep, as a reminder to use the chords instead, but I suspect that would get obnoxious. This is only a possibility, not a plan.
+
 ## Idea for further work
 
 The goal of this idea is to lower the mental load of starting to use Thumbless. It hasn't been tried. Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
