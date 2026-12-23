@@ -16,6 +16,8 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
+**Ctrl+Shift with one pinky.** Most keyboards have left Ctrl directly below left Shift, so the side of the left pinky can press both keys at once. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. Where right Ctrl sits below right Shift, the right pinky can do the same. That's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand. On any keyboard, the chords `s`+`d` (Ctrl) and `j`+`l` (Shift) also work. Thumbless no longer remaps the key below right Shift: it is Right Ctrl on some keyboards, an arrow or a Copilot key on others, and missing on some, and I found no clean way to handle all of them.
+
 ## Base layer
 
 Everything not listed types what is printed on it.
