@@ -1,6 +1,6 @@
 ;; ============================================================
-;; Thumbless keyboard layout
-;;   https://github.com/jganong/thumbless
+;; OldFinger keyboard layout
+;;   https://github.com/jganong/oldfinger
 ;;
 ;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
 ;;   - Caps Lock is Backspace; ` is Clear Pending.

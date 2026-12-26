@@ -1,8 +1,8 @@
-# Thumbless
+# OldFinger
 
 **A keyboard layout for people whose thumbs hurt when they type on a standard US keyboard.**
 
-I'm a senior, and my thumbs hurt when I type. Thumbless lets me type without using my thumbs unless I want to.
+I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without using my thumbs unless I want to.
 
 I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the apostrophe key**, and **Caps Lock is Backspace**. The space bar still works, too.
 
@@ -10,24 +10,24 @@ I put **Space on the semicolon key**, where my right pinky rests. **Enter is on 
 
 ## Cheat sheet
 
-[![Thumbless keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=option)](https://jganong.github.io/thumbless/cheatsheet.html)
+[![OldFinger keyboard layout showing the base layer, modifiers, and Numbers & Symbols, Shifted Numbers & Symbols, Mouse & Media, and Arrows & Function Keys layers](cheatsheet.png?v=oldfinger)](https://jganong.github.io/oldfinger/cheatsheet.html)
 
-[Print the cheat sheet](https://jganong.github.io/thumbless/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
+[Print the cheat sheet](https://jganong.github.io/oldfinger/cheatsheet.html) or [read the key assignments as text](DESIGN_DETAILS.md).
 
 ## Installation overview
 
-Thumbless comes in two versions that put the same keys in the same places:
+OldFinger comes in two versions that put the same keys in the same places:
 
-- **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [Thumbless layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/9De7vA/4) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
-- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/thumbless.kbd`](kanata/thumbless.kbd).
+- **ZSA Moonlander.** The Moonlander is a split ergonomic keyboard. If you have one, this is the easy path: open the [OldFinger layout in Oryx](https://configure.zsa.io/moonlander/layouts/3OGAB/9De7vA/4) in Google Chrome, which can flash it to the keyboard from the web page. The layout runs on the keyboard itself, so there's no software to install on the computer.
+- **kanata, for any keyboard.** [kanata](https://github.com/jtroo/kanata) is a free program that remaps your keys. To set it up, follow [INSTALL.md](INSTALL.md), which uses [`kanata/oldfinger.kbd`](kanata/oldfinger.kbd).
 
-I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why Thumbless works both ways: use the Moonlander when you have the Moonlander with you, and kanata on every other keyboard. With kanata, I can function with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has Thumbless built in.
+I love my Moonlander, but it's one more thing in my laptop bag, and sometimes I forget to bring it. That's why OldFinger works both ways: use the Moonlander when you have the Moonlander with you, and kanata on every other keyboard. With kanata, I can function with just my laptop, or with any keyboard at work. I keep kanata running all the time. It remaps every keyboard except the Moonlander, which already has OldFinger built in.
 
-I've tested both versions on **Linux**. Thumbless also works on **macOS**, but [some keys on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
+I've tested both versions on **Linux**. OldFinger also works on **macOS**, but [some keys on the Mouse & Media layer don't work there](DESIGN_DETAILS.md). I haven't tested it on **Windows**.
 
 ## My gripes and solutions
 
-Once you've installed Thumbless, open a text editor to try the examples. They use the key labels on a standard US keyboard.
+Once you've installed OldFinger, open a text editor to try the examples. They use the key labels on a standard US keyboard.
 
 ### Space, Enter and Backspace
 
@@ -194,4 +194,4 @@ Select a word and try the copy sequence. Then put the cursor where you want the 
 
 ## Credits and license
 
-I built Thumbless with [kanata](https://github.com/jtroo/kanata) by jtroo, ZSA's Oryx and QMK. Thumbless is released under the [MIT license](LICENSE).
+I built OldFinger with [kanata](https://github.com/jtroo/kanata) by jtroo, ZSA's Oryx and QMK. OldFinger is released under the [MIT license](LICENSE).

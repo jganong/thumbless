@@ -1,6 +1,6 @@
-# Thumbless: the design
+# OldFinger: the design
 
-This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/thumbless.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear Pending work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
+This describes the layout independently of any one keyboard, so it can be rebuilt on keyboards other than the two it was made for. The two implementations, [kanata](kanata/oldfinger.kbd) for ordinary keyboards and [Oryx/QMK](https://configure.zsa.io/moonlander/layouts/3OGAB/latest/0) for the ZSA Moonlander, should behave the same in every respect described here. Anyone who wants to build the Moonlander firmware themselves, or port it to another QMK keyboard, can download its QMK source from that Oryx page (neither has been tried). The kanata version has been tested on ThinkPad and Dell laptop keyboards and an Apple Magic Keyboard. Linux is the reference system: everything here works there with either version. On macOS the typing, chords, layers and Clear Pending work, and kanata leaves the Moonlander alone. Screen brightness doesn't work there, and the media and mouse keys haven't been checked. Windows probably works too, with kanata or with the Moonlander (stop kanata while you use the Moonlander), but it hasn't been tested.
 
 **Names differ between the tools.** On the Moonlander (in ZSA's Oryx configurator and in QMK), chords are called *combos* and sticky keys are called *one-shot* keys. kanata calls them chords and one-shots. This document mostly says chords and sticky keys.
 
@@ -16,7 +16,7 @@ This describes the layout independently of any one keyboard, so it can be rebuil
 
 The layout lives in the zone that is easy to reach: the three rows with letters, from Tab to `[`, from Caps Lock to `'`, and from left Shift to right Shift. One more key gets a special job: the `` ` `` key (above Tab) is Clear Pending. Every keyboard has all these keys. Keys that only some keyboards have keep their normal function or duplicate something. They never carry anything the layout depends on.
 
-**Ctrl+Shift with one pinky.** Most keyboards have left Ctrl directly below left Shift, so the side of the left pinky can press both keys at once. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. Where right Ctrl sits below right Shift, the right pinky can do the same. That's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand. On any keyboard, the chords `s`+`d` (Ctrl) and `j`+`l` (Shift) also work. Thumbless no longer remaps the key below right Shift: it is Right Ctrl on some keyboards, an arrow or a Copilot key on others, and missing on some, and I found no clean way to handle all of them.
+**Ctrl+Shift with one pinky.** Most keyboards have left Ctrl directly below left Shift, so the side of the left pinky can press both keys at once. Both are sticky, so a quick press is enough, and the next key gets Ctrl+Shift. Where right Ctrl sits below right Shift, the right pinky can do the same. That's handy for Ctrl+Shift+C and Ctrl+Shift+V, because `c` and `v` are on the other hand. On any keyboard, the chords `s`+`d` (Ctrl) and `j`+`l` (Shift) also work. OldFinger no longer remaps the key below right Shift: it is Right Ctrl on some keyboards, an arrow or a Copilot key on others, and missing on some, and I found no clean way to handle all of them.
 
 ## Base layer
 
@@ -106,13 +106,13 @@ The two engines need different implementations of this spec:
 - **kanata:** `XX` (a no-op) on every layer. In kanata, any key press ends a one-shot, including a key that does nothing.
 - **QMK (Moonlander):** a macro that taps **Num Lock twice**. QMK ends a one-shot *layer* on any key press, but it only clears a one-shot *modifier* when a real key code is sent to the computer (`has_anykey()` in `quantum/action_util.c`). So `KC_NO` leaves a sticky Ctrl active, and so do the "one-shot off" key and toggling NKRO. Num Lock tapped twice is a real key and leaves Num Lock as it was. Other candidates fail: F24 shows up as a garbage escape sequence (`387u`) in terminals using the kitty keyboard protocol; Scroll Lock dims the screen on a Mac; Caps Lock is often remapped, and macOS ignores quick Caps Lock taps.
 
-If you build Thumbless on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander's QMK source from Oryx, it is `ST_MACRO_0` in `keymap.c`: `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
+If you build OldFinger on another QMK keyboard, the Num Lock macro should work there too. In the Moonlander's QMK source from Oryx, it is `ST_MACRO_0` in `keymap.c`: `SEND_STRING(SS_TAP(X_NUM) SS_DELAY(35) SS_TAP(X_NUM))`.
 
 ## Timing
 
 These are the kanata settings. On the Moonlander, sticky keys don't time out: they stay on until the next key press, or until you tap Clear Pending.
 
-With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/thumbless.kbd`.
+With kanata, a sticky key lapses if you wait too long. For example, tap **sf**, wait two seconds, then tap `a`: you get a plain `a`. If you're a slow, careful typist, raise the numbers in the `defvar` block at the top of `kanata/oldfinger.kbd`.
 
 | Setting | Value | Notes |
 |---|---|---|
@@ -135,20 +135,20 @@ Modifier chords before a layer chord work: **jl** then **df** then `j` types `$`
 
 ## Room for expansion
 
-Thumbless covers the basics without using your thumbs, but everyone also needs a few keys of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If Thumbless works for you as a base, there is plenty of room to add your own.
+OldFinger covers the basics without using your thumbs, but everyone also needs a few keys of their own: shortcuts for the apps they use, symbols for their language, macros for their work. If OldFinger works for you as a base, there is plenty of room to add your own.
 
 **A few keys: unused keys on a layer.** If you only have a few keys of your own, add them to an existing layer. On the cheat sheet, look at the layers with colored keys. Every black key there is a key that layer doesn't change, so you can give it a job of your own on that layer. Leave the gray keys alone, since they carry base-layer jobs such as Backspace, Esc and Space. Leave Tab and the Shift keys alone too, unless you put them on another key or chord first.
 
 **Eight or more: a new layer.** Once you have eight or more, give them a layer of their own, so they can sit on the home row. Adding a layer is easy. On the right hand, `m`+`k` isn't used by any chord yet. Its mirror on the left hand is `d`+`c` or `d`+`v`, depending on how the keyboard's rows are staggered, so define both, the way Mouse & Media accepts both `c`+`v` and `x`+`c`. In kanata that means one more `deflayer` and three more lines in `defchordsv2`; in Oryx, one more layer and three more combos.
 
-**Even more: keys outside the easy-reach zone.** If a new layer still isn't enough, also use the keys outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. Thumbless doesn't change the number row, the function keys, the arrow keys, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those physical keys prime spots for keys of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
+**Even more: keys outside the easy-reach zone.** If a new layer still isn't enough, also use the keys outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function keys, the arrow keys, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those physical keys prime spots for keys of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
 
 ## About the name
 
-In hindsight, I wish I had called it LessThumbs, meaning "use your thumbs a lot less", rather than a name that sounds completely thumb-free. For me the space bar is fine some of the time, but the modifier keys on the bottom row really hurt. Even so, a beginner is probably better off with those keys still working as usual.
+OldFinger used to be called Thumbless. That name sounded completely thumb-free, but the real point is to use your thumbs a lot less: for me the space bar is fine some of the time, while the modifier keys on the bottom row really hurt. The new name is a silly pun on Goldfinger.
 
 ## Ideas for further work
 
-Newcomers might find Thumbless easier to learn with a basic version that leaves out only Space on `;`. This hasn't been tried. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
+Newcomers might find OldFinger easier to learn with a basic version that leaves out only Space on `;`. This hasn't been tried. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
 
 A more advanced user might want to disable the bottom-row modifier keys, or make them just beep, to force themselves to learn the chords.
