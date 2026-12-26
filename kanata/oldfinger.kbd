@@ -1,6 +1,6 @@
 ;; ============================================================
 ;; OldFinger keyboard layout
-;;   https://github.com/jganong/oldfinger
+;;   https://github.com/jganong/OldFinger
 ;;
 ;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
 ;;   - Caps Lock is Backspace; ` is Clear Pending.
