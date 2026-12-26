@@ -143,10 +143,6 @@ OldFinger covers the basics without using your thumbs, but everyone also needs a
 
 **Even more: keys outside the easy-reach zone.** If a new layer still isn't enough, also use the keys outside the easy-reach zone. Compare the black-and-gray base layer on the cheat sheet with a real keyboard. OldFinger doesn't change the number row, the function keys, the arrow keys, `]`, `\`, Backspace, Enter or the space bar, yet it already gives you each of them another way, through its layers or the home row. That makes those physical keys prime spots for keys of your own. The one exception in the number row is `` ` ``, which is Clear Pending; keep it, or put Clear Pending somewhere else first.
 
-## About the name
-
-OldFinger used to be called Thumbless. That name sounded completely thumb-free, but the real point is to use your thumbs a lot less: for me the space bar is fine some of the time, while the modifier keys on the bottom row really hurt. The new name is a silly pun on Goldfinger.
-
 ## Ideas for further work
 
 Newcomers might find OldFinger easier to learn with a basic version that leaves out only Space on `;`. This hasn't been tried. In the basic version, `;` types a semicolon and Space stays on the space bar, or on a thumb key on the Moonlander. Everything else would be the same, including Enter on `'`. Enter is an easy change, because the reach is short and Enter isn't typed often, and keeping it on `'` means the basic version never puts Enter on a Moonlander thumb key. Space on `;` is the hard change, because Space is about one keystroke in six. Moving to the full version would add Space on `;` and take nothing away, since the space bar keeps working there too.
