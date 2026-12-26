@@ -52,6 +52,10 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 | While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |
 | Tap `j`, then Caps Lock. | Backspace erases the `j` you just typed. |
 
+#### Why Enter takes a chord
+
+Everywhere else, I made the most common keys the easiest to reach. Enter is the one exception, on purpose. Enter is often the last step before something that's hard to undo, like sending a message, running a command or confirming a delete. When Enter was on `'`, I kept hitting it when I meant to type an apostrophe. Now Enter takes a chord first, so it's hard to hit by accident, and `'` types an apostrophe again. If you'd rather have Enter in one keystroke, the laptop's Enter key still works.
+
 ### Modifier keys
 
 **Gripe:** Reaching for Ctrl, Alt and Meta on either side of the space bar also hurts my thumbs.
