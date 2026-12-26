@@ -28,7 +28,6 @@ Everything not listed types what is printed on it.
 | Caps Lock | Backspace | Backspace without a pinky stretch |
 | Right of `p` (`[`) | Esc | Esc without leaving the letter rows |
 | Right of `l` (`;`) | Space | Space without a thumb |
-| End of the home row (`'`) | Enter | Enter without a stretch; on the Moonlander it is the last home-row key |
 | Shift, Ctrl, Alt, Meta | sticky versions of themselves | no holding |
 
 ## Chords
@@ -58,13 +57,13 @@ Tapping the same sticky modifier twice is harmless: it stays on for one key, jus
 
 ## Layers
 
-A key that a layer doesn't list types what it types on the base layer. For example, on Mouse & Media, `;` is still Space and `'` is still Enter, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
+A key that a layer doesn't list types what it types on the base layer. For example, on Mouse & Media, `;` is still Space, and on every layer `q`, `w` and the other unlisted letters type themselves. Positions are given by the key's normal (QWERTY) label.
 
 ### Numbers & Symbols (`d`+`f` or `j`+`k`)
 
 - Right hand, a numpad: `7 8 9 0` on `u i o p`, `4 5 6` on `j k l`, `1 2 3` on `m , .`.
 - Left hand: `` ` `` on `a`, `\` on `s`, `[` on `d`, `]` on `f`, `-` on `g`; `=` on `h`.
-- `;` and `'` type `;` and `'` (on the base layer they are Space and Enter).
+- `;` types `;` (on the base layer it is Space), and `'` types `'`.
 
 ### Shifted Numbers & Symbols (`e`+`r` or `u`+`i`)
 
@@ -88,6 +87,7 @@ Exactly the Numbers & Symbols layer with Shift held. That rule has no exceptions
 
 - Left hand, arrows in an upside-down T, the same keys and directions as the mouse keys on Mouse & Media: `e` up, `s` left, `d` down, `f` right.
 - Right hand, function keys where Numbers & Symbols has its digits: F7 to F10 on `u i o p`, F4 to F6 on `j k l`, F1 to F3 on `m , .`. F11 is on `[` and F12 on `'`.
+- Enter on `;`, so Enter is on the same key as Space, one chord away.
 
 This follows the same "you already know it" pattern as Shifted Numbers & Symbols: the arrows have the shape of the arrow keys on a normal keyboard and of the mouse keys, and each function key is on the same key as its digit. For shifted function keys, tap Shift before the layer chord.
 

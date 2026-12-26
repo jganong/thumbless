@@ -4,7 +4,7 @@
 
 I'm a senior, and my thumbs hurt when I type. OldFinger lets me type without using my thumbs unless I want to.
 
-I put **Space on the semicolon key**, where my right pinky rests. **Enter is on the apostrophe key**, and **Caps Lock is Backspace**. The space bar still works, too.
+I put **Space on the semicolon key**, where my right pinky rests, and **Caps Lock is Backspace**. **Enter is on the semicolon key too**, one chord away. The space bar and the Enter key still work, too.
 
 [Installation overview](#installation-overview) · [My gripes and solutions](#my-gripes-and-solutions)
 
@@ -35,7 +35,7 @@ Once you've installed OldFinger, open a text editor to try the examples. They us
 
 **Solution:** I put all three on the home row. On the Moonlander, Backspace is the key to the left of `a`.
 
-Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter is on `'` because the Moonlander has no key to its right, so `'` is the closest place to where Enter sits on a laptop.
+Moving Space may be the hardest change to get used to. Space is about one keystroke in six, so I wanted it right under a finger. When my thumbs feel up to it, I use the space bar too, so my pinky doesn't do all the work. Enter shares the `;` key with Space, on the Arrows & Function Keys layer explained below, so `'` still types an apostrophe.
 
 Tapping two or three keys of one hand at the same moment is called a **chord**. I write a plus sign between keys you tap at the same moment, like `d`+`f`.
 
@@ -46,8 +46,7 @@ A **layer** changes what the keys do. The `d`+`f` chord turns on the Numbers & S
 | Tap `a`, then `;`, then `b`. | You get a space: <code>a&nbsp;b</code>. |
 | Tap `a`. Tap `d`+`f`, let go and immediately tap `;`. Then tap `b`. | You see `a;b`, from the Numbers & Symbols layer. |
 | Tap `e`+`r`, then `;`. | You get a colon: `:`, from the Shifted Numbers & Symbols layer. |
-| Tap `'`. | Enter starts a new line. |
-| Tap `d`+`f`, then `'`. | You get an apostrophe: `'`, from the Numbers & Symbols layer. |
+| Tap `e`+`f`, then `;`. | Enter starts a new line, from the Arrows & Function Keys layer. |
 | Tap `e`+`r`, then `'`. | You get a quotation mark: `"`, from the Shifted Numbers & Symbols layer. |
 | Tap `e`+`f`, then `m`. | F1, which opens Help in many apps, from the Arrows & Function Keys layer. |
 | While music is playing, tap `c`+`v`, then `j`. | The next track plays, from the Mouse & Media layer. |

@@ -4,7 +4,7 @@
 ;;
 ;;   - Every modifier is sticky: Shift, Ctrl, Alt and Meta.
 ;;   - Caps Lock is Backspace; ` is Clear Pending.
-;;   - Space on ;  Enter on '  Esc on [  (no thumbs needed)
+;;   - Space on ;  Esc on [  Enter on ; in the Arrows & Function Keys layer
 ;;   - Numbers & Symbols layer (d+f or j+k) and Shifted Numbers & Symbols layer (e+r or u+i).
 ;;   - modifier chords, so no modifier needs a thumb or a pinky stretch:
 ;;       s+d / k+l      Ctrl      s+f / j+l      Shift
@@ -116,7 +116,7 @@ lctl      rctl      lalt      lmet      ralt      rmet
 (deflayer base
 XX        1        2         3        4        5        6        7        8        9        0         -         =        _
 tab       q        w         e        r        t        y        u        i        o        p         esc       _        _
-bspc       a        s         d        f        g        h        j        k        l        spc       ret       _
+bspc       a        s         d        f        g        h        j        k        l        spc       '         _
 @osft     z        x         c        v        b        n        m        ,        .        /         @osft
 @octl  @octl  @oalt  @omet  @oalr  @omet
 )
@@ -154,7 +154,7 @@ _     _     _     _     _     _
 (deflayer arrows
 XX       _         _        _        _        _        _         _        _        _        _        _         _        _
 _        _         _        up       _        _        _         f7       f8       f9       f10      f11       _        _
-_        _         left     down     rght     _        _         f4       f5       f6       _        f12       _
+_        _         left     down     rght     _        _         f4       f5       f6       ret      f12       _
 _        _         _        _        _        _        _         f1       f2       f3       _        _
 _     _     _     _     _     _
 )
